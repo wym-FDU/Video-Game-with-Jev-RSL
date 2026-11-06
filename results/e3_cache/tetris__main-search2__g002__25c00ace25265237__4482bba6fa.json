@@ -1,0 +1,78 @@
+{
+  "game": "tetris",
+  "run": "main-search2",
+  "gen": 2,
+  "engine": {
+    "engine": "jev-gen2",
+    "game": "tetris",
+    "run": "main-search2",
+    "gen": 2,
+    "sha256": "25c00ace25265237a4ba54c5378ab0b88200b984f0bd672a3961c444e4ab0a1e",
+    "path": "runs/tetris/main-search2/gen_002/model.pt",
+    "is_champion": true
+  },
+  "eval_config": {
+    "bench_n": 8,
+    "clean_n": 2,
+    "clean_pieces": 300,
+    "bg_pairs": 50
+  },
+  "loadavg": [
+    90.78564453125,
+    104.4677734375,
+    106.79541015625
+  ],
+  "timestamp": "2026-11-06T00:46:09+0800",
+  "bench_seeds": [
+    7000000,
+    7000001,
+    7000002,
+    7000003,
+    7000004,
+    7000005,
+    7000006,
+    7000007
+  ],
+  "bench_lines": [
+    41.0,
+    25.0,
+    32.0,
+    17.0,
+    66.0,
+    30.0,
+    17.0,
+    39.0
+  ],
+  "bench_pieces": [
+    78,
+    55,
+    64,
+    43,
+    113,
+    62,
+    43,
+    75
+  ],
+  "bench_mean": 33.375,
+  "bench_ci": [
+    22.343779532617436,
+    44.40622046738257
+  ],
+  "bench_median": 31.0,
+  "clean_seeds": [
+    7001000,
+    7001001
+  ],
+  "clean_lines": [
+    118.0,
+    119.0
+  ],
+  "clean_mean": 118.5,
+  "clean_ci": [
+    117.52,
+    119.48
+  ],
+  "clean_frac": 0.9875,
+  "clean_topouts": 0,
+  "eval_s": 3.854981500073336
+}

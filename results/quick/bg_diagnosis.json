@@ -1,0 +1,113 @@
+{
+  "experiment": "bg_diagnosis",
+  "quick": true,
+  "machine": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      84.92529296875,
+      99.52294921875,
+      87.55517578125
+    ],
+    "timestamp": "2026-11-06T08:29:08+08:00",
+    "unix_time": 1793924948.702677
+  },
+  "machine_start": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      84.79736328125,
+      100.525390625,
+      87.6162109375
+    ],
+    "timestamp": "2026-11-06T08:28:48+08:00",
+    "unix_time": 1793924928.274302
+  },
+  "config": {},
+  "run": "main",
+  "eval_seed0": 7600000,
+  "train_seed": 1234567890,
+  "rows": [
+    {
+      "setting": "gen1 (no further training)",
+      "league": false,
+      "alpha": null,
+      "win_rate": 0.35,
+      "wr_ci": [
+        0.18118954786794464,
+        0.5671494897805354
+      ],
+      "ppg": -0.35,
+      "n": 20
+    },
+    {
+      "setting": "league-0.01",
+      "league": true,
+      "alpha": 0.01,
+      "train_games": 50,
+      "league_games": 4,
+      "win_rate": 0.6,
+      "wr_ci": [
+        0.3865779423152061,
+        0.7811960325858074
+      ],
+      "ppg": 0.25,
+      "n": 20
+    },
+    {
+      "setting": "noleague-0.01",
+      "league": false,
+      "alpha": 0.01,
+      "train_games": 50,
+      "league_games": 0,
+      "win_rate": 0.55,
+      "wr_ci": [
+        0.3420820083075997,
+        0.7418049791429071
+      ],
+      "ppg": 0.35,
+      "n": 20
+    },
+    {
+      "setting": "noleague-0.003",
+      "league": false,
+      "alpha": 0.003,
+      "train_games": 50,
+      "league_games": 0,
+      "win_rate": 0.55,
+      "wr_ci": [
+        0.3420820083075997,
+        0.7418049791429071
+      ],
+      "ppg": 0.0,
+      "n": 20
+    }
+  ],
+  "protocol": "continue TD(0.7) self-play from gen 1; Jev (T=0.05) vs BackgammonHeuristic, dice-matched pairs with colours swapped; Wilson 95% CI"
+}

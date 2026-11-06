@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JEV-Arena live viewer</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>JEV-Arena <span class="sub">System One under a deadline</span></h1>
+  <p class="note">Local viewer on 127.0.0.1, no authentication. Latency is measured on this machine
+    (load average <span id="loadavg">?</span>), or replayed from the E1 trace.</p>
+</header>
+
+<div role="tablist" aria-label="Game" class="tabs">
+  <button role="tab" id="tab-tetris" aria-controls="panel-tetris" aria-selected="true" tabindex="0">Tetris</button>
+  <button role="tab" id="tab-backgammon" aria-controls="panel-backgammon" aria-selected="false" tabindex="-1">Backgammon</button>
+</div>
+
+<main>
+  <section id="panel-tetris" role="tabpanel" aria-labelledby="tab-tetris">
+    <form class="controls" id="form-tetris" aria-label="Tetris game settings">
+      <label>Engine <select id="t-engine" name="engine"></select></label>
+      <label>Level <select id="t-level" name="level"></select></label>
+      <label>Latency <select id="t-latency" name="latency"></select></label>
+      <label>Seed <input id="t-seed" name="seed" type="number" min="0" value="0" inputmode="numeric"></label>
+      <label>Pace (ms per piece) <input id="t-pace" name="pace_ms" type="number" min="0" max="5000" step="50" value="150"></label>
+      <label class="check"><input id="t-jev" name="jev_view" type="checkbox" checked> Show Jev's typed answer</label>
+      <button type="submit" class="primary">Start</button>
+      <button type="button" class="stop">Stop</button>
+    </form>
+    <div class="layout">
+      <figure class="board">
+        <canvas id="t-canvas" width="300" height="600" role="img"
+                aria-label="Tetris board. Teal: piece placed as the engine answered. Red: piece locked before the answer arrived."></canvas>
+        <figcaption>Teal: answer executed. Red: locked before the answer. Orange: path diverted.</figcaption>
+      </figure>
+      <div class="side">
+        <dl class="stats" aria-label="Tetris statistics">
+          <div><dt>Lines</dt><dd id="t-lines">0</dd></div>
+          <div><dt>Pieces</dt><dd id="t-pieces">0</dd></div>
+          <div><dt>Last latency</dt><dd id="t-lat">-</dd></div>
+          <div><dt>Outcome</dt><dd id="t-reason">-</dd></div>
+          <div><dt>Time to lock</dt><dd id="t-lock">-</dd></div>
+          <div><dt>Router</dt><dd id="t-router">-</dd></div>
+        </dl>
+        <h2>Jev's typed answer</h2>
+        <p class="model" id="t-model"></p>
+        <div class="tiles">
+          <div class="tile"><span class="tl">Choice confidence</span><span class="tv" id="t-conf">-</span>
+            <span class="meter" aria-hidden="true"><span class="mfill" id="t-conf-m"></span></span></div>
+          <div class="tile"><span class="tl">Noul danger: P(top-out in 30 pieces)</span><span class="tv" id="t-danger">-</span>
+            <span class="meter" aria-hidden="true"><span class="mfill" id="t-danger-m"></span></span></div>
+          <div class="tile"><span class="tl">Score health</span><span class="tv" id="t-health">-</span></div>
+        </div>
+        <h3>Choice: top 5 placements</h3>
+        <ol class="bars" id="t-probs" aria-label="Jev placement probabilities"></ol>
+        <h3>Decision latency, last 80 pieces (log scale)</h3>
+        <canvas id="t-spark" width="420" height="90" role="img" aria-label="Decision latency history"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section id="panel-backgammon" role="tabpanel" aria-labelledby="tab-backgammon" hidden>
+    <form class="controls" id="form-backgammon" aria-label="Backgammon game settings">
+      <label>Navy player <select id="b-engine" name="engine"></select></label>
+      <span class="fixed">Orange player: heuristic</span>
+      <label>Move clock <select id="b-clock" name="move_time_ms"></select></label>
+      <label>Latency <select id="b-latency" name="latency"></select></label>
+      <label>Seed <input id="b-seed" name="seed" type="number" min="0" value="0" inputmode="numeric"></label>
+      <label>Pace (ms per move) <input id="b-pace" name="pace_ms" type="number" min="0" max="5000" step="50" value="500"></label>
+      <button type="submit" class="primary">Start</button>
+      <button type="button" class="stop">Stop</button>
+    </form>
+    <div class="layout">
+      <figure class="board">
+        <canvas id="b-canvas" width="640" height="460" role="img" aria-label="Backgammon board from navy's side"></canvas>
+        <figcaption>Navy (Jev) moves 24 to 1 and bears off bottom right; orange is the heuristic.</figcaption>
+      </figure>
+      <div class="side">
+        <dl class="stats" aria-label="Backgammon statistics">
+          <div><dt>Turn</dt><dd id="b-turn">0</dd></div>
+          <div><dt>Pips (navy-orange)</dt><dd id="b-pips">-</dd></div>
+          <div><dt>Move played</dt><dd id="b-move">-</dd></div>
+          <div><dt>Last latency</dt><dd id="b-lat">-</dd></div>
+          <div><dt>Outcome</dt><dd id="b-reason">-</dd></div>
+          <div><dt>Result</dt><dd id="b-result">-</dd></div>
+        </dl>
+        <h2>Jev's typed answer (navy turns)</h2>
+        <p class="model" id="b-model"></p>
+        <div class="tiles">
+          <div class="tile"><span class="tl">Choice confidence</span><span class="tv" id="b-conf">-</span>
+            <span class="meter" aria-hidden="true"><span class="mfill" id="b-conf-m"></span></span></div>
+          <div class="tile"><span class="tl">Noul win: P(navy wins)</span><span class="tv" id="b-win">-</span>
+            <span class="meter" aria-hidden="true"><span class="mfill" id="b-win-m"></span></span></div>
+        </div>
+        <h3>Choice: top 5 moves</h3>
+        <ol class="bars" id="b-probs" aria-label="Jev move probabilities"></ol>
+      </div>
+    </div>
+  </section>
+  <p id="status" class="status" role="status" aria-live="polite">Idle.</p>
+</main>
+</body>
+</html>

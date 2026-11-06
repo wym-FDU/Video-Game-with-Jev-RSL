@@ -1,0 +1,5892 @@
+{
+  "experiment": "e2_realtime",
+  "quick": true,
+  "machine": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      195.5654296875,
+      185.9931640625,
+      170.8564453125
+    ],
+    "timestamp": "2026-11-06T01:57:37+08:00",
+    "unix_time": 1793901457.482445
+  },
+  "machine_start": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      203.904296875,
+      188.048828125,
+      165.30126953125
+    ],
+    "timestamp": "2026-11-06T01:52:45+08:00",
+    "unix_time": 1793901165.6335511
+  },
+  "config": {
+    "levels": [
+      0,
+      5,
+      9,
+      13,
+      16,
+      19,
+      29
+    ],
+    "engines": [
+      "random",
+      "el-tetris",
+      "search2",
+      "deep",
+      "deep-wide",
+      "jev",
+      "router:deep-wide:0.8",
+      "llm-1.5b",
+      "llm-7b"
+    ],
+    "garbage_engines": [
+      "el-tetris",
+      "search2",
+      "deep",
+      "jev",
+      "router:deep-wide:0.8"
+    ],
+    "tau_star": 0.8,
+    "tau_source": "default",
+    "tau_info": {
+      "source": "default",
+      "rejected": [
+        "results/quick/e5_router.json: no optimum for S2=deep-wide (has ['deep'])"
+      ]
+    },
+    "latency_crn": "sample seeded by (leaf engine, game seed, --seed, piece index)",
+    "ci": "Student-t 95% (none at n=1)",
+    "plan": {
+      "fast": [
+        1,
+        100
+      ],
+      "llm": [
+        1,
+        6
+      ],
+      "garbage": [
+        1,
+        60
+      ],
+      "sweep": [
+        1,
+        40
+      ]
+    },
+    "quick_levels": {
+      "llm": [
+        0,
+        9,
+        19,
+        29
+      ],
+      "garbage": [
+        0,
+        19
+      ],
+      "sweep": [
+        0,
+        9,
+        19,
+        29
+      ]
+    },
+    "questions": [
+      "action"
+    ],
+    "sweep": {
+      "engine": "deep",
+      "latencies_ms": [
+        1,
+        10,
+        50,
+        100,
+        200,
+        400,
+        800,
+        1600
+      ],
+      "levels": [
+        0,
+        9,
+        19,
+        29
+      ]
+    },
+    "seed": 0,
+    "latency": {
+      "source": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/results/quick/latency_traces.json",
+      "kind": "traces",
+      "from_e1": [
+        "deep",
+        "deep-wide",
+        "el-tetris",
+        "jev",
+        "llm-1.5b",
+        "llm-7b",
+        "random",
+        "search2"
+      ],
+      "fallback": {},
+      "e1_sources": {
+        "deep": {
+          "session": 0,
+          "metric": "cpu",
+          "cold_path": false,
+          "n": 60,
+          "load_mean": 124.41650390625,
+          "median_ms": 45.37350000000018,
+          "info": {
+            "engine": "deep",
+            "game": "tetris",
+            "beam1": 8,
+            "beam2": 6
+          }
+        },
+        "deep-wide": {
+          "session": 0,
+          "metric": "cpu",
+          "cold_path": false,
+          "n": 60,
+          "load_mean": 109.705322265625,
+          "median_ms": 169.0460000000007,
+          "info": {
+            "engine": "deep-wide",
+            "game": "tetris",
+            "beam1": 16,
+            "beam2": 12
+          }
+        },
+        "el-tetris": {
+          "session": 0,
+          "metric": "cpu",
+          "cold_path": false,
+          "n": 60,
+          "load_mean": 126.99755859375,
+          "median_ms": 0.27849999999995934,
+          "info": {
+            "engine": "el-tetris",
+            "game": "tetris"
+          }
+        },
+        "jev": {
+          "session": 0,
+          "metric": "cpu",
+          "cold_path": false,
+          "n": 60,
+          "load_mean": 97.5751953125,
+          "median_ms": 0.3700000000002035,
+          "info": {
+            "engine": "jev",
+            "game": "tetris",
+            "run": "main-deep",
+            "gen": 2,
+            "sha256": "61159c2f4badb123c2be2d2b69ceab36dc7476799e2c61254029ae4c0f457648",
+            "path": "runs/tetris/main-deep/gen_002/model.pt",
+            "is_champion": true
+          }
+        },
+        "llm-1.5b": {
+          "session": 0,
+          "metric": "wall",
+          "cold_path": false,
+          "n": 10,
+          "load_mean": 99.127685546875,
+          "median_ms": 1608.0161664867774,
+          "info": {
+            "engine": "llm-1.5b",
+            "model_id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+            "style": "index",
+            "game": "tetris"
+          }
+        },
+        "llm-7b": {
+          "session": 0,
+          "metric": "wall",
+          "cold_path": false,
+          "n": 9,
+          "load_mean": 111.77783203125,
+          "median_ms": 8997.928375029005,
+          "info": {
+            "engine": "llm-7b",
+            "model_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+            "style": "index",
+            "game": "tetris"
+          }
+        },
+        "random": {
+          "session": 0,
+          "metric": "cpu",
+          "cold_path": false,
+          "n": 60,
+          "load_mean": 126.99755859375,
+          "median_ms": 0.008000000000008,
+          "info": {
+            "engine": "random",
+            "game": "tetris"
+          }
+        },
+        "search2": {
+          "session": 0,
+          "metric": "cpu",
+          "cold_path": false,
+          "n": 60,
+          "load_mean": 126.99755859375,
+          "median_ms": 4.523499999999903,
+          "info": {
+            "engine": "search2",
+            "game": "tetris"
+          }
+        }
+      },
+      "clock": {
+        "deep": "cpu",
+        "deep-wide": "cpu",
+        "el-tetris": "cpu",
+        "jev": "cpu",
+        "llm-1.5b": "wall",
+        "llm-7b": "wall",
+        "random": "cpu",
+        "search2": "cpu"
+      },
+      "mode": "trace"
+    },
+    "decision_cache": true,
+    "skip_optimisation": true,
+    "seed_base": 7000000
+  },
+  "engines": {
+    "random": {
+      "engine": "random",
+      "game": "tetris",
+      "trace": {
+        "n": 60,
+        "mean": 0.00851666666667287,
+        "median": 0.008000000000008,
+        "p10": 0.006999999999868223,
+        "p90": 0.009999999999865672,
+        "p99": 0.01846000000008672,
+        "max": 0.022000000000188535
+      }
+    },
+    "el-tetris": {
+      "engine": "el-tetris",
+      "game": "tetris",
+      "trace": {
+        "n": 60,
+        "mean": 0.2951333333333342,
+        "median": 0.27849999999995934,
+        "p10": 0.17000000000000348,
+        "p90": 0.42719999999996094,
+        "p99": 0.561690000000028,
+        "max": 0.5669999999999842
+      }
+    },
+    "search2": {
+      "engine": "search2",
+      "game": "tetris",
+      "decision_cache": true,
+      "trace": {
+        "n": 60,
+        "mean": 5.741250000000035,
+        "median": 4.523499999999903,
+        "p10": 2.3028000000000937,
+        "p90": 9.632900000000122,
+        "p99": 29.66612999999997,
+        "max": 53.85200000000001
+      }
+    },
+    "deep": {
+      "engine": "deep",
+      "game": "tetris",
+      "beam1": 8,
+      "beam2": 6,
+      "decision_cache": true,
+      "trace": {
+        "n": 60,
+        "mean": 46.29741666666669,
+        "median": 45.37350000000018,
+        "p10": 15.977100000000146,
+        "p90": 79.35670000000022,
+        "p99": 116.88131999999969,
+        "max": 119.44899999999991
+      }
+    },
+    "deep-wide": {
+      "engine": "deep-wide",
+      "game": "tetris",
+      "beam1": 16,
+      "beam2": 12,
+      "decision_cache": true,
+      "trace": {
+        "n": 60,
+        "mean": 171.69056666666654,
+        "median": 169.0460000000007,
+        "p10": 50.57099999999953,
+        "p90": 306.62729999999993,
+        "p99": 362.1160300000003,
+        "max": 365.41000000000065
+      }
+    },
+    "jev": {
+      "engine": "jev-gen2",
+      "game": "tetris",
+      "run": "main-deep",
+      "gen": 2,
+      "sha256": "61159c2f4badb123c2be2d2b69ceab36dc7476799e2c61254029ae4c0f457648",
+      "path": "runs/tetris/main-deep/gen_002/model.pt",
+      "is_champion": true,
+      "trace": {
+        "n": 60,
+        "mean": 0.4301333333333268,
+        "median": 0.3700000000002035,
+        "p10": 0.2739000000008929,
+        "p90": 0.6429999999999936,
+        "p99": 1.3622100000004338,
+        "max": 1.4690000000001646
+      }
+    },
+    "router:deep-wide:0.8": {
+      "engine": "router:deep-wide:0.8",
+      "tau": 0.8,
+      "s1": {
+        "engine": "jev-gen2",
+        "game": "tetris",
+        "run": "main-deep",
+        "gen": 2,
+        "sha256": "61159c2f4badb123c2be2d2b69ceab36dc7476799e2c61254029ae4c0f457648",
+        "path": "runs/tetris/main-deep/gen_002/model.pt",
+        "is_champion": true,
+        "trace": {
+          "n": 60,
+          "mean": 0.4301333333333268,
+          "median": 0.3700000000002035,
+          "p10": 0.2739000000008929,
+          "p90": 0.6429999999999936,
+          "p99": 1.3622100000004338,
+          "max": 1.4690000000001646
+        }
+      },
+      "s2": {
+        "engine": "deep-wide",
+        "game": "tetris",
+        "beam1": 16,
+        "beam2": 12,
+        "decision_cache": true,
+        "trace": {
+          "n": 60,
+          "mean": 171.69056666666654,
+          "median": 169.0460000000007,
+          "p10": 50.57099999999953,
+          "p90": 306.62729999999993,
+          "p99": 362.1160300000003,
+          "max": 365.41000000000065
+        }
+      }
+    },
+    "llm-1.5b": {
+      "engine": "llm-1.5b",
+      "model_id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+      "style": "index",
+      "game": "tetris",
+      "trace": {
+        "n": 10,
+        "mean": 1428.3882249030285,
+        "median": 1608.0161664867774,
+        "p10": 868.8449172419496,
+        "p90": 1903.238137124572,
+        "p99": 1939.6663011272904,
+        "max": 1943.7138749053702
+      }
+    },
+    "llm-7b": {
+      "engine": "llm-7b",
+      "model_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+      "style": "index",
+      "game": "tetris",
+      "trace": {
+        "n": 9,
+        "mean": 7503.924786992785,
+        "median": 8997.928375029005,
+        "p10": 5309.531499398872,
+        "p90": 9305.269117187709,
+        "p99": 9412.461036695167,
+        "max": 9424.371249973774
+      }
+    }
+  },
+  "summary": [
+    {
+      "engine": "random",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 18.0,
+      "points_mean": 0.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.007499999999999791,
+      "latency_median_ms": 0.007500000000049134,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.004692459013313055
+    },
+    {
+      "engine": "random",
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 18.0,
+      "points_mean": 0.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.007499999999999791,
+      "latency_median_ms": 0.007500000000049134,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.22843775001820177
+    },
+    {
+      "engine": "random",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 18.0,
+      "points_mean": 0.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.007499999999999791,
+      "latency_median_ms": 0.007500000000049134,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.19297283398918808
+    },
+    {
+      "engine": "random",
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 18.0,
+      "points_mean": 0.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.007499999999999791,
+      "latency_median_ms": 0.007500000000049134,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.04281037498731166
+    },
+    {
+      "engine": "random",
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 18.0,
+      "points_mean": 0.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.007499999999999791,
+      "latency_median_ms": 0.007500000000049134,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.0048868340672925115
+    },
+    {
+      "engine": "random",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 18.0,
+      "points_mean": 0.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.007499999999999791,
+      "latency_median_ms": 0.007500000000049134,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.01688600005581975
+    },
+    {
+      "engine": "random",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 18.0,
+      "points_mean": 0.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 0.9444444444444444,
+        "path_blocked": 0.05555555555555555
+      },
+      "latency_mean_ms": 0.007499999999999791,
+      "latency_median_ms": 0.007500000000049134,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.0058412919752299786
+    },
+    {
+      "engine": "el-tetris",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 1780.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.3077099999999877,
+      "latency_median_ms": 0.29599999999985194,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.6250658340286463
+    },
+    {
+      "engine": "el-tetris",
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 10680.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.3077099999999877,
+      "latency_median_ms": 0.29599999999985194,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.5134760420769453
+    },
+    {
+      "engine": "el-tetris",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 17800.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.3077099999999877,
+      "latency_median_ms": 0.29599999999985194,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.9577313750050962
+    },
+    {
+      "engine": "el-tetris",
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 24920.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.3077099999999877,
+      "latency_median_ms": 0.29599999999985194,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.7049766670679674
+    },
+    {
+      "engine": "el-tetris",
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 30260.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.3077099999999877,
+      "latency_median_ms": 0.29599999999985194,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.8687780000036582
+    },
+    {
+      "engine": "el-tetris",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 35600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.3077099999999877,
+      "latency_median_ms": 0.29599999999985194,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.6827352090040222
+    },
+    {
+      "engine": "el-tetris",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 53400.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.3077099999999877,
+      "latency_median_ms": 0.29599999999985194,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.4239188339561224
+    },
+    {
+      "engine": "search2",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 1840.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 6.434970000000008,
+      "latency_median_ms": 4.5799999999998064,
+      "skipped_call_frac": 0.0,
+      "wall_s": 6.253982083988376
+    },
+    {
+      "engine": "search2",
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 11040.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 6.434970000000008,
+      "latency_median_ms": 4.5799999999998064,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.1344192080432549
+    },
+    {
+      "engine": "search2",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 18400.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 6.434970000000008,
+      "latency_median_ms": 4.5799999999998064,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.1877934169024229
+    },
+    {
+      "engine": "search2",
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 25760.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 6.434970000000008,
+      "latency_median_ms": 4.5799999999998064,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.16910004196688533
+    },
+    {
+      "engine": "search2",
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 31280.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 6.434970000000008,
+      "latency_median_ms": 4.5799999999998064,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.25383249996230006
+    },
+    {
+      "engine": "search2",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 36800.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 6.434970000000008,
+      "latency_median_ms": 4.5799999999998064,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.1447266669711098
+    },
+    {
+      "engine": "search2",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 38.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 38.0,
+      "per_seed": {
+        "7000000": 38
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 55200.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 6.434970000000008,
+      "latency_median_ms": 4.5799999999998064,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.09801062499172986
+    },
+    {
+      "engine": "deep",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 1600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 47.118,
+      "latency_median_ms": 45.79000000000022,
+      "skipped_call_frac": 0.0,
+      "wall_s": 46.65242458297871
+    },
+    {
+      "engine": "deep",
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 9600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 47.118,
+      "latency_median_ms": 45.79000000000022,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.17243883293122053
+    },
+    {
+      "engine": "deep",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 16000.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 47.118,
+      "latency_median_ms": 45.79000000000022,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.01328716694843024
+    },
+    {
+      "engine": "deep",
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 22400.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 47.118,
+      "latency_median_ms": 45.79000000000022,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.2068252090830356
+    },
+    {
+      "engine": "deep",
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 27200.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 47.118,
+      "latency_median_ms": 45.79000000000022,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.04790812497958541
+    },
+    {
+      "engine": "deep",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 32000.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 47.118,
+      "latency_median_ms": 45.79000000000022,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.11001616693101823
+    },
+    {
+      "engine": "deep",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 48000.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 47.118,
+      "latency_median_ms": 45.79000000000022,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.13258529198355973
+    },
+    {
+      "engine": "deep-wide",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 14.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 14.0,
+      "per_seed": {
+        "7000000": 14
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 580.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 181.98872499999987,
+      "latency_median_ms": 198.25049999999987,
+      "skipped_call_frac": 0.0,
+      "wall_s": 35.40886204096023
+    },
+    {
+      "engine": "deep-wide",
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 14.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 14.0,
+      "per_seed": {
+        "7000000": 14
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 3480.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 181.98872499999987,
+      "latency_median_ms": 198.25049999999987,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.0053344579646363854
+    },
+    {
+      "engine": "deep-wide",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 14.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 14.0,
+      "per_seed": {
+        "7000000": 14
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 5800.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 181.98872499999987,
+      "latency_median_ms": 198.25049999999987,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.048224707948975265
+    },
+    {
+      "engine": "deep-wide",
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 14.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 14.0,
+      "per_seed": {
+        "7000000": 14
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 8120.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 181.98872499999987,
+      "latency_median_ms": 198.25049999999987,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.0664215829456225
+    },
+    {
+      "engine": "deep-wide",
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 14.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 14.0,
+      "per_seed": {
+        "7000000": 14
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 9860.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 181.98872499999987,
+      "latency_median_ms": 198.25049999999987,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.007072916021570563
+    },
+    {
+      "engine": "deep-wide",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 14.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 14.0,
+      "per_seed": {
+        "7000000": 14
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 11600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 181.98872499999987,
+      "latency_median_ms": 198.25049999999987,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.02347749995533377
+    },
+    {
+      "engine": "deep-wide",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 13.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 13.0,
+      "per_seed": {
+        "7000000": 13
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 15600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 0.925,
+        "path_blocked": 0.075
+      },
+      "latency_mean_ms": 181.98872499999987,
+      "latency_median_ms": 198.25049999999987,
+      "skipped_call_frac": 0.0,
+      "wall_s": 7.765590625000186
+    },
+    {
+      "engine": "jev",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 1820.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.42877000000002496,
+      "latency_median_ms": 0.37600000000104217,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.22406124998815358
+    },
+    {
+      "engine": "jev",
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 10920.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.42877000000002496,
+      "latency_median_ms": 0.37600000000104217,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.2126896670088172
+    },
+    {
+      "engine": "jev",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 18200.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.42877000000002496,
+      "latency_median_ms": 0.37600000000104217,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.24567458394449204
+    },
+    {
+      "engine": "jev",
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 25480.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.42877000000002496,
+      "latency_median_ms": 0.37600000000104217,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.22380604199133813
+    },
+    {
+      "engine": "jev",
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 30940.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.42877000000002496,
+      "latency_median_ms": 0.37600000000104217,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.18362679099664092
+    },
+    {
+      "engine": "jev",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 36400.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.42877000000002496,
+      "latency_median_ms": 0.37600000000104217,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.32925741595681757
+    },
+    {
+      "engine": "jev",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 100.0,
+      "points_mean": 54600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.42877000000002496,
+      "latency_median_ms": 0.37600000000104217,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.23599700001068413
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 15.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 15.0,
+      "per_seed": {
+        "7000000": 15
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 123.40689999999988,
+      "latency_median_ms": 140.26449999999846,
+      "skipped_call_frac": 0.0,
+      "wall_s": 1.8086658749962226,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 15.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 15.0,
+      "per_seed": {
+        "7000000": 15
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 3600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 123.40689999999988,
+      "latency_median_ms": 140.26449999999846,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.05453816708177328,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 15.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 15.0,
+      "per_seed": {
+        "7000000": 15
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 6000.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 123.40689999999988,
+      "latency_median_ms": 140.26449999999846,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.16399795794859529,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 15.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 15.0,
+      "per_seed": {
+        "7000000": 15
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 8400.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 123.40689999999988,
+      "latency_median_ms": 140.26449999999846,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.1535294170025736,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 15.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 15.0,
+      "per_seed": {
+        "7000000": 15
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 10200.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 123.40689999999988,
+      "latency_median_ms": 140.26449999999846,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.09040820796508342,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 15.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 15.0,
+      "per_seed": {
+        "7000000": 15
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 12000.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 123.40689999999988,
+      "latency_median_ms": 140.26449999999846,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.0905677080154419,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "n": 1,
+      "lines_mean": 15.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 15.0,
+      "per_seed": {
+        "7000000": 15
+      },
+      "pieces_mean": 40.0,
+      "points_mean": 18000.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 0.975,
+        "path_blocked": 0.025
+      },
+      "latency_mean_ms": 112.50152499999986,
+      "latency_median_ms": 103.041499999998,
+      "skipped_call_frac": 0.0,
+      "wall_s": 5.814203207963146,
+      "escalation_rate": 0.675,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.675
+    },
+    {
+      "engine": "llm-1.5b",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 6,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 6.0,
+      "points_mean": 0.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 1555.0039233251784,
+      "latency_median_ms": 1803.4698329865932,
+      "skipped_call_frac": 0.0,
+      "wall_s": 20.817095708916895
+    },
+    {
+      "engine": "llm-1.5b",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 6,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 6.0,
+      "points_mean": 0.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 0.5,
+        "path_blocked": 0.16666666666666666,
+        "locked_before_answer": 0.3333333333333333
+      },
+      "latency_mean_ms": 1555.0039233251784,
+      "latency_median_ms": 1803.4698329865932,
+      "skipped_call_frac": 0.3333333333333333,
+      "wall_s": 5.643099042004906
+    },
+    {
+      "engine": "llm-1.5b",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 6,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 6.0,
+      "points_mean": 0.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 0.16666666666666666,
+        "locked_before_answer": 0.8333333333333334
+      },
+      "latency_mean_ms": 1555.0039233251784,
+      "latency_median_ms": 1803.4698329865932,
+      "skipped_call_frac": 0.8333333333333334,
+      "wall_s": 1.7949743339559063
+    },
+    {
+      "engine": "llm-1.5b",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 6,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 6.0,
+      "points_mean": 0.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 0.16666666666666666,
+        "locked_before_answer": 0.8333333333333334
+      },
+      "latency_mean_ms": 1555.0039233251784,
+      "latency_median_ms": 1803.4698329865932,
+      "skipped_call_frac": 0.8333333333333334,
+      "wall_s": 1.8115339170908555
+    },
+    {
+      "engine": "llm-7b",
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 6,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 6.0,
+      "points_mean": 0.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 7927.186235998913,
+      "latency_median_ms": 8997.928375029005,
+      "skipped_call_frac": 0.0,
+      "wall_s": 54.3530391670065
+    },
+    {
+      "engine": "llm-7b",
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 6,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 6.0,
+      "points_mean": 0.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "locked_before_answer": 1.0
+      },
+      "latency_mean_ms": 7927.186235998913,
+      "latency_median_ms": 8997.928375029005,
+      "skipped_call_frac": 1.0,
+      "wall_s": 0.0010856670560315251
+    },
+    {
+      "engine": "llm-7b",
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 6,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 6.0,
+      "points_mean": 0.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "locked_before_answer": 1.0
+      },
+      "latency_mean_ms": 7927.186235998913,
+      "latency_median_ms": 8997.928375029005,
+      "skipped_call_frac": 1.0,
+      "wall_s": 0.0009221250656992197
+    },
+    {
+      "engine": "llm-7b",
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 6,
+      "n": 1,
+      "lines_mean": 0.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 0.0,
+      "per_seed": {
+        "7000000": 0
+      },
+      "pieces_mean": 6.0,
+      "points_mean": 0.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "locked_before_answer": 1.0
+      },
+      "latency_mean_ms": 7927.186235998913,
+      "latency_median_ms": 8997.928375029005,
+      "skipped_call_frac": 1.0,
+      "wall_s": 0.0009067499777302146
+    },
+    {
+      "engine": "el-tetris",
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 32.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 32.0,
+      "per_seed": {
+        "7000000": 32
+      },
+      "pieces_mean": 60.0,
+      "points_mean": 1460.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.31643333333333235,
+      "latency_median_ms": 0.2995000000000081,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.025073542026802897
+    },
+    {
+      "engine": "el-tetris",
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 32.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 32.0,
+      "per_seed": {
+        "7000000": 32
+      },
+      "pieces_mean": 60.0,
+      "points_mean": 29200.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.31643333333333235,
+      "latency_median_ms": 0.2995000000000081,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.2792196659138426
+    },
+    {
+      "engine": "search2",
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 60.0,
+      "points_mean": 1900.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 5.975550000000003,
+      "latency_median_ms": 4.975500000000133,
+      "skipped_call_frac": 0.0,
+      "wall_s": 2.2751311670290306
+    },
+    {
+      "engine": "search2",
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 39.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 39.0,
+      "per_seed": {
+        "7000000": 39
+      },
+      "pieces_mean": 60.0,
+      "points_mean": 38000.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 5.975550000000003,
+      "latency_median_ms": 4.975500000000133,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.10863929206971079
+    },
+    {
+      "engine": "deep",
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 35.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 35.0,
+      "per_seed": {
+        "7000000": 35
+      },
+      "pieces_mean": 60.0,
+      "points_mean": 2560.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 45.938133333333354,
+      "latency_median_ms": 45.37350000000018,
+      "skipped_call_frac": 0.0,
+      "wall_s": 18.010271416977048
+    },
+    {
+      "engine": "deep",
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 35.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 35.0,
+      "per_seed": {
+        "7000000": 35
+      },
+      "pieces_mean": 60.0,
+      "points_mean": 51200.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 45.938133333333354,
+      "latency_median_ms": 45.37350000000018,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.07189658307470381
+    },
+    {
+      "engine": "jev",
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 10.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 10.0,
+      "per_seed": {
+        "7000000": 10
+      },
+      "pieces_mean": 33.0,
+      "points_mean": 420.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.4763939393939154,
+      "latency_median_ms": 0.3869999999999152,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.061938249971717596
+    },
+    {
+      "engine": "jev",
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 10.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 10.0,
+      "per_seed": {
+        "7000000": 10
+      },
+      "pieces_mean": 33.0,
+      "points_mean": 8400.0,
+      "topout_frac": 1.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 0.4763939393939154,
+      "latency_median_ms": 0.3869999999999152,
+      "skipped_call_frac": 0.0,
+      "wall_s": 0.07372858293820173
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 36.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 36.0,
+      "per_seed": {
+        "7000000": 36
+      },
+      "pieces_mean": 60.0,
+      "points_mean": 2600.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 1.0
+      },
+      "latency_mean_ms": 96.63478333333333,
+      "latency_median_ms": 47.133499999999714,
+      "skipped_call_frac": 0.0,
+      "wall_s": 29.69330066605471,
+      "escalation_rate": 0.5333333333333333,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.5333333333333333
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "n": 1,
+      "lines_mean": 32.0,
+      "lines_lo": null,
+      "lines_hi": null,
+      "lines_median": 32.0,
+      "per_seed": {
+        "7000000": 32
+      },
+      "pieces_mean": 60.0,
+      "points_mean": 28400.0,
+      "topout_frac": 0.0,
+      "reasons": {
+        "executed": 0.95,
+        "path_blocked": 0.05
+      },
+      "latency_mean_ms": 99.93439999999995,
+      "latency_median_ms": 67.69299999999933,
+      "skipped_call_frac": 0.0,
+      "wall_s": 16.850501667009667,
+      "escalation_rate": 0.5333333333333333,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.5333333333333333
+    }
+  ],
+  "episodes": [
+    {
+      "engine": "random",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 0,
+      "pieces": 18,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "executed": 18
+      },
+      "latency": {
+        "n": 18,
+        "mean": 0.007499999999999791,
+        "median": 0.007500000000049134,
+        "p10": 0.006699999999892903,
+        "p90": 0.008300000000049934,
+        "p99": 0.009000000000147779,
+        "max": 0.009000000000147779
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.004692459013313055
+    },
+    {
+      "engine": "random",
+      "seed": 7000000,
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 0,
+      "pieces": 18,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "executed": 18
+      },
+      "latency": {
+        "n": 18,
+        "mean": 0.007499999999999791,
+        "median": 0.007500000000049134,
+        "p10": 0.006699999999892903,
+        "p90": 0.008300000000049934,
+        "p99": 0.009000000000147779,
+        "max": 0.009000000000147779
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.22843775001820177
+    },
+    {
+      "engine": "random",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 0,
+      "pieces": 18,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "executed": 18
+      },
+      "latency": {
+        "n": 18,
+        "mean": 0.007499999999999791,
+        "median": 0.007500000000049134,
+        "p10": 0.006699999999892903,
+        "p90": 0.008300000000049934,
+        "p99": 0.009000000000147779,
+        "max": 0.009000000000147779
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.19297283398918808
+    },
+    {
+      "engine": "random",
+      "seed": 7000000,
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 0,
+      "pieces": 18,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "executed": 18
+      },
+      "latency": {
+        "n": 18,
+        "mean": 0.007499999999999791,
+        "median": 0.007500000000049134,
+        "p10": 0.006699999999892903,
+        "p90": 0.008300000000049934,
+        "p99": 0.009000000000147779,
+        "max": 0.009000000000147779
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.04281037498731166
+    },
+    {
+      "engine": "random",
+      "seed": 7000000,
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 0,
+      "pieces": 18,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "executed": 18
+      },
+      "latency": {
+        "n": 18,
+        "mean": 0.007499999999999791,
+        "median": 0.007500000000049134,
+        "p10": 0.006699999999892903,
+        "p90": 0.008300000000049934,
+        "p99": 0.009000000000147779,
+        "max": 0.009000000000147779
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0048868340672925115
+    },
+    {
+      "engine": "random",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 0,
+      "pieces": 18,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "executed": 18
+      },
+      "latency": {
+        "n": 18,
+        "mean": 0.007499999999999791,
+        "median": 0.007500000000049134,
+        "p10": 0.006699999999892903,
+        "p90": 0.008300000000049934,
+        "p99": 0.009000000000147779,
+        "max": 0.009000000000147779
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.01688600005581975
+    },
+    {
+      "engine": "random",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 0,
+      "pieces": 18,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "executed": 17,
+        "path_blocked": 1
+      },
+      "latency": {
+        "n": 18,
+        "mean": 0.007499999999999791,
+        "median": 0.007500000000049134,
+        "p10": 0.006699999999892903,
+        "p90": 0.008300000000049934,
+        "p99": 0.009000000000147779,
+        "max": 0.009000000000147779
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0058412919752299786
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 1780,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.3077099999999877,
+        "median": 0.29599999999985194,
+        "p10": 0.17000000000000348,
+        "p90": 0.4269999999999552,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.6250658340286463
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 10680,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.3077099999999877,
+        "median": 0.29599999999985194,
+        "p10": 0.17000000000000348,
+        "p90": 0.4269999999999552,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.5134760420769453
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 17800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.3077099999999877,
+        "median": 0.29599999999985194,
+        "p10": 0.17000000000000348,
+        "p90": 0.4269999999999552,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.9577313750050962
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 24920,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.3077099999999877,
+        "median": 0.29599999999985194,
+        "p10": 0.17000000000000348,
+        "p90": 0.4269999999999552,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.7049766670679674
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 30260,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.3077099999999877,
+        "median": 0.29599999999985194,
+        "p10": 0.17000000000000348,
+        "p90": 0.4269999999999552,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.8687780000036582
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 35600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.3077099999999877,
+        "median": 0.29599999999985194,
+        "p10": 0.17000000000000348,
+        "p90": 0.4269999999999552,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.6827352090040222
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 53400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.3077099999999877,
+        "median": 0.29599999999985194,
+        "p10": 0.17000000000000348,
+        "p90": 0.4269999999999552,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.4239188339561224
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 1840,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 6.434970000000008,
+        "median": 4.5799999999998064,
+        "p10": 2.3028000000000937,
+        "p90": 10.13490000000016,
+        "p99": 53.85200000000001,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 6.253982083988376
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 11040,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 6.434970000000008,
+        "median": 4.5799999999998064,
+        "p10": 2.3028000000000937,
+        "p90": 10.13490000000016,
+        "p99": 53.85200000000001,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.1344192080432549
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 18400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 6.434970000000008,
+        "median": 4.5799999999998064,
+        "p10": 2.3028000000000937,
+        "p90": 10.13490000000016,
+        "p99": 53.85200000000001,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.1877934169024229
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 25760,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 6.434970000000008,
+        "median": 4.5799999999998064,
+        "p10": 2.3028000000000937,
+        "p90": 10.13490000000016,
+        "p99": 53.85200000000001,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.16910004196688533
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 31280,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 6.434970000000008,
+        "median": 4.5799999999998064,
+        "p10": 2.3028000000000937,
+        "p90": 10.13490000000016,
+        "p99": 53.85200000000001,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.25383249996230006
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 36800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 6.434970000000008,
+        "median": 4.5799999999998064,
+        "p10": 2.3028000000000937,
+        "p90": 10.13490000000016,
+        "p99": 53.85200000000001,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.1447266669711098
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 38,
+      "pieces": 100,
+      "points": 55200,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 6.434970000000008,
+        "median": 4.5799999999998064,
+        "p10": 2.3028000000000937,
+        "p90": 10.13490000000016,
+        "p99": 53.85200000000001,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.09801062499172986
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 1600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 47.118,
+        "median": 45.79000000000022,
+        "p10": 18.823799999999746,
+        "p90": 68.6810000000003,
+        "p99": 115.14051999999958,
+        "max": 119.44899999999991
+      },
+      "skipped_calls": 0,
+      "wall_s": 46.65242458297871
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 9600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 47.118,
+        "median": 45.79000000000022,
+        "p10": 18.823799999999746,
+        "p90": 68.6810000000003,
+        "p99": 115.14051999999958,
+        "max": 119.44899999999991
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.17243883293122053
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 16000,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 47.118,
+        "median": 45.79000000000022,
+        "p10": 18.823799999999746,
+        "p90": 68.6810000000003,
+        "p99": 115.14051999999958,
+        "max": 119.44899999999991
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.01328716694843024
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 22400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 47.118,
+        "median": 45.79000000000022,
+        "p10": 18.823799999999746,
+        "p90": 68.6810000000003,
+        "p99": 115.14051999999958,
+        "max": 119.44899999999991
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.2068252090830356
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 27200,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 47.118,
+        "median": 45.79000000000022,
+        "p10": 18.823799999999746,
+        "p90": 68.6810000000003,
+        "p99": 115.14051999999958,
+        "max": 119.44899999999991
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.04790812497958541
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 32000,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 47.118,
+        "median": 45.79000000000022,
+        "p10": 18.823799999999746,
+        "p90": 68.6810000000003,
+        "p99": 115.14051999999958,
+        "max": 119.44899999999991
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.11001616693101823
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 48000,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 47.118,
+        "median": 45.79000000000022,
+        "p10": 18.823799999999746,
+        "p90": 68.6810000000003,
+        "p99": 115.14051999999958,
+        "max": 119.44899999999991
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.13258529198355973
+    },
+    {
+      "engine": "deep-wide",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 181.98872499999987,
+        "median": 198.25049999999987,
+        "p10": 61.55279999999977,
+        "p90": 283.86650000000026,
+        "p99": 337.74614999999943,
+        "max": 350.0759999999996
+      },
+      "skipped_calls": 0,
+      "wall_s": 35.40886204096023
+    },
+    {
+      "engine": "deep-wide",
+      "seed": 7000000,
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 3480,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 181.98872499999987,
+        "median": 198.25049999999987,
+        "p10": 61.55279999999977,
+        "p90": 283.86650000000026,
+        "p99": 337.74614999999943,
+        "max": 350.0759999999996
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0053344579646363854
+    },
+    {
+      "engine": "deep-wide",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 181.98872499999987,
+        "median": 198.25049999999987,
+        "p10": 61.55279999999977,
+        "p90": 283.86650000000026,
+        "p99": 337.74614999999943,
+        "max": 350.0759999999996
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.048224707948975265
+    },
+    {
+      "engine": "deep-wide",
+      "seed": 7000000,
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 8120,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 181.98872499999987,
+        "median": 198.25049999999987,
+        "p10": 61.55279999999977,
+        "p90": 283.86650000000026,
+        "p99": 337.74614999999943,
+        "max": 350.0759999999996
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0664215829456225
+    },
+    {
+      "engine": "deep-wide",
+      "seed": 7000000,
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 9860,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 181.98872499999987,
+        "median": 198.25049999999987,
+        "p10": 61.55279999999977,
+        "p90": 283.86650000000026,
+        "p99": 337.74614999999943,
+        "max": 350.0759999999996
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.007072916021570563
+    },
+    {
+      "engine": "deep-wide",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 11600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 181.98872499999987,
+        "median": 198.25049999999987,
+        "p10": 61.55279999999977,
+        "p90": 283.86650000000026,
+        "p99": 337.74614999999943,
+        "max": 350.0759999999996
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.02347749995533377
+    },
+    {
+      "engine": "deep-wide",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 13,
+      "pieces": 40,
+      "points": 15600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 37,
+        "path_blocked": 3
+      },
+      "latency": {
+        "n": 40,
+        "mean": 181.98872499999987,
+        "median": 198.25049999999987,
+        "p10": 61.55279999999977,
+        "p90": 283.86650000000026,
+        "p99": 337.74614999999943,
+        "max": 350.0759999999996
+      },
+      "skipped_calls": 0,
+      "wall_s": 7.765590625000186
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 1820,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.42877000000002496,
+        "median": 0.37600000000104217,
+        "p10": 0.28059999999925367,
+        "p90": 0.6429999999999938,
+        "p99": 1.2898100000006183,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.22406124998815358
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 10920,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.42877000000002496,
+        "median": 0.37600000000104217,
+        "p10": 0.28059999999925367,
+        "p90": 0.6429999999999938,
+        "p99": 1.2898100000006183,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.2126896670088172
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 18200,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.42877000000002496,
+        "median": 0.37600000000104217,
+        "p10": 0.28059999999925367,
+        "p90": 0.6429999999999938,
+        "p99": 1.2898100000006183,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.24567458394449204
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 25480,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.42877000000002496,
+        "median": 0.37600000000104217,
+        "p10": 0.28059999999925367,
+        "p90": 0.6429999999999938,
+        "p99": 1.2898100000006183,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.22380604199133813
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 30940,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.42877000000002496,
+        "median": 0.37600000000104217,
+        "p10": 0.28059999999925367,
+        "p90": 0.6429999999999938,
+        "p99": 1.2898100000006183,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.18362679099664092
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 36400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.42877000000002496,
+        "median": 0.37600000000104217,
+        "p10": 0.28059999999925367,
+        "p90": 0.6429999999999938,
+        "p99": 1.2898100000006183,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.32925741595681757
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 100,
+      "lines": 39,
+      "pieces": 100,
+      "points": 54600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 100
+      },
+      "latency": {
+        "n": 100,
+        "mean": 0.42877000000002496,
+        "median": 0.37600000000104217,
+        "p10": 0.28059999999925367,
+        "p90": 0.6429999999999938,
+        "p99": 1.2898100000006183,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.23599700001068413
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 15,
+      "pieces": 40,
+      "points": 600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 123.40689999999988,
+        "median": 140.26449999999846,
+        "p10": 0.38759999999946615,
+        "p90": 249.8297000000008,
+        "p99": 314.26851999999985,
+        "max": 318.8049999999993
+      },
+      "skipped_calls": 0,
+      "wall_s": 1.8086658749962226,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        2,
+        1,
+        5,
+        0,
+        3,
+        0,
+        4,
+        0,
+        3,
+        3,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 5,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 15,
+      "pieces": 40,
+      "points": 3600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 123.40689999999988,
+        "median": 140.26449999999846,
+        "p10": 0.38759999999946615,
+        "p90": 249.8297000000008,
+        "p99": 314.26851999999985,
+        "max": 318.8049999999993
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.05453816708177328,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        2,
+        1,
+        5,
+        0,
+        3,
+        0,
+        4,
+        0,
+        3,
+        3,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 15,
+      "pieces": 40,
+      "points": 6000,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 123.40689999999988,
+        "median": 140.26449999999846,
+        "p10": 0.38759999999946615,
+        "p90": 249.8297000000008,
+        "p99": 314.26851999999985,
+        "max": 318.8049999999993
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.16399795794859529,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        2,
+        1,
+        5,
+        0,
+        3,
+        0,
+        4,
+        0,
+        3,
+        3,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 13,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 15,
+      "pieces": 40,
+      "points": 8400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 123.40689999999988,
+        "median": 140.26449999999846,
+        "p10": 0.38759999999946615,
+        "p90": 249.8297000000008,
+        "p99": 314.26851999999985,
+        "max": 318.8049999999993
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.1535294170025736,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        2,
+        1,
+        5,
+        0,
+        3,
+        0,
+        4,
+        0,
+        3,
+        3,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 16,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 15,
+      "pieces": 40,
+      "points": 10200,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 123.40689999999988,
+        "median": 140.26449999999846,
+        "p10": 0.38759999999946615,
+        "p90": 249.8297000000008,
+        "p99": 314.26851999999985,
+        "max": 318.8049999999993
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.09040820796508342,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        2,
+        1,
+        5,
+        0,
+        3,
+        0,
+        4,
+        0,
+        3,
+        3,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 15,
+      "pieces": 40,
+      "points": 12000,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 123.40689999999988,
+        "median": 140.26449999999846,
+        "p10": 0.38759999999946615,
+        "p90": 249.8297000000008,
+        "p99": 314.26851999999985,
+        "max": 318.8049999999993
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0905677080154419,
+      "escalation_rate": 0.725,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.725,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        2,
+        1,
+        5,
+        0,
+        3,
+        0,
+        4,
+        0,
+        3,
+        3,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 15,
+      "pieces": 40,
+      "points": 18000,
+      "topped_out": false,
+      "reasons": {
+        "executed": 39,
+        "path_blocked": 1
+      },
+      "latency": {
+        "n": 40,
+        "mean": 112.50152499999986,
+        "median": 103.041499999998,
+        "p10": 0.36579999999961643,
+        "p90": 246.53959999999896,
+        "p99": 294.2841399999997,
+        "max": 318.8049999999993
+      },
+      "skipped_calls": 0,
+      "wall_s": 5.814203207963146,
+      "escalation_rate": 0.675,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.675,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        4,
+        0,
+        4,
+        0,
+        3,
+        0,
+        3,
+        3,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "engine": "llm-1.5b",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 6,
+      "lines": 0,
+      "pieces": 6,
+      "points": 0,
+      "topped_out": false,
+      "reasons": {
+        "executed": 6
+      },
+      "latency": {
+        "n": 6,
+        "mean": 1555.0039233251784,
+        "median": 1803.4698329865932,
+        "p10": 1032.7513329684734,
+        "p90": 1828.790604020469,
+        "p99": 1851.579297950957,
+        "max": 1854.1113750543445
+      },
+      "skipped_calls": 0,
+      "wall_s": 20.817095708916895
+    },
+    {
+      "engine": "llm-1.5b",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 6,
+      "lines": 0,
+      "pieces": 6,
+      "points": 0,
+      "topped_out": false,
+      "reasons": {
+        "executed": 3,
+        "path_blocked": 1,
+        "locked_before_answer": 2
+      },
+      "latency": {
+        "n": 6,
+        "mean": 1555.0039233251784,
+        "median": 1803.4698329865932,
+        "p10": 1032.7513329684734,
+        "p90": 1828.790604020469,
+        "p99": 1851.579297950957,
+        "max": 1854.1113750543445
+      },
+      "skipped_calls": 2,
+      "wall_s": 5.643099042004906
+    },
+    {
+      "engine": "llm-1.5b",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 6,
+      "lines": 0,
+      "pieces": 6,
+      "points": 0,
+      "topped_out": false,
+      "reasons": {
+        "locked_before_answer": 5,
+        "executed": 1
+      },
+      "latency": {
+        "n": 6,
+        "mean": 1555.0039233251784,
+        "median": 1803.4698329865932,
+        "p10": 1032.7513329684734,
+        "p90": 1828.790604020469,
+        "p99": 1851.579297950957,
+        "max": 1854.1113750543445
+      },
+      "skipped_calls": 5,
+      "wall_s": 1.7949743339559063
+    },
+    {
+      "engine": "llm-1.5b",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 6,
+      "lines": 0,
+      "pieces": 6,
+      "points": 0,
+      "topped_out": false,
+      "reasons": {
+        "locked_before_answer": 5,
+        "executed": 1
+      },
+      "latency": {
+        "n": 6,
+        "mean": 1555.0039233251784,
+        "median": 1803.4698329865932,
+        "p10": 1032.7513329684734,
+        "p90": 1828.790604020469,
+        "p99": 1851.579297950957,
+        "max": 1854.1113750543445
+      },
+      "skipped_calls": 5,
+      "wall_s": 1.8115339170908555
+    },
+    {
+      "engine": "llm-7b",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 6,
+      "lines": 0,
+      "pieces": 6,
+      "points": 0,
+      "topped_out": false,
+      "reasons": {
+        "executed": 6
+      },
+      "latency": {
+        "n": 6,
+        "mean": 7927.186235998913,
+        "median": 8997.928375029005,
+        "p10": 5688.346395501867,
+        "p90": 9095.283937465865,
+        "p99": 9182.90394365904,
+        "max": 9192.639499902725
+      },
+      "skipped_calls": 0,
+      "wall_s": 54.3530391670065
+    },
+    {
+      "engine": "llm-7b",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 6,
+      "lines": 0,
+      "pieces": 6,
+      "points": 0,
+      "topped_out": false,
+      "reasons": {
+        "locked_before_answer": 6
+      },
+      "latency": {
+        "n": 6,
+        "mean": 7927.186235998913,
+        "median": 8997.928375029005,
+        "p10": 5688.346395501867,
+        "p90": 9095.283937465865,
+        "p99": 9182.90394365904,
+        "max": 9192.639499902725
+      },
+      "skipped_calls": 6,
+      "wall_s": 0.0010856670560315251
+    },
+    {
+      "engine": "llm-7b",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 6,
+      "lines": 0,
+      "pieces": 6,
+      "points": 0,
+      "topped_out": false,
+      "reasons": {
+        "locked_before_answer": 6
+      },
+      "latency": {
+        "n": 6,
+        "mean": 7927.186235998913,
+        "median": 8997.928375029005,
+        "p10": 5688.346395501867,
+        "p90": 9095.283937465865,
+        "p99": 9182.90394365904,
+        "max": 9192.639499902725
+      },
+      "skipped_calls": 6,
+      "wall_s": 0.0009221250656992197
+    },
+    {
+      "engine": "llm-7b",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 6,
+      "lines": 0,
+      "pieces": 6,
+      "points": 0,
+      "topped_out": false,
+      "reasons": {
+        "locked_before_answer": 6
+      },
+      "latency": {
+        "n": 6,
+        "mean": 7927.186235998913,
+        "median": 8997.928375029005,
+        "p10": 5688.346395501867,
+        "p90": 9095.283937465865,
+        "p99": 9182.90394365904,
+        "max": 9192.639499902725
+      },
+      "skipped_calls": 6,
+      "wall_s": 0.0009067499777302146
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 32,
+      "pieces": 60,
+      "points": 1460,
+      "topped_out": false,
+      "reasons": {
+        "executed": 60
+      },
+      "latency": {
+        "n": 60,
+        "mean": 0.31643333333333235,
+        "median": 0.2995000000000081,
+        "p10": 0.17000000000000348,
+        "p90": 0.4272999999999749,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.025073542026802897
+    },
+    {
+      "engine": "el-tetris",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 32,
+      "pieces": 60,
+      "points": 29200,
+      "topped_out": false,
+      "reasons": {
+        "executed": 60
+      },
+      "latency": {
+        "n": 60,
+        "mean": 0.31643333333333235,
+        "median": 0.2995000000000081,
+        "p10": 0.17000000000000348,
+        "p90": 0.4272999999999749,
+        "p99": 0.5669999999999842,
+        "max": 0.5669999999999842
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.2792196659138426
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 39,
+      "pieces": 60,
+      "points": 1900,
+      "topped_out": false,
+      "reasons": {
+        "executed": 60
+      },
+      "latency": {
+        "n": 60,
+        "mean": 5.975550000000003,
+        "median": 4.975500000000133,
+        "p10": 1.8929999999999225,
+        "p90": 10.13490000000015,
+        "p99": 29.66612999999997,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 2.2751311670290306
+    },
+    {
+      "engine": "search2",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 39,
+      "pieces": 60,
+      "points": 38000,
+      "topped_out": false,
+      "reasons": {
+        "executed": 60
+      },
+      "latency": {
+        "n": 60,
+        "mean": 5.975550000000003,
+        "median": 4.975500000000133,
+        "p10": 1.8929999999999225,
+        "p90": 10.13490000000015,
+        "p99": 29.66612999999997,
+        "max": 53.85200000000001
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.10863929206971079
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 35,
+      "pieces": 60,
+      "points": 2560,
+      "topped_out": false,
+      "reasons": {
+        "executed": 60
+      },
+      "latency": {
+        "n": 60,
+        "mean": 45.938133333333354,
+        "median": 45.37350000000018,
+        "p10": 18.92189999999987,
+        "p90": 67.78800000000018,
+        "p99": 100.87917999999976,
+        "max": 115.09699999999955
+      },
+      "skipped_calls": 0,
+      "wall_s": 18.010271416977048
+    },
+    {
+      "engine": "deep",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 35,
+      "pieces": 60,
+      "points": 51200,
+      "topped_out": false,
+      "reasons": {
+        "executed": 60
+      },
+      "latency": {
+        "n": 60,
+        "mean": 45.938133333333354,
+        "median": 45.37350000000018,
+        "p10": 18.92189999999987,
+        "p90": 67.78800000000018,
+        "p99": 100.87917999999976,
+        "max": 115.09699999999955
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.07189658307470381
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 10,
+      "pieces": 33,
+      "points": 420,
+      "topped_out": true,
+      "reasons": {
+        "executed": 33
+      },
+      "latency": {
+        "n": 33,
+        "mean": 0.4763939393939154,
+        "median": 0.3869999999999152,
+        "p10": 0.2819999999992717,
+        "p90": 0.6780000000006225,
+        "p99": 1.341639999999984,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.061938249971717596
+    },
+    {
+      "engine": "jev",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 10,
+      "pieces": 33,
+      "points": 8400,
+      "topped_out": true,
+      "reasons": {
+        "executed": 33
+      },
+      "latency": {
+        "n": 33,
+        "mean": 0.4763939393939154,
+        "median": 0.3869999999999152,
+        "p10": 0.2819999999992717,
+        "p90": 0.6780000000006225,
+        "p99": 1.341639999999984,
+        "max": 1.4690000000001646
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.07372858293820173
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 36,
+      "pieces": 60,
+      "points": 2600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 60
+      },
+      "latency": {
+        "n": 60,
+        "mean": 96.63478333333333,
+        "median": 47.133499999999714,
+        "p10": 0.29520000000040625,
+        "p90": 252.66390000000064,
+        "p99": 331.7753499999991,
+        "max": 350.439999999999
+      },
+      "skipped_calls": 0,
+      "wall_s": 29.69330066605471,
+      "escalation_rate": 0.5333333333333333,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.5333333333333333,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        4,
+        4,
+        4,
+        2,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        2,
+        1,
+        1,
+        5,
+        11
+      ]
+    },
+    {
+      "engine": "router:deep-wide:0.8",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "garbage",
+      "max_pieces": 60,
+      "lines": 32,
+      "pieces": 60,
+      "points": 28400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 57,
+        "path_blocked": 3
+      },
+      "latency": {
+        "n": 60,
+        "mean": 99.93439999999995,
+        "median": 67.69299999999933,
+        "p10": 0.29600000000051807,
+        "p90": 252.68180000000058,
+        "p99": 331.7753499999991,
+        "max": 350.439999999999
+      },
+      "skipped_calls": 0,
+      "wall_s": 16.850501667009667,
+      "escalation_rate": 0.5333333333333333,
+      "deadline_skip_rate": 0.0,
+      "s2_late_rate": 0.0,
+      "low_conf_rate": 0.5333333333333333,
+      "conf_hist": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        4,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        3,
+        3,
+        2,
+        1,
+        3,
+        9
+      ]
+    },
+    {
+      "engine": "deep@1ms",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 1.0,
+        "median": 1.0,
+        "p10": 1.0,
+        "p90": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.004917499958537519
+    },
+    {
+      "engine": "deep@10ms",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 10.0,
+        "median": 10.0,
+        "p10": 10.0,
+        "p90": 10.0,
+        "p99": 10.0,
+        "max": 10.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.09107804205268621
+    },
+    {
+      "engine": "deep@50ms",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 50.0,
+        "median": 50.0,
+        "p10": 50.0,
+        "p90": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0055197919718921185
+    },
+    {
+      "engine": "deep@100ms",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 100.0,
+        "median": 100.0,
+        "p10": 100.0,
+        "p90": 100.0,
+        "p99": 100.0,
+        "max": 100.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.004738040966913104
+    },
+    {
+      "engine": "deep@200ms",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 200.0,
+        "median": 200.0,
+        "p10": 200.0,
+        "p90": 200.0,
+        "p99": 200.0,
+        "max": 200.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.17227508302312344
+    },
+    {
+      "engine": "deep@400ms",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 400.0,
+        "median": 400.0,
+        "p10": 400.0,
+        "p90": 400.0,
+        "p99": 400.0,
+        "max": 400.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.004785165889188647
+    },
+    {
+      "engine": "deep@800ms",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 800.0,
+        "median": 800.0,
+        "p10": 800.0,
+        "p90": 800.0,
+        "p99": 800.0,
+        "max": 800.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.02440266590565443
+    },
+    {
+      "engine": "deep@1600ms",
+      "seed": 7000000,
+      "level": 0,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 580,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 1600.0,
+        "median": 1600.0,
+        "p10": 1600.0,
+        "p90": 1600.0,
+        "p99": 1600.0,
+        "max": 1600.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.006598667008802295
+    },
+    {
+      "engine": "deep@1ms",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 1.0,
+        "median": 1.0,
+        "p10": 1.0,
+        "p90": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.12210849998518825
+    },
+    {
+      "engine": "deep@10ms",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 10.0,
+        "median": 10.0,
+        "p10": 10.0,
+        "p90": 10.0,
+        "p99": 10.0,
+        "max": 10.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.005837874952703714
+    },
+    {
+      "engine": "deep@50ms",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 50.0,
+        "median": 50.0,
+        "p10": 50.0,
+        "p90": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.08603579201735556
+    },
+    {
+      "engine": "deep@100ms",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 100.0,
+        "median": 100.0,
+        "p10": 100.0,
+        "p90": 100.0,
+        "p99": 100.0,
+        "max": 100.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0063888749573379755
+    },
+    {
+      "engine": "deep@200ms",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 200.0,
+        "median": 200.0,
+        "p10": 200.0,
+        "p90": 200.0,
+        "p99": 200.0,
+        "max": 200.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0801946670981124
+    },
+    {
+      "engine": "deep@400ms",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 400.0,
+        "median": 400.0,
+        "p10": 400.0,
+        "p90": 400.0,
+        "p99": 400.0,
+        "max": 400.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.0323668330674991
+    },
+    {
+      "engine": "deep@800ms",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 800.0,
+        "median": 800.0,
+        "p10": 800.0,
+        "p90": 800.0,
+        "p99": 800.0,
+        "max": 800.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.006520875031128526
+    },
+    {
+      "engine": "deep@1600ms",
+      "seed": 7000000,
+      "level": 9,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 5800,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 1600.0,
+        "median": 1600.0,
+        "p10": 1600.0,
+        "p90": 1600.0,
+        "p99": 1600.0,
+        "max": 1600.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.05541862500831485
+    },
+    {
+      "engine": "deep@1ms",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 11600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 1.0,
+        "median": 1.0,
+        "p10": 1.0,
+        "p90": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.004674499970860779
+    },
+    {
+      "engine": "deep@10ms",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 11600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 10.0,
+        "median": 10.0,
+        "p10": 10.0,
+        "p90": 10.0,
+        "p99": 10.0,
+        "max": 10.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.004602500004693866
+    },
+    {
+      "engine": "deep@50ms",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 11600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 50.0,
+        "median": 50.0,
+        "p10": 50.0,
+        "p90": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.054691749974153936
+    },
+    {
+      "engine": "deep@100ms",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 11600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 100.0,
+        "median": 100.0,
+        "p10": 100.0,
+        "p90": 100.0,
+        "p99": 100.0,
+        "max": 100.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.10033245896920562
+    },
+    {
+      "engine": "deep@200ms",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 11600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 200.0,
+        "median": 200.0,
+        "p10": 200.0,
+        "p90": 200.0,
+        "p99": 200.0,
+        "max": 200.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.08688391698524356
+    },
+    {
+      "engine": "deep@400ms",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 11600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 400.0,
+        "median": 400.0,
+        "p10": 400.0,
+        "p90": 400.0,
+        "p99": 400.0,
+        "max": 400.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.005482709035277367
+    },
+    {
+      "engine": "deep@800ms",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 2,
+      "pieces": 24,
+      "points": 2000,
+      "topped_out": true,
+      "reasons": {
+        "executed": 12,
+        "path_blocked": 6,
+        "locked_during_input": 1,
+        "locked_before_answer": 5
+      },
+      "latency": {
+        "n": 24,
+        "mean": 800.0,
+        "median": 800.0,
+        "p10": 800.0,
+        "p90": 800.0,
+        "p99": 800.0,
+        "max": 800.0
+      },
+      "skipped_calls": 5,
+      "wall_s": 5.163465833058581
+    },
+    {
+      "engine": "deep@1600ms",
+      "seed": 7000000,
+      "level": 19,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 0,
+      "pieces": 12,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "locked_before_answer": 12
+      },
+      "latency": {
+        "n": 12,
+        "mean": 1600.0,
+        "median": 1600.0,
+        "p10": 1600.0,
+        "p90": 1600.0,
+        "p99": 1600.0,
+        "max": 1600.0
+      },
+      "skipped_calls": 12,
+      "wall_s": 0.001997333951294422
+    },
+    {
+      "engine": "deep@1ms",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 17400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 1.0,
+        "median": 1.0,
+        "p10": 1.0,
+        "p90": 1.0,
+        "p99": 1.0,
+        "max": 1.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.006361000007018447
+    },
+    {
+      "engine": "deep@10ms",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 17400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 10.0,
+        "median": 10.0,
+        "p10": 10.0,
+        "p90": 10.0,
+        "p99": 10.0,
+        "max": 10.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.08586308301892132
+    },
+    {
+      "engine": "deep@50ms",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 17400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 50.0,
+        "median": 50.0,
+        "p10": 50.0,
+        "p90": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.005336166941560805
+    },
+    {
+      "engine": "deep@100ms",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 14,
+      "pieces": 40,
+      "points": 17400,
+      "topped_out": false,
+      "reasons": {
+        "executed": 40
+      },
+      "latency": {
+        "n": 40,
+        "mean": 100.0,
+        "median": 100.0,
+        "p10": 100.0,
+        "p90": 100.0,
+        "p99": 100.0,
+        "max": 100.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.006428292021155357
+    },
+    {
+      "engine": "deep@200ms",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 15,
+      "pieces": 40,
+      "points": 18600,
+      "topped_out": false,
+      "reasons": {
+        "executed": 39,
+        "path_blocked": 1
+      },
+      "latency": {
+        "n": 40,
+        "mean": 200.0,
+        "median": 200.0,
+        "p10": 200.0,
+        "p90": 200.0,
+        "p99": 200.0,
+        "max": 200.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 0.9787922080140561
+    },
+    {
+      "engine": "deep@400ms",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 2,
+      "pieces": 40,
+      "points": 3000,
+      "topped_out": false,
+      "reasons": {
+        "executed": 27,
+        "path_blocked": 13
+      },
+      "latency": {
+        "n": 40,
+        "mean": 400.0,
+        "median": 400.0,
+        "p10": 400.0,
+        "p90": 400.0,
+        "p99": 400.0,
+        "max": 400.0
+      },
+      "skipped_calls": 0,
+      "wall_s": 6.092793375020847
+    },
+    {
+      "engine": "deep@800ms",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 0,
+      "pieces": 12,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "locked_during_input": 2,
+        "locked_before_answer": 10
+      },
+      "latency": {
+        "n": 12,
+        "mean": 800.0,
+        "median": 800.0,
+        "p10": 800.0,
+        "p90": 800.0,
+        "p99": 800.0,
+        "max": 800.0
+      },
+      "skipped_calls": 10,
+      "wall_s": 0.24768341705203056
+    },
+    {
+      "engine": "deep@1600ms",
+      "seed": 7000000,
+      "level": 29,
+      "variant": "clean",
+      "max_pieces": 40,
+      "lines": 0,
+      "pieces": 12,
+      "points": 0,
+      "topped_out": true,
+      "reasons": {
+        "locked_before_answer": 12
+      },
+      "latency": {
+        "n": 12,
+        "mean": 1600.0,
+        "median": 1600.0,
+        "p10": 1600.0,
+        "p90": 1600.0,
+        "p99": 1600.0,
+        "max": 1600.0
+      },
+      "skipped_calls": 12,
+      "wall_s": 0.03131012502126396
+    }
+  ],
+  "sweep": {
+    "engine": "deep",
+    "latencies_ms": [
+      1,
+      10,
+      50,
+      100,
+      200,
+      400,
+      800,
+      1600
+    ],
+    "levels": [
+      0,
+      9,
+      19,
+      29
+    ],
+    "seeds": [
+      7000000
+    ],
+    "max_pieces": 40,
+    "cells": [
+      {
+        "engine": "deep",
+        "latency_ms": 1,
+        "level": 0,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 580.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 1.0,
+        "latency_median_ms": 1.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.004917499958537519
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 10,
+        "level": 0,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 580.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 10.0,
+        "latency_median_ms": 10.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.09107804205268621
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 50,
+        "level": 0,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 580.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 50.0,
+        "latency_median_ms": 50.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.0055197919718921185
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 100,
+        "level": 0,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 580.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 100.0,
+        "latency_median_ms": 100.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.004738040966913104
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 200,
+        "level": 0,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 580.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 200.0,
+        "latency_median_ms": 200.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.17227508302312344
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 400,
+        "level": 0,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 580.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 400.0,
+        "latency_median_ms": 400.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.004785165889188647
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 800,
+        "level": 0,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 580.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 800.0,
+        "latency_median_ms": 800.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.02440266590565443
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 1600,
+        "level": 0,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 580.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 1600.0,
+        "latency_median_ms": 1600.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.006598667008802295
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 1,
+        "level": 9,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 5800.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 1.0,
+        "latency_median_ms": 1.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.12210849998518825
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 10,
+        "level": 9,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 5800.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 10.0,
+        "latency_median_ms": 10.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.005837874952703714
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 50,
+        "level": 9,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 5800.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 50.0,
+        "latency_median_ms": 50.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.08603579201735556
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 100,
+        "level": 9,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 5800.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 100.0,
+        "latency_median_ms": 100.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.0063888749573379755
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 200,
+        "level": 9,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 5800.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 200.0,
+        "latency_median_ms": 200.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.0801946670981124
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 400,
+        "level": 9,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 5800.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 400.0,
+        "latency_median_ms": 400.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.0323668330674991
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 800,
+        "level": 9,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 5800.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 800.0,
+        "latency_median_ms": 800.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.006520875031128526
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 1600,
+        "level": 9,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 5800.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 1600.0,
+        "latency_median_ms": 1600.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.05541862500831485
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 1,
+        "level": 19,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 11600.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 1.0,
+        "latency_median_ms": 1.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.004674499970860779
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 10,
+        "level": 19,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 11600.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 10.0,
+        "latency_median_ms": 10.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.004602500004693866
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 50,
+        "level": 19,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 11600.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 50.0,
+        "latency_median_ms": 50.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.054691749974153936
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 100,
+        "level": 19,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 11600.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 100.0,
+        "latency_median_ms": 100.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.10033245896920562
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 200,
+        "level": 19,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 11600.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 200.0,
+        "latency_median_ms": 200.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.08688391698524356
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 400,
+        "level": 19,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 11600.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 400.0,
+        "latency_median_ms": 400.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.005482709035277367
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 800,
+        "level": 19,
+        "n": 1,
+        "lines_mean": 2.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 2.0,
+        "per_seed": {
+          "7000000": 2
+        },
+        "pieces_mean": 24.0,
+        "points_mean": 2000.0,
+        "topout_frac": 1.0,
+        "reasons": {
+          "executed": 0.5,
+          "path_blocked": 0.25,
+          "locked_during_input": 0.041666666666666664,
+          "locked_before_answer": 0.20833333333333334
+        },
+        "latency_mean_ms": 800.0,
+        "latency_median_ms": 800.0,
+        "skipped_call_frac": 0.20833333333333334,
+        "wall_s": 5.163465833058581
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 1600,
+        "level": 19,
+        "n": 1,
+        "lines_mean": 0.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 0.0,
+        "per_seed": {
+          "7000000": 0
+        },
+        "pieces_mean": 12.0,
+        "points_mean": 0.0,
+        "topout_frac": 1.0,
+        "reasons": {
+          "locked_before_answer": 1.0
+        },
+        "latency_mean_ms": 1600.0,
+        "latency_median_ms": 1600.0,
+        "skipped_call_frac": 1.0,
+        "wall_s": 0.001997333951294422
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 1,
+        "level": 29,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 17400.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 1.0,
+        "latency_median_ms": 1.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.006361000007018447
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 10,
+        "level": 29,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 17400.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 10.0,
+        "latency_median_ms": 10.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.08586308301892132
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 50,
+        "level": 29,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 17400.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 50.0,
+        "latency_median_ms": 50.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.005336166941560805
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 100,
+        "level": 29,
+        "n": 1,
+        "lines_mean": 14.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 14.0,
+        "per_seed": {
+          "7000000": 14
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 17400.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 1.0
+        },
+        "latency_mean_ms": 100.0,
+        "latency_median_ms": 100.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.006428292021155357
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 200,
+        "level": 29,
+        "n": 1,
+        "lines_mean": 15.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 15.0,
+        "per_seed": {
+          "7000000": 15
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 18600.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 0.975,
+          "path_blocked": 0.025
+        },
+        "latency_mean_ms": 200.0,
+        "latency_median_ms": 200.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 0.9787922080140561
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 400,
+        "level": 29,
+        "n": 1,
+        "lines_mean": 2.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 2.0,
+        "per_seed": {
+          "7000000": 2
+        },
+        "pieces_mean": 40.0,
+        "points_mean": 3000.0,
+        "topout_frac": 0.0,
+        "reasons": {
+          "executed": 0.675,
+          "path_blocked": 0.325
+        },
+        "latency_mean_ms": 400.0,
+        "latency_median_ms": 400.0,
+        "skipped_call_frac": 0.0,
+        "wall_s": 6.092793375020847
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 800,
+        "level": 29,
+        "n": 1,
+        "lines_mean": 0.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 0.0,
+        "per_seed": {
+          "7000000": 0
+        },
+        "pieces_mean": 12.0,
+        "points_mean": 0.0,
+        "topout_frac": 1.0,
+        "reasons": {
+          "locked_during_input": 0.16666666666666666,
+          "locked_before_answer": 0.8333333333333334
+        },
+        "latency_mean_ms": 800.0,
+        "latency_median_ms": 800.0,
+        "skipped_call_frac": 0.8333333333333334,
+        "wall_s": 0.24768341705203056
+      },
+      {
+        "engine": "deep",
+        "latency_ms": 1600,
+        "level": 29,
+        "n": 1,
+        "lines_mean": 0.0,
+        "lines_lo": null,
+        "lines_hi": null,
+        "lines_median": 0.0,
+        "per_seed": {
+          "7000000": 0
+        },
+        "pieces_mean": 12.0,
+        "points_mean": 0.0,
+        "topout_frac": 1.0,
+        "reasons": {
+          "locked_before_answer": 1.0
+        },
+        "latency_mean_ms": 1600.0,
+        "latency_median_ms": 1600.0,
+        "skipped_call_frac": 1.0,
+        "wall_s": 0.03131012502126396
+      }
+    ]
+  },
+  "cache": {
+    "search2": {
+      "hits": 660,
+      "misses": 160,
+      "size": 160
+    },
+    "deep": {
+      "hits": 1759,
+      "misses": 202,
+      "size": 202
+    },
+    "deep-wide": {
+      "hits": 444,
+      "misses": 101,
+      "size": 101
+    }
+  },
+  "jev_pin": {
+    "gen": 2,
+    "sha256": "61159c2f4badb123c2be2d2b69ceab36dc7476799e2c61254029ae4c0f457648",
+    "run": "main-deep",
+    "pinned_by": "cli",
+    "champion_at_end": 2,
+    "champion_changed": false
+  },
+  "elapsed_s": 278.9044582499191
+}

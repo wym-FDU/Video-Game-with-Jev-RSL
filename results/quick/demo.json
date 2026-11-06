@@ -1,0 +1,423 @@
+{
+  "experiment": "demo",
+  "quick": true,
+  "machine": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      167.36767578125,
+      135.2646484375,
+      152.0341796875
+    ],
+    "timestamp": "2026-11-06T01:36:31+08:00",
+    "unix_time": 1793900191.966779
+  },
+  "machine_start": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      124.82958984375,
+      117.85205078125,
+      148.65087890625
+    ],
+    "timestamp": "2026-11-06T01:34:53+08:00",
+    "unix_time": 1793900093.027214
+  },
+  "config": {
+    "seed": 0,
+    "quick": true,
+    "live": false,
+    "engines": [
+      "jev",
+      "llm-1.5b",
+      "deep-wide"
+    ],
+    "level": 19,
+    "pieces": 30,
+    "fps": 3.0,
+    "traces": null,
+    "metric": "wall",
+    "gen_tetris": null,
+    "gen_backgammon": null,
+    "run_tetris": null,
+    "run_backgammon": null
+  },
+  "figures": {
+    "architecture": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/figures/quick/architecture.png",
+    "demo_jev_probs": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/figures/quick/demo_jev_probs.png",
+    "demo_bg_probs": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/figures/quick/demo_bg_probs.png",
+    "demo_tetris_realtime": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/figures/quick/demo_tetris_realtime.gif",
+    "keyframes": [
+      "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/figures/quick/demo_tetris_frame_05.png",
+      "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/figures/quick/demo_tetris_frame_16.png",
+      "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/figures/quick/demo_tetris_frame_30.png"
+    ]
+  },
+  "tetris_decision": {
+    "seed": 7000100,
+    "piece": 52,
+    "top5": [
+      {
+        "id": "r0x6",
+        "label": "S rotation 0, leftmost column 6",
+        "p": 0.6109989299832298
+      },
+      {
+        "id": "r1x0",
+        "label": "S rotation 1, leftmost column 0",
+        "p": 0.13762296144677194
+      },
+      {
+        "id": "r0x3",
+        "label": "S rotation 0, leftmost column 3",
+        "p": 0.06270854953908792
+      },
+      {
+        "id": "r0x1",
+        "label": "S rotation 0, leftmost column 1",
+        "p": 0.040800869959102766
+      },
+      {
+        "id": "r1x6",
+        "label": "S rotation 1, leftmost column 6",
+        "p": 0.0361197074665185
+      }
+    ],
+    "choice": "r0x6",
+    "confidence": 0.4880851000995633,
+    "danger": 6.473469964130008e-05,
+    "health": {
+      "critical": 5.898444587741731e-06,
+      "poor": 3.9158243022257625e-05,
+      "ok": 5.150360328055988e-07,
+      "good": 0.03877199126569918,
+      "excellent": 0.9611824370106581
+    },
+    "health_score": 3.961085910154818,
+    "n_options": 17,
+    "latency_ms": 0.3890830557793379,
+    "danger_check": {
+      "ok": true,
+      "n": 80,
+      "frac_over": 0.0,
+      "frac_under": 0.9625,
+      "topped_out": false,
+      "mean": 0.01922869596980873,
+      "threshold": [
+        0.9,
+        0.95
+      ]
+    }
+  },
+  "bg_decision": {
+    "seed": 7500000,
+    "turn": 23,
+    "dice": [
+      2,
+      4
+    ],
+    "top5": [
+      {
+        "id": "20/16 5/3",
+        "p": 0.41189196705818176
+      },
+      {
+        "id": "13/9 5/3",
+        "p": 0.276040643453598
+      },
+      {
+        "id": "19/15 5/3",
+        "p": 0.11053799837827682
+      },
+      {
+        "id": "15/11 5/3",
+        "p": 0.08183100074529648
+      },
+      {
+        "id": "20/18 7/3",
+        "p": 0.02393944188952446
+      }
+    ],
+    "choice": "20/16 5/3",
+    "confidence": 0.5449024060357304,
+    "win": 0.8220251072198153,
+    "outcome": {
+      "lose_bg": 0.0012168047251179814,
+      "lose_gammon": 0.023669766262173653,
+      "lose": 0.15308833122253418,
+      "win": 0.5645039677619934,
+      "win_gammon": 0.24079397320747375,
+      "win_bg": 0.01672716625034809
+    },
+    "n_options": 42,
+    "latency_ms": 55.31170801259577
+  },
+  "models": {
+    "tetris": {
+      "engine": "jev",
+      "game": "tetris",
+      "run": "main-deep",
+      "gen": 2,
+      "sha256": "61159c2f4badb123c2be2d2b69ceab36dc7476799e2c61254029ae4c0f457648",
+      "path": "runs/tetris/main-deep/gen_002/model.pt",
+      "is_champion": true
+    },
+    "backgammon": {
+      "engine": "jev",
+      "game": "backgammon",
+      "run": "main",
+      "gen": 1,
+      "sha256": "0c0584365e2b38098147da9813f3148e021c4b935c35d0689e997ed91a67bf22",
+      "path": "runs/backgammon/main/gen_001/model.pt",
+      "is_champion": true
+    }
+  },
+  "race": {
+    "seed": 7000000,
+    "level": 19,
+    "n_pieces": 30,
+    "latency_mode": "trace",
+    "metric": "wall",
+    "trace_sources": {
+      "jev": {
+        "source": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/results/quick/latency_traces.json",
+        "metric": "wall",
+        "summary": {
+          "n": 60,
+          "mean": 2.6866250574433557,
+          "median": 0.36104198079556227,
+          "p10": 0.271083100233227,
+          "p90": 0.5570539273321629,
+          "p99": 47.015869473107145,
+          "max": 49.46058406494558
+        }
+      },
+      "llm-1.5b": {
+        "source": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/results/quick/latency_traces.json",
+        "metric": "wall",
+        "summary": {
+          "n": 10,
+          "mean": 1278.4045584034175,
+          "median": 1339.3223960301839,
+          "p10": 725.5002589081414,
+          "p90": 1746.9166744151153,
+          "p99": 1969.727492412785,
+          "max": 1994.4842499680817
+        }
+      },
+      "deep-wide": {
+        "source": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/results/quick/latency_traces.json",
+        "metric": "wall",
+        "summary": {
+          "n": 51,
+          "mean": 1194.7971061922099,
+          "median": 1187.6209579641,
+          "p10": 301.5141250798479,
+          "p90": 1978.6634999327362,
+          "p99": 2498.245936934836,
+          "max": 2602.1714159287512
+        }
+      }
+    },
+    "engines": {
+      "jev": {
+        "lines": 9,
+        "pieces": 30,
+        "topped_out": false,
+        "reasons": {
+          "executed": 30
+        },
+        "latency": {
+          "n": 30,
+          "mean": 1.9985655167450507,
+          "median": 0.3594584995880723,
+          "p10": 0.26987504679709673,
+          "p90": 0.5303545272909105,
+          "p99": 35.30439095338811,
+          "max": 49.46058406494558
+        },
+        "latencies_ms": [
+          0.36070903297513723,
+          0.5096250679343939,
+          0.26995898224413395,
+          0.271458993665874,
+          0.31579204369336367,
+          0.3774580545723438,
+          0.4099169746041298,
+          0.3876249538734555,
+          0.29004202224314213,
+          0.5134579259902239,
+          0.26987504679709673,
+          0.2690830733627081,
+          0.27120800223201513,
+          0.43649994768202305,
+          49.46058406494558,
+          0.5272920243442059,
+          0.2796670887619257,
+          0.3594170557335019,
+          0.26987504679709673,
+          0.5579170538112521,
+          0.3876249538734555,
+          0.2792089944705367,
+          0.6461250595748425,
+          0.2792089944705367,
+          0.26995898224413395,
+          0.373625080101192,
+          0.2744590165093541,
+          0.3594999434426427,
+          0.4099169746041298,
+          0.26987504679709673
+        ],
+        "n_calls": 30,
+        "n_skipped": 0,
+        "engine": {
+          "engine": "jev",
+          "game": "tetris",
+          "run": "main-deep",
+          "gen": 2,
+          "sha256": "61159c2f4badb123c2be2d2b69ceab36dc7476799e2c61254029ae4c0f457648",
+          "path": "runs/tetris/main-deep/gen_002/model.pt",
+          "is_champion": true,
+          "trace_n": 60,
+          "trace_median_ms": 0.36104198079556227,
+          "trace_seed": 0,
+          "skip": true
+        },
+        "elapsed_s": 0.014546871185302734,
+        "clock": "wall, E1 trace"
+      },
+      "llm-1.5b": {
+        "lines": 0,
+        "pieces": 16,
+        "topped_out": true,
+        "reasons": {
+          "locked_before_answer": 11,
+          "executed": 4,
+          "path_blocked": 1
+        },
+        "latency": {
+          "n": 16,
+          "mean": 1196.6264090078766,
+          "median": 953.7110005621798,
+          "p10": 730.1428340142593,
+          "p90": 1994.4842499680817,
+          "p99": 1994.4842499680817,
+          "max": 1994.4842499680817
+        },
+        "latencies_ms": [
+          1719.4091660203412,
+          1370.9145829780027,
+          1994.4842499680817,
+          683.7170829530805,
+          1994.4842499680817,
+          767.2931670676917,
+          767.2931670676917,
+          767.2931670676917,
+          730.1428340142593,
+          1617.8843749221414,
+          1994.4842499680817,
+          767.2931670676917,
+          1140.128834056668,
+          730.1428340142593,
+          730.1428340142593,
+          1370.9145829780027
+        ],
+        "n_calls": 16,
+        "n_skipped": 11,
+        "engine": {
+          "engine": "llm-1.5b",
+          "model_id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+          "style": "index",
+          "game": "tetris",
+          "trace_n": 10,
+          "trace_median_ms": 1339.3223960301839,
+          "trace_seed": 1,
+          "skip": true
+        },
+        "elapsed_s": 21.453081846237183,
+        "clock": "wall, E1 trace"
+      },
+      "deep-wide": {
+        "lines": 0,
+        "pieces": 18,
+        "topped_out": true,
+        "reasons": {
+          "executed": 7,
+          "path_blocked": 1,
+          "locked_during_input": 2,
+          "locked_before_answer": 8
+        },
+        "latency": {
+          "n": 18,
+          "mean": 995.9872823350856,
+          "median": 861.2709584995173,
+          "p10": 167.89825821761042,
+          "p90": 1820.3850876190704,
+          "p99": 2543.1568086158945,
+          "max": 2602.1714159287512
+        },
+        "latencies_ms": [
+          581.3979159574956,
+          778.9058750495315,
+          778.9058750495315,
+          1044.632500037551,
+          991.9913749909028,
+          514.5867080427706,
+          712.8767910180613,
+          943.6360419495031,
+          182.38058302085847,
+          134.10616701003164,
+          2255.026667029597,
+          134.10616701003164,
+          1634.1101250145584,
+          1519.0801249118522,
+          2602.1714159287512,
+          991.9913749909028,
+          1359.6204170025885,
+          768.2449580170214
+        ],
+        "n_calls": 18,
+        "n_skipped": 8,
+        "engine": {
+          "engine": "deep-wide",
+          "game": "tetris",
+          "beam1": 16,
+          "beam2": 12,
+          "trace_n": 51,
+          "trace_median_ms": 1187.6209579641,
+          "trace_seed": 2,
+          "skip": true
+        },
+        "elapsed_s": 10.40270209312439,
+        "clock": "wall, E1 trace"
+      }
+    }
+  },
+  "elapsed_s": 99.14936685562134
+}

@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: jev-arena
+Version: 1.0.0
+Summary: Jev-style System-One decisions + Recursive Self-Learning for latency-sensitive games (local, Apple silicon)
+Requires-Python: >=3.11
+Requires-Dist: numpy==2.3.4
+Requires-Dist: torch==2.9.0
+Requires-Dist: matplotlib==3.10.7
+Requires-Dist: mlx-lm==0.28.3
+Provides-Extra: dev
+Requires-Dist: pytest==8.4.2; extra == "dev"
+Provides-Extra: docs
+Requires-Dist: python-pptx==1.0.2; extra == "docs"
+Requires-Dist: python-docx==1.2.0; extra == "docs"

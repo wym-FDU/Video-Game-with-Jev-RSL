@@ -1,0 +1,6186 @@
+{
+  "experiment": "e6_blitz",
+  "quick": true,
+  "machine": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      258.99658203125,
+      173.927734375,
+      153.2060546875
+    ],
+    "timestamp": "2026-11-06T01:48:10+08:00",
+    "unix_time": 1793900890.213043
+  },
+  "machine_start": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      97.5751953125,
+      122.609375,
+      143.822265625
+    ],
+    "timestamp": "2026-11-06T01:39:40+08:00",
+    "unix_time": 1793900380.285781
+  },
+  "config": {
+    "pairings": [
+      [
+        "jev",
+        "heuristic"
+      ],
+      [
+        "jev-2ply",
+        "jev"
+      ],
+      [
+        "jev-2ply",
+        "heuristic"
+      ],
+      [
+        "search2",
+        "heuristic"
+      ],
+      [
+        "llm-1.5b",
+        "jev"
+      ],
+      [
+        "llm-7b",
+        "jev"
+      ],
+      [
+        "random",
+        "jev"
+      ]
+    ],
+    "clocks_ms": [
+      null,
+      10.0,
+      25.0,
+      100.0,
+      1000.0
+    ],
+    "games": {
+      "fast": 40,
+      "search": 2,
+      "llm": 2
+    },
+    "max_turns": {
+      "fast": 400,
+      "search": 400,
+      "llm": 40
+    },
+    "latency": "trace",
+    "skip": true,
+    "traces_path": "/Users/sisyphus/Workspace/course/AI_course/final-proj/jev-arena/results/quick/latency_traces.json",
+    "min_trace_n": 50,
+    "allow_quick_traces": false,
+    "base_seed": 7500000,
+    "seed": 0,
+    "engines": {
+      "jev": {
+        "engine": "jev",
+        "game": "backgammon",
+        "run": "main",
+        "gen": 1,
+        "sha256": "0c0584365e2b38098147da9813f3148e021c4b935c35d0689e997ed91a67bf22",
+        "path": "runs/backgammon/main/gen_001/model.pt",
+        "is_champion": true,
+        "latency_mode": "trace",
+        "trace": {
+          "n": 60,
+          "mean": 0.19108333333317518,
+          "median": 0.13249999999942474,
+          "p10": 0.09370000000075152,
+          "p90": 0.29790000000105016,
+          "p99": 1.19392999999995,
+          "max": 1.5319999999974243,
+          "metric": "cpu",
+          "load_mean": 113.15087890625,
+          "median_ms": 0.13249999999942474
+        }
+      },
+      "heuristic": {
+        "engine": "heuristic",
+        "game": "backgammon",
+        "latency_mode": "trace",
+        "trace": {
+          "n": 60,
+          "mean": 0.3960500000001292,
+          "median": 0.3609999999998337,
+          "p10": 0.28299999999958914,
+          "p90": 0.4990999999996859,
+          "p99": 1.128410000000171,
+          "max": 1.4240000000000919,
+          "metric": "cpu",
+          "load_mean": 124.0693359375,
+          "median_ms": 0.3609999999998337
+        }
+      },
+      "jev-2ply": {
+        "engine": "jev-2ply",
+        "game": "backgammon",
+        "run": "main",
+        "gen": 1,
+        "sha256": "0c0584365e2b38098147da9813f3148e021c4b935c35d0689e997ed91a67bf22",
+        "path": "runs/backgammon/main/gen_001/model.pt",
+        "is_champion": true,
+        "latency_mode": "cpu_clock_anytime"
+      },
+      "search2": {
+        "engine": "search2",
+        "game": "backgammon",
+        "latency_mode": "cpu_clock_anytime"
+      },
+      "llm-1.5b": {
+        "engine": "llm-1.5b",
+        "model_id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+        "style": "index",
+        "game": "backgammon",
+        "latency_mode": "trace",
+        "trace": {
+          "n": 10,
+          "mean": 1255.9823540970683,
+          "median": 990.1550420327112,
+          "p10": 575.8591955178417,
+          "p90": 1997.523107973393,
+          "p99": 2207.2748354810756,
+          "max": 2230.580582981929,
+          "metric": "wall",
+          "load_mean": 97.2958984375,
+          "median_ms": 990.1550420327112
+        }
+      },
+      "llm-7b": {
+        "engine": "llm-7b",
+        "model_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "style": "index",
+        "game": "backgammon",
+        "latency_mode": "trace",
+        "trace": {
+          "n": 10,
+          "mean": 6199.137812713161,
+          "median": 5194.206521089654,
+          "p10": 2801.9923041807488,
+          "p90": 9760.239071433898,
+          "p99": 9901.330844335025,
+          "max": 9917.007707990706,
+          "metric": "wall",
+          "load_mean": 117.49365234375,
+          "median_ms": 5194.206521089654
+        }
+      },
+      "random": {
+        "engine": "random",
+        "game": "backgammon",
+        "latency_mode": "trace",
+        "trace": {
+          "n": 60,
+          "mean": 0.012150000000084779,
+          "median": 0.010999999998873022,
+          "p10": 0.009000000000369823,
+          "p90": 0.018099999999066085,
+          "p99": 0.03540999999909644,
+          "max": 0.035999999999702936,
+          "metric": "cpu",
+          "load_mean": 124.0693359375,
+          "median_ms": 0.010999999998873022
+        }
+      }
+    },
+    "full_time_note": "full run ~20 h at load 100-250 (measured quick: jev-2ply ~8-12 s/game, search2 ~8 s/game, llm-7b no-clock ~120-220 s/game, llm-1.5b ~70 s/game, fast pairings ~0.3 s/game; the 10/25 ms cells are cheaper); ~3 h on an idle M4. Split with --pairings / --clocks, or --games-search 100 (~5 h).",
+    "anytime_note": "search2/jev-2ply: own budget = time_fraction*clock on the process CPU clock (trace mode) or wall clock (live); charged latency = same clock; answer_changed_rate = share of non-forced decisions whose answer differs from the exhaustive no-clock answer for the same position",
+    "llm_note": "llm-* traces are E1 wall time (GPU work; see trace.metric/load_mean) and load-dependent; trace*.p_over_clock_scaled = forfeit prob. at 2x/5x lower latency",
+    "ppg_ci": "Student-t 95% over games; null for n < 10"
+  },
+  "complete": true,
+  "elapsed_s": 503.6503799590282,
+  "cells": [
+    {
+      "pairing": "jev vs heuristic",
+      "engine0": "jev",
+      "engine1": "heuristic",
+      "clock_ms": 10.0,
+      "n_games": 40,
+      "wins0": 17,
+      "wins1": 23,
+      "draws": 0,
+      "win_rate0": 0.425,
+      "win_ci": [
+        0.28509168524815875,
+        0.5780519956394001
+      ],
+      "ppg0": -0.325,
+      "ppg_ci": [
+        -0.767838418247397,
+        0.11783841824739688
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.19246311475384187,
+      "mean_ms1": 0.39524811219001854,
+      "latency0": {
+        "n": 976,
+        "mean": 0.19246311475384187,
+        "median": 0.13399999999919032,
+        "p10": 0.09400000000070463,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "latency1": {
+        "n": 927,
+        "mean": 0.39524811219001954,
+        "median": 0.3589999999995541,
+        "p10": 0.28299999999958914,
+        "p90": 0.4989999999995831,
+        "p99": 1.4240000000000919,
+        "max": 1.4240000000000919
+      },
+      "stats0": {
+        "decisions": 976,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 927,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 65.175,
+      "max_turns": 400,
+      "wall_s": 5.903243000037037,
+      "loadavg_start": [
+        96.06396484375,
+        121.4677734375,
+        143.16943359375
+      ],
+      "loadavg_end": [
+        94.13671875,
+        120.646484375,
+        142.751953125
+      ],
+      "cell_seed": 0,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 108
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 94
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 59
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 37
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 81
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 96
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 103
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": 2.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 64
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 87
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        }
+      ]
+    },
+    {
+      "pairing": "jev vs heuristic",
+      "engine0": "jev",
+      "engine1": "heuristic",
+      "clock_ms": 25.0,
+      "n_games": 40,
+      "wins0": 17,
+      "wins1": 23,
+      "draws": 0,
+      "win_rate0": 0.425,
+      "win_ci": [
+        0.28509168524815875,
+        0.5780519956394001
+      ],
+      "ppg0": -0.325,
+      "ppg_ci": [
+        -0.767838418247397,
+        0.11783841824739688
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.19246311475384187,
+      "mean_ms1": 0.39524811219001854,
+      "latency0": {
+        "n": 976,
+        "mean": 0.19246311475384187,
+        "median": 0.13399999999919032,
+        "p10": 0.09400000000070463,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "latency1": {
+        "n": 927,
+        "mean": 0.39524811219001954,
+        "median": 0.3589999999995541,
+        "p10": 0.28299999999958914,
+        "p90": 0.4989999999995831,
+        "p99": 1.4240000000000919,
+        "max": 1.4240000000000919
+      },
+      "stats0": {
+        "decisions": 976,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 927,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 65.175,
+      "max_turns": 400,
+      "wall_s": 5.916186917107552,
+      "loadavg_start": [
+        94.13671875,
+        120.646484375,
+        142.751953125
+      ],
+      "loadavg_end": [
+        92.28369140625,
+        119.822265625,
+        142.3310546875
+      ],
+      "cell_seed": 0,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 108
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 94
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 59
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 37
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 81
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 96
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 103
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": 2.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 64
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 87
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        }
+      ]
+    },
+    {
+      "pairing": "jev vs heuristic",
+      "engine0": "jev",
+      "engine1": "heuristic",
+      "clock_ms": 100.0,
+      "n_games": 40,
+      "wins0": 17,
+      "wins1": 23,
+      "draws": 0,
+      "win_rate0": 0.425,
+      "win_ci": [
+        0.28509168524815875,
+        0.5780519956394001
+      ],
+      "ppg0": -0.325,
+      "ppg_ci": [
+        -0.767838418247397,
+        0.11783841824739688
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.19246311475384187,
+      "mean_ms1": 0.39524811219001854,
+      "latency0": {
+        "n": 976,
+        "mean": 0.19246311475384187,
+        "median": 0.13399999999919032,
+        "p10": 0.09400000000070463,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "latency1": {
+        "n": 927,
+        "mean": 0.39524811219001954,
+        "median": 0.3589999999995541,
+        "p10": 0.28299999999958914,
+        "p90": 0.4989999999995831,
+        "p99": 1.4240000000000919,
+        "max": 1.4240000000000919
+      },
+      "stats0": {
+        "decisions": 976,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 927,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 65.175,
+      "max_turns": 400,
+      "wall_s": 6.229686833103187,
+      "loadavg_start": [
+        92.28369140625,
+        119.822265625,
+        142.3310546875
+      ],
+      "loadavg_end": [
+        88.7353515625,
+        118.14990234375,
+        141.47412109375
+      ],
+      "cell_seed": 0,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 108
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 94
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 59
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 37
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 81
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 96
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 103
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": 2.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 64
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 87
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        }
+      ]
+    },
+    {
+      "pairing": "jev vs heuristic",
+      "engine0": "jev",
+      "engine1": "heuristic",
+      "clock_ms": 1000.0,
+      "n_games": 40,
+      "wins0": 17,
+      "wins1": 23,
+      "draws": 0,
+      "win_rate0": 0.425,
+      "win_ci": [
+        0.28509168524815875,
+        0.5780519956394001
+      ],
+      "ppg0": -0.325,
+      "ppg_ci": [
+        -0.767838418247397,
+        0.11783841824739688
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.19246311475384187,
+      "mean_ms1": 0.39524811219001854,
+      "latency0": {
+        "n": 976,
+        "mean": 0.19246311475384187,
+        "median": 0.13399999999919032,
+        "p10": 0.09400000000070463,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "latency1": {
+        "n": 927,
+        "mean": 0.39524811219001954,
+        "median": 0.3589999999995541,
+        "p10": 0.28299999999958914,
+        "p90": 0.4989999999995831,
+        "p99": 1.4240000000000919,
+        "max": 1.4240000000000919
+      },
+      "stats0": {
+        "decisions": 976,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 927,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 65.175,
+      "max_turns": 400,
+      "wall_s": 6.375973665970378,
+      "loadavg_start": [
+        88.7353515625,
+        118.14990234375,
+        141.47412109375
+      ],
+      "loadavg_end": [
+        87.39501953125,
+        117.38330078125,
+        141.06689453125
+      ],
+      "cell_seed": 0,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 108
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 94
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 59
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 37
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 81
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 96
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 103
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": 2.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 64
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 87
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        }
+      ]
+    },
+    {
+      "pairing": "jev vs heuristic",
+      "engine0": "jev",
+      "engine1": "heuristic",
+      "clock_ms": null,
+      "n_games": 40,
+      "wins0": 17,
+      "wins1": 23,
+      "draws": 0,
+      "win_rate0": 0.425,
+      "win_ci": [
+        0.28509168524815875,
+        0.5780519956394001
+      ],
+      "ppg0": -0.325,
+      "ppg_ci": [
+        -0.767838418247397,
+        0.11783841824739688
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.19246311475384187,
+      "mean_ms1": 0.39524811219001854,
+      "latency0": {
+        "n": 976,
+        "mean": 0.19246311475384187,
+        "median": 0.13399999999919032,
+        "p10": 0.09400000000070463,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "latency1": {
+        "n": 927,
+        "mean": 0.39524811219001954,
+        "median": 0.3589999999995541,
+        "p10": 0.28299999999958914,
+        "p90": 0.4989999999995831,
+        "p99": 1.4240000000000919,
+        "max": 1.4240000000000919
+      },
+      "stats0": {
+        "decisions": 976,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 927,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337
+      },
+      "mean_turns": 65.175,
+      "max_turns": 400,
+      "wall_s": 6.174059250042774,
+      "loadavg_start": [
+        97.28857421875,
+        122.13427734375,
+        143.5302734375
+      ],
+      "loadavg_end": [
+        96.06396484375,
+        121.4677734375,
+        143.16943359375
+      ],
+      "cell_seed": 0,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 108
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 94
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 84
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 70
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 59
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 37
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 75
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 81
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 96
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 103
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": 2.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": 2.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 64
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 87
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 57
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 66
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": 1.0,
+          "turns": 54
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs jev",
+      "engine0": "jev-2ply",
+      "engine1": "jev",
+      "clock_ms": 10.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 2,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": -2.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.5555555555555556,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 19.06716666666666,
+      "mean_ms1": 0.25297727272684384,
+      "latency0": {
+        "n": 36,
+        "mean": 19.06716666666666,
+        "median": 15.960999999999892,
+        "p10": 4.021500000000344,
+        "p90": 43.02000000000028,
+        "p99": 60.57380000000005,
+        "max": 62.243999999999744
+      },
+      "latency1": {
+        "n": 44,
+        "mean": 0.25297727272684384,
+        "median": 0.13699999999872148,
+        "p10": 0.10130000000003747,
+        "p90": 0.3443000000000752,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 36,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.6111111111111112,
+        "mean_searched_frac": 0.662598917946526,
+        "answer_changed_rate": 0.027777777777777776,
+        "answer_compared": 36,
+        "shadow_calls": 33
+      },
+      "stats1": {
+        "decisions": 44,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 51.5,
+      "max_turns": 400,
+      "wall_s": 12.214815124985762,
+      "loadavg_start": [
+        85.63623046875,
+        116.01953125,
+        140.30615234375
+      ],
+      "loadavg_end": [
+        82.80908203125,
+        113.8974609375,
+        139.12353515625
+      ],
+      "cell_seed": 100,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs jev",
+      "engine0": "jev-2ply",
+      "engine1": "jev",
+      "clock_ms": 25.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 2,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": -2.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.36585365853658536,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 21.705756097561036,
+      "mean_ms1": 0.25816326530570205,
+      "latency0": {
+        "n": 41,
+        "mean": 21.705756097561032,
+        "median": 17.19500000000096,
+        "p10": 4.015000000000768,
+        "p90": 45.95699999999958,
+        "p99": 60.63479999999972,
+        "max": 65.84799999999902
+      },
+      "latency1": {
+        "n": 49,
+        "mean": 0.25816326530570205,
+        "median": 0.13699999999872148,
+        "p10": 0.10179999999877509,
+        "p90": 0.3802000000000309,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 41,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.4146341463414634,
+        "mean_searched_frac": 0.7902893614876648,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 41,
+        "shadow_calls": 26
+      },
+      "stats1": {
+        "decisions": 49,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 57.5,
+      "max_turns": 400,
+      "wall_s": 7.660325000062585,
+      "loadavg_start": [
+        82.80908203125,
+        113.8974609375,
+        139.12353515625
+      ],
+      "loadavg_end": [
+        81.943359375,
+        113.20166015625,
+        138.72998046875
+      ],
+      "cell_seed": 100,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 50
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs jev",
+      "engine0": "jev-2ply",
+      "engine1": "jev",
+      "clock_ms": 100.0,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 23.031795918367308,
+      "mean_ms1": 0.24867391304307712,
+      "latency0": {
+        "n": 49,
+        "mean": 23.031795918367315,
+        "median": 16.607999999999734,
+        "p10": 5.137000000000569,
+        "p90": 47.69500000000022,
+        "p99": 54.67004000000093,
+        "max": 57.44300000000102
+      },
+      "latency1": {
+        "n": 46,
+        "mean": 0.24867391304307712,
+        "median": 0.13749999999923546,
+        "p10": 0.10149999999953252,
+        "p90": 0.3384999999997973,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 49,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.3673469387755102,
+        "mean_searched_frac": 0.8631550751844225,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 49,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 46,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 60.0,
+      "max_turns": 400,
+      "wall_s": 5.7018197500146925,
+      "loadavg_start": [
+        81.943359375,
+        113.20166015625,
+        138.72998046875
+      ],
+      "loadavg_end": [
+        82.33935546875,
+        112.25634765625,
+        138.09619140625
+      ],
+      "cell_seed": 100,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 72
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs jev",
+      "engine0": "jev-2ply",
+      "engine1": "jev",
+      "clock_ms": 1000.0,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 41.13030612244874,
+      "mean_ms1": 0.24867391304307712,
+      "latency0": {
+        "n": 49,
+        "mean": 41.13030612244873,
+        "median": 18.53299999999969,
+        "p10": 4.2785999999999555,
+        "p90": 91.12159999999894,
+        "p99": 265.57919999999956,
+        "max": 402.98400000000004
+      },
+      "latency1": {
+        "n": 46,
+        "mean": 0.24867391304307712,
+        "median": 0.13749999999923546,
+        "p10": 0.10149999999953252,
+        "p90": 0.3384999999997973,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 49,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.0,
+        "mean_searched_frac": 1.0,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 49,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 46,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 60.0,
+      "max_turns": 400,
+      "wall_s": 10.940373584046029,
+      "loadavg_start": [
+        82.33935546875,
+        112.25634765625,
+        138.09619140625
+      ],
+      "loadavg_end": [
+        91.30615234375,
+        113.2001953125,
+        138.12939453125
+      ],
+      "cell_seed": 100,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 72
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs jev",
+      "engine0": "jev-2ply",
+      "engine1": "jev",
+      "clock_ms": null,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 39.9697346938775,
+      "mean_ms1": 0.24867391304307712,
+      "latency0": {
+        "n": 49,
+        "mean": 39.969734693877484,
+        "median": 17.269999999999897,
+        "p10": 3.079400000000021,
+        "p90": 96.60019999999979,
+        "p99": 259.78639999999837,
+        "max": 390.6799999999997
+      },
+      "latency1": {
+        "n": 46,
+        "mean": 0.24867391304307712,
+        "median": 0.13749999999923546,
+        "p10": 0.10149999999953252,
+        "p90": 0.3384999999997973,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 49,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.0,
+        "mean_searched_frac": 1.0,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 46,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474
+      },
+      "mean_turns": 60.0,
+      "max_turns": 400,
+      "wall_s": 12.334913500002585,
+      "loadavg_start": [
+        87.39501953125,
+        117.38330078125,
+        141.06689453125
+      ],
+      "loadavg_end": [
+        85.63623046875,
+        116.01953125,
+        140.30615234375
+      ],
+      "cell_seed": 100,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 72
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs heuristic",
+      "engine0": "jev-2ply",
+      "engine1": "heuristic",
+      "clock_ms": 10.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 2,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": -2.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.7142857142857143,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 23.699314285714582,
+      "mean_ms1": 0.3936521739131934,
+      "latency0": {
+        "n": 35,
+        "mean": 23.69931428571458,
+        "median": 18.39199999999863,
+        "p10": 3.5869999999995628,
+        "p90": 52.5888000000009,
+        "p99": 64.32944000000062,
+        "max": 65.12299999999982
+      },
+      "latency1": {
+        "n": 46,
+        "mean": 0.3936521739131934,
+        "median": 0.36600000000142074,
+        "p10": 0.288000000000288,
+        "p90": 0.5000000000006111,
+        "p99": 0.7942999999998249,
+        "max": 0.9230000000002292
+      },
+      "stats0": {
+        "decisions": 35,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.7714285714285715,
+        "mean_searched_frac": 0.5512883516523738,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 35,
+        "shadow_calls": 31
+      },
+      "stats1": {
+        "decisions": 46,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 55.5,
+      "max_turns": 400,
+      "wall_s": 27.803666417021304,
+      "loadavg_start": [
+        102.09765625,
+        114.5,
+        138.15576171875
+      ],
+      "loadavg_end": [
+        114.67431640625,
+        116.51806640625,
+        138.20068359375
+      ],
+      "cell_seed": 200,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 67
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 44
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs heuristic",
+      "engine0": "jev-2ply",
+      "engine1": "heuristic",
+      "clock_ms": 25.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 2,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": -2.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.4358974358974359,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 23.389153846153842,
+      "mean_ms1": 0.3934000000001387,
+      "latency0": {
+        "n": 39,
+        "mean": 23.389153846153842,
+        "median": 17.237999999998976,
+        "p10": 6.625199999997733,
+        "p90": 47.93740000000001,
+        "p99": 64.1591800000006,
+        "max": 65.46600000000069
+      },
+      "latency1": {
+        "n": 45,
+        "mean": 0.3934000000001387,
+        "median": 0.36600000000142074,
+        "p10": 0.28780000000026007,
+        "p90": 0.5000000000006111,
+        "p99": 0.7971599999998353,
+        "max": 0.9230000000002292
+      },
+      "stats0": {
+        "decisions": 39,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.6666666666666666,
+        "mean_searched_frac": 0.6064748629275736,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 39,
+        "shadow_calls": 20
+      },
+      "stats1": {
+        "decisions": 45,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 58.5,
+      "max_turns": 400,
+      "wall_s": 11.616186500061303,
+      "loadavg_start": [
+        114.67431640625,
+        116.51806640625,
+        138.20068359375
+      ],
+      "loadavg_end": [
+        113.2265625,
+        116.11474609375,
+        137.677734375
+      ],
+      "cell_seed": 200,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 67
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 50
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs heuristic",
+      "engine0": "jev-2ply",
+      "engine1": "heuristic",
+      "clock_ms": 100.0,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 25.535571428571096,
+      "mean_ms1": 0.39453658536597747,
+      "latency0": {
+        "n": 35,
+        "mean": 25.535571428571096,
+        "median": 24.7780000000013,
+        "p10": 3.7542000000009073,
+        "p90": 52.272200000000886,
+        "p99": 61.50047999999861,
+        "max": 63.58399999999875
+      },
+      "latency1": {
+        "n": 41,
+        "mean": 0.39453658536597747,
+        "median": 0.36399999999936483,
+        "p10": 0.28700000000014825,
+        "p90": 0.5000000000006111,
+        "p99": 0.808599999999871,
+        "max": 0.9230000000002292
+      },
+      "stats0": {
+        "decisions": 35,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.42857142857142855,
+        "mean_searched_frac": 0.7930060389911073,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 35,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 41,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 44.0,
+      "max_turns": 400,
+      "wall_s": 7.3318073329282925,
+      "loadavg_start": [
+        113.2265625,
+        116.11474609375,
+        137.677734375
+      ],
+      "loadavg_end": [
+        110.8857421875,
+        115.58154296875,
+        137.36279296875
+      ],
+      "cell_seed": 200,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 42
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs heuristic",
+      "engine0": "jev-2ply",
+      "engine1": "heuristic",
+      "clock_ms": 1000.0,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 63.62445714285727,
+      "mean_ms1": 0.39453658536597747,
+      "latency0": {
+        "n": 35,
+        "mean": 63.62445714285728,
+        "median": 26.20900000000148,
+        "p10": 3.5666000000020404,
+        "p90": 146.99619999999888,
+        "p99": 425.8886800000014,
+        "max": 498.49500000000194
+      },
+      "latency1": {
+        "n": 41,
+        "mean": 0.39453658536597747,
+        "median": 0.36399999999936483,
+        "p10": 0.28700000000014825,
+        "p90": 0.5000000000006111,
+        "p99": 0.808599999999871,
+        "max": 0.9230000000002292
+      },
+      "stats0": {
+        "decisions": 35,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.02857142857142857,
+        "mean_searched_frac": 0.9937888198757764,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 35,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 41,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 44.0,
+      "max_turns": 400,
+      "wall_s": 17.309554750099778,
+      "loadavg_start": [
+        110.8857421875,
+        115.58154296875,
+        137.36279296875
+      ],
+      "loadavg_end": [
+        111.28125,
+        115.3134765625,
+        136.7568359375
+      ],
+      "cell_seed": 200,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 42
+        }
+      ]
+    },
+    {
+      "pairing": "jev-2ply vs heuristic",
+      "engine0": "jev-2ply",
+      "engine1": "heuristic",
+      "clock_ms": null,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 63.17411428571429,
+      "mean_ms1": 0.39453658536597747,
+      "latency0": {
+        "n": 35,
+        "mean": 63.174114285714275,
+        "median": 25.517000000000678,
+        "p10": 2.9102000000008843,
+        "p90": 124.30520000000101,
+        "p99": 548.3698399999988,
+        "max": 711.3399999999999
+      },
+      "latency1": {
+        "n": 41,
+        "mean": 0.39453658536597747,
+        "median": 0.36399999999936483,
+        "p10": 0.28700000000014825,
+        "p90": 0.5000000000006111,
+        "p99": 0.808599999999871,
+        "max": 0.9230000000002292
+      },
+      "stats0": {
+        "decisions": 35,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.0,
+        "mean_searched_frac": 1.0,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 41,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337
+      },
+      "mean_turns": 44.0,
+      "max_turns": 400,
+      "wall_s": 15.783223708043806,
+      "loadavg_start": [
+        91.30615234375,
+        113.2001953125,
+        138.12939453125
+      ],
+      "loadavg_end": [
+        102.09765625,
+        114.5,
+        138.15576171875
+      ],
+      "cell_seed": 200,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 42
+        }
+      ]
+    },
+    {
+      "pairing": "search2 vs heuristic",
+      "engine0": "search2",
+      "engine1": "heuristic",
+      "clock_ms": 10.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 2,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": -2.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.6285714285714286,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 18.5930000000004,
+      "mean_ms1": 0.3720652173915455,
+      "latency0": {
+        "n": 35,
+        "mean": 18.59300000000041,
+        "median": 17.595999999997503,
+        "p10": 5.218999999999596,
+        "p90": 35.24719999999988,
+        "p99": 51.82834000000084,
+        "max": 52.83100000000118
+      },
+      "latency1": {
+        "n": 46,
+        "mean": 0.3720652173915455,
+        "median": 0.3600000000005821,
+        "p10": 0.28299999999958914,
+        "p90": 0.47400000000052955,
+        "p99": 0.6257499999997583,
+        "max": 0.6369999999993325
+      },
+      "stats0": {
+        "decisions": 35,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.8285714285714286,
+        "mean_searched_frac": 0.5319442240144939,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 35,
+        "shadow_calls": 33
+      },
+      "stats1": {
+        "decisions": 46,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 55.5,
+      "max_turns": 400,
+      "wall_s": 20.667877042084,
+      "loadavg_start": [
+        108.78076171875,
+        114.63134765625,
+        136.2626953125
+      ],
+      "loadavg_end": [
+        109.119140625,
+        114.2783203125,
+        135.6298828125
+      ],
+      "cell_seed": 300,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 67
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 44
+        }
+      ]
+    },
+    {
+      "pairing": "search2 vs heuristic",
+      "engine0": "search2",
+      "engine1": "heuristic",
+      "clock_ms": 25.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 2,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": -1.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.21052631578947367,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 18.408078947368722,
+      "mean_ms1": 0.3720652173915455,
+      "latency0": {
+        "n": 38,
+        "mean": 18.408078947368715,
+        "median": 14.775500000000719,
+        "p10": 3.5254000000009,
+        "p90": 35.28940000000063,
+        "p99": 70.38212999999956,
+        "max": 80.90899999999834
+      },
+      "latency1": {
+        "n": 46,
+        "mean": 0.3720652173915455,
+        "median": 0.3600000000005821,
+        "p10": 0.28299999999958914,
+        "p90": 0.47400000000052955,
+        "p99": 0.6257499999997583,
+        "max": 0.6369999999993325
+      },
+      "stats0": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.5263157894736842,
+        "mean_searched_frac": 0.6844231577355927,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 38,
+        "shadow_calls": 29
+      },
+      "stats1": {
+        "decisions": 46,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 54.5,
+      "max_turns": 400,
+      "wall_s": 14.542189000057988,
+      "loadavg_start": [
+        109.119140625,
+        114.2783203125,
+        135.6298828125
+      ],
+      "loadavg_end": [
+        110.3291015625,
+        114.2958984375,
+        135.2626953125
+      ],
+      "cell_seed": 300,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -1.0,
+          "turns": 67
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 42
+        }
+      ]
+    },
+    {
+      "pairing": "search2 vs heuristic",
+      "engine0": "search2",
+      "engine1": "heuristic",
+      "clock_ms": 100.0,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 20.48900000000012,
+      "mean_ms1": 0.37102500000023575,
+      "latency0": {
+        "n": 36,
+        "mean": 20.48900000000013,
+        "median": 20.801999999999765,
+        "p10": 3.7230000000043617,
+        "p90": 40.26149999999973,
+        "p99": 46.59200000000148,
+        "max": 46.61300000000068
+      },
+      "latency1": {
+        "n": 40,
+        "mean": 0.37102500000023575,
+        "median": 0.3600000000005821,
+        "p10": 0.2811999999996928,
+        "p90": 0.4732000000011283,
+        "p99": 0.6272499999997017,
+        "max": 0.6369999999993325
+      },
+      "stats0": {
+        "decisions": 36,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.3611111111111111,
+        "mean_searched_frac": 0.8541970241245604,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 36,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 40,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 44.0,
+      "max_turns": 400,
+      "wall_s": 6.035146666923538,
+      "loadavg_start": [
+        110.3291015625,
+        114.2958984375,
+        135.2626953125
+      ],
+      "loadavg_end": [
+        109.982421875,
+        114.15771484375,
+        135.0908203125
+      ],
+      "cell_seed": 300,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 42
+        }
+      ]
+    },
+    {
+      "pairing": "search2 vs heuristic",
+      "engine0": "search2",
+      "engine1": "heuristic",
+      "clock_ms": 1000.0,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 39.05533333333366,
+      "mean_ms1": 0.37102500000023575,
+      "latency0": {
+        "n": 36,
+        "mean": 39.05533333333366,
+        "median": 21.705500000003042,
+        "p10": 2.9145000000028176,
+        "p90": 86.47399999999905,
+        "p99": 231.73064999999627,
+        "max": 291.013999999997
+      },
+      "latency1": {
+        "n": 40,
+        "mean": 0.37102500000023575,
+        "median": 0.3600000000005821,
+        "p10": 0.2811999999996928,
+        "p90": 0.4732000000011283,
+        "p99": 0.6272499999997017,
+        "max": 0.6369999999993325
+      },
+      "stats0": {
+        "decisions": 36,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.0,
+        "mean_searched_frac": 1.0,
+        "answer_changed_rate": 0.0,
+        "answer_compared": 36,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 40,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 44.0,
+      "max_turns": 400,
+      "wall_s": 12.495419999933802,
+      "loadavg_start": [
+        109.982421875,
+        114.15771484375,
+        135.0908203125
+      ],
+      "loadavg_end": [
+        109.57763671875,
+        113.93701171875,
+        134.767578125
+      ],
+      "cell_seed": 300,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 42
+        }
+      ]
+    },
+    {
+      "pairing": "search2 vs heuristic",
+      "engine0": "search2",
+      "engine1": "heuristic",
+      "clock_ms": null,
+      "n_games": 2,
+      "wins0": 1,
+      "wins1": 1,
+      "draws": 0,
+      "win_rate0": 0.5,
+      "win_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 35.4732222222223,
+      "mean_ms1": 0.37102500000023575,
+      "latency0": {
+        "n": 36,
+        "mean": 35.47322222222229,
+        "median": 20.28600000000047,
+        "p10": 3.788999999999376,
+        "p90": 70.02349999999957,
+        "p99": 210.83240000000228,
+        "max": 260.66400000000203
+      },
+      "latency1": {
+        "n": 40,
+        "mean": 0.37102500000023575,
+        "median": 0.3600000000005821,
+        "p10": 0.2811999999996928,
+        "p90": 0.4732000000011283,
+        "p99": 0.6272499999997017,
+        "max": 0.6369999999993325
+      },
+      "stats0": {
+        "decisions": 36,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": 0.0,
+        "mean_searched_frac": 1.0,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 40,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": null,
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.3609999999998337
+      },
+      "mean_turns": 44.0,
+      "max_turns": 400,
+      "wall_s": 9.146308625000529,
+      "loadavg_start": [
+        111.28125,
+        115.3134765625,
+        136.7568359375
+      ],
+      "loadavg_end": [
+        108.78076171875,
+        114.63134765625,
+        136.2626953125
+      ],
+      "cell_seed": 300,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 1.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -1.0,
+          "turns": 42
+        }
+      ]
+    },
+    {
+      "pairing": "llm-1.5b vs jev",
+      "engine0": "llm-1.5b",
+      "engine1": "jev",
+      "clock_ms": 10.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 1.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 1279.8765832603049,
+      "mean_ms1": 0.18478947368409587,
+      "latency0": {
+        "n": 26,
+        "mean": 1279.8765832603049,
+        "median": 906.4274999545887,
+        "p10": 545.8831454743631,
+        "p90": 2230.580582981929,
+        "p99": 2230.580582981929,
+        "max": 2230.580582981929
+      },
+      "latency1": {
+        "n": 38,
+        "mean": 0.18478947368409587,
+        "median": 0.13299999999993872,
+        "p10": 0.09100000000117348,
+        "p90": 0.2600000000001048,
+        "p99": 1.1460899999977086,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 26,
+        "skipped_rate": 1.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 97.2958984375,
+        "median_ms": 990.1550420327112,
+        "p_over_clock": 1.0,
+        "p_over_clock_scaled": {
+          "0.5": 1.0,
+          "0.2": 1.0
+        }
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 0.16207245807163417,
+      "loadavg_start": [
+        122.830078125,
+        116.3720703125,
+        134.107421875
+      ],
+      "loadavg_end": [
+        122.830078125,
+        116.3720703125,
+        134.107421875
+      ],
+      "cell_seed": 400,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-1.5b vs jev",
+      "engine0": "llm-1.5b",
+      "engine1": "jev",
+      "clock_ms": 25.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 1.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 1279.8765832603049,
+      "mean_ms1": 0.18478947368409587,
+      "latency0": {
+        "n": 26,
+        "mean": 1279.8765832603049,
+        "median": 906.4274999545887,
+        "p10": 545.8831454743631,
+        "p90": 2230.580582981929,
+        "p99": 2230.580582981929,
+        "max": 2230.580582981929
+      },
+      "latency1": {
+        "n": 38,
+        "mean": 0.18478947368409587,
+        "median": 0.13299999999993872,
+        "p10": 0.09100000000117348,
+        "p90": 0.2600000000001048,
+        "p99": 1.1460899999977086,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 26,
+        "skipped_rate": 1.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 97.2958984375,
+        "median_ms": 990.1550420327112,
+        "p_over_clock": 1.0,
+        "p_over_clock_scaled": {
+          "0.5": 1.0,
+          "0.2": 1.0
+        }
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 0.24903895903844386,
+      "loadavg_start": [
+        122.830078125,
+        116.3720703125,
+        134.107421875
+      ],
+      "loadavg_end": [
+        122.830078125,
+        116.3720703125,
+        134.107421875
+      ],
+      "cell_seed": 400,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-1.5b vs jev",
+      "engine0": "llm-1.5b",
+      "engine1": "jev",
+      "clock_ms": 100.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 1.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 1279.8765832603049,
+      "mean_ms1": 0.18478947368409587,
+      "latency0": {
+        "n": 26,
+        "mean": 1279.8765832603049,
+        "median": 906.4274999545887,
+        "p10": 545.8831454743631,
+        "p90": 2230.580582981929,
+        "p99": 2230.580582981929,
+        "max": 2230.580582981929
+      },
+      "latency1": {
+        "n": 38,
+        "mean": 0.18478947368409587,
+        "median": 0.13299999999993872,
+        "p10": 0.09100000000117348,
+        "p90": 0.2600000000001048,
+        "p99": 1.1460899999977086,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 26,
+        "skipped_rate": 1.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 97.2958984375,
+        "median_ms": 990.1550420327112,
+        "p_over_clock": 1.0,
+        "p_over_clock_scaled": {
+          "0.5": 1.0,
+          "0.2": 1.0
+        }
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 0.28159749996848404,
+      "loadavg_start": [
+        122.830078125,
+        116.3720703125,
+        134.107421875
+      ],
+      "loadavg_end": [
+        122.830078125,
+        116.3720703125,
+        134.107421875
+      ],
+      "cell_seed": 400,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-1.5b vs jev",
+      "engine0": "llm-1.5b",
+      "engine1": "jev",
+      "clock_ms": 1000.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.4375,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 1258.204480396671,
+      "mean_ms1": 0.1889428571427995,
+      "latency0": {
+        "n": 32,
+        "mean": 1258.204480396671,
+        "median": 906.4274999545887,
+        "p10": 601.6063372255303,
+        "p90": 2230.580582981929,
+        "p99": 2230.580582981929,
+        "max": 2230.580582981929
+      },
+      "latency1": {
+        "n": 35,
+        "mean": 0.1889428571427995,
+        "median": 0.13200000000068712,
+        "p10": 0.09100000000117348,
+        "p90": 0.2750000000006026,
+        "p99": 1.1773799999976795,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 32,
+        "skipped_rate": 0.4375,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 35,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 97.2958984375,
+        "median_ms": 990.1550420327112,
+        "p_over_clock": 0.5,
+        "p_over_clock_scaled": {
+          "0.5": 0.1,
+          "0.2": 0.0
+        }
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 21.583063750062138,
+      "loadavg_start": [
+        122.830078125,
+        116.3720703125,
+        134.107421875
+      ],
+      "loadavg_end": [
+        123.78759765625,
+        117.240234375,
+        133.9140625
+      ],
+      "cell_seed": 400,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-1.5b vs jev",
+      "engine0": "llm-1.5b",
+      "engine1": "jev",
+      "clock_ms": null,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 1226.7049884399528,
+      "mean_ms1": 0.18478947368409587,
+      "latency0": {
+        "n": 29,
+        "mean": 1226.7049884399528,
+        "median": 906.4274999545887,
+        "p10": 568.3651830069721,
+        "p90": 2230.580582981929,
+        "p99": 2230.580582981929,
+        "max": 2230.580582981929
+      },
+      "latency1": {
+        "n": 38,
+        "mean": 0.18478947368409587,
+        "median": 0.13299999999993872,
+        "p10": 0.09100000000117348,
+        "p90": 0.2600000000001048,
+        "p99": 1.1460899999977086,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 29,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 97.2958984375,
+        "median_ms": 990.1550420327112
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 64.14800433290657,
+      "loadavg_start": [
+        109.57763671875,
+        113.93701171875,
+        134.767578125
+      ],
+      "loadavg_end": [
+        122.830078125,
+        116.3720703125,
+        134.107421875
+      ],
+      "cell_seed": 400,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-7b vs jev",
+      "engine0": "llm-7b",
+      "engine1": "jev",
+      "clock_ms": 10.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 1.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 6242.996601163983,
+      "mean_ms1": 0.16750000000006307,
+      "latency0": {
+        "n": 26,
+        "mean": 6242.996601163983,
+        "median": 4425.110542098992,
+        "p10": 2632.6364170527086,
+        "p90": 9917.007707990706,
+        "p99": 9917.007707990706,
+        "max": 9917.007707990706
+      },
+      "latency1": {
+        "n": 38,
+        "mean": 0.16750000000006307,
+        "median": 0.14399999999881175,
+        "p10": 0.09630000000164785,
+        "p90": 0.3239999999991028,
+        "p99": 0.3700100000000717,
+        "max": 0.3799999999998249
+      },
+      "stats0": {
+        "decisions": 26,
+        "skipped_rate": 1.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 117.49365234375,
+        "median_ms": 5194.206521089654,
+        "p_over_clock": 1.0,
+        "p_over_clock_scaled": {
+          "0.5": 1.0,
+          "0.2": 1.0
+        }
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 0.05111279198899865,
+      "loadavg_start": [
+        199.78515625,
+        136.673828125,
+        138.97802734375
+      ],
+      "loadavg_end": [
+        199.78515625,
+        136.673828125,
+        138.97802734375
+      ],
+      "cell_seed": 500,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-7b vs jev",
+      "engine0": "llm-7b",
+      "engine1": "jev",
+      "clock_ms": 25.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 1.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 6242.996601163983,
+      "mean_ms1": 0.16750000000006307,
+      "latency0": {
+        "n": 26,
+        "mean": 6242.996601163983,
+        "median": 4425.110542098992,
+        "p10": 2632.6364170527086,
+        "p90": 9917.007707990706,
+        "p99": 9917.007707990706,
+        "max": 9917.007707990706
+      },
+      "latency1": {
+        "n": 38,
+        "mean": 0.16750000000006307,
+        "median": 0.14399999999881175,
+        "p10": 0.09630000000164785,
+        "p90": 0.3239999999991028,
+        "p99": 0.3700100000000717,
+        "max": 0.3799999999998249
+      },
+      "stats0": {
+        "decisions": 26,
+        "skipped_rate": 1.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 117.49365234375,
+        "median_ms": 5194.206521089654,
+        "p_over_clock": 1.0,
+        "p_over_clock_scaled": {
+          "0.5": 1.0,
+          "0.2": 1.0
+        }
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 0.5096748339710757,
+      "loadavg_start": [
+        199.78515625,
+        136.673828125,
+        138.97802734375
+      ],
+      "loadavg_end": [
+        199.78515625,
+        136.673828125,
+        138.97802734375
+      ],
+      "cell_seed": 500,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-7b vs jev",
+      "engine0": "llm-7b",
+      "engine1": "jev",
+      "clock_ms": 100.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 1.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 6242.996601163983,
+      "mean_ms1": 0.16750000000006307,
+      "latency0": {
+        "n": 26,
+        "mean": 6242.996601163983,
+        "median": 4425.110542098992,
+        "p10": 2632.6364170527086,
+        "p90": 9917.007707990706,
+        "p99": 9917.007707990706,
+        "max": 9917.007707990706
+      },
+      "latency1": {
+        "n": 38,
+        "mean": 0.16750000000006307,
+        "median": 0.14399999999881175,
+        "p10": 0.09630000000164785,
+        "p90": 0.3239999999991028,
+        "p99": 0.3700100000000717,
+        "max": 0.3799999999998249
+      },
+      "stats0": {
+        "decisions": 26,
+        "skipped_rate": 1.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 117.49365234375,
+        "median_ms": 5194.206521089654,
+        "p_over_clock": 1.0,
+        "p_over_clock_scaled": {
+          "0.5": 1.0,
+          "0.2": 1.0
+        }
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 0.9266572910128161,
+      "loadavg_start": [
+        199.78515625,
+        136.673828125,
+        138.97802734375
+      ],
+      "loadavg_end": [
+        199.78515625,
+        136.673828125,
+        138.97802734375
+      ],
+      "cell_seed": 500,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-7b vs jev",
+      "engine0": "llm-7b",
+      "engine1": "jev",
+      "clock_ms": 1000.0,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 1.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 6242.996601163983,
+      "mean_ms1": 0.16750000000006307,
+      "latency0": {
+        "n": 26,
+        "mean": 6242.996601163983,
+        "median": 4425.110542098992,
+        "p10": 2632.6364170527086,
+        "p90": 9917.007707990706,
+        "p99": 9917.007707990706,
+        "max": 9917.007707990706
+      },
+      "latency1": {
+        "n": 38,
+        "mean": 0.16750000000006307,
+        "median": 0.14399999999881175,
+        "p10": 0.09630000000164785,
+        "p90": 0.3239999999991028,
+        "p99": 0.3700100000000717,
+        "max": 0.3799999999998249
+      },
+      "stats0": {
+        "decisions": 26,
+        "skipped_rate": 1.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 38,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 117.49365234375,
+        "median_ms": 5194.206521089654,
+        "p_over_clock": 1.0,
+        "p_over_clock_scaled": {
+          "0.5": 1.0,
+          "0.2": 0.5
+        }
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 1.2521053329110146,
+      "loadavg_start": [
+        199.78515625,
+        136.673828125,
+        138.97802734375
+      ],
+      "loadavg_end": [
+        211.97412109375,
+        140.24853515625,
+        140.22607421875
+      ],
+      "cell_seed": 500,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "llm-7b vs jev",
+      "engine0": "llm-7b",
+      "engine1": "jev",
+      "clock_ms": null,
+      "n_games": 2,
+      "wins0": 0,
+      "wins1": 0,
+      "draws": 2,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "ppg0": 0.0,
+      "ppg_ci": [
+        null,
+        null
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 6290.877627653947,
+      "mean_ms1": 0.1651500000000361,
+      "latency0": {
+        "n": 17,
+        "mean": 6290.877627653947,
+        "median": 4425.110542098992,
+        "p10": 3452.4637419730425,
+        "p90": 9812.4952836195,
+        "p99": 9917.007707990706,
+        "max": 9917.007707990706
+      },
+      "latency1": {
+        "n": 40,
+        "mean": 0.1651500000000361,
+        "median": 0.14399999999881175,
+        "p10": 0.08990000000004272,
+        "p90": 0.3239999999991028,
+        "p99": 0.369470000000085,
+        "max": 0.3799999999998249
+      },
+      "stats0": {
+        "decisions": 17,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 40,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 10,
+        "metric": "wall",
+        "load_mean": 117.49365234375,
+        "median_ms": 5194.206521089654
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474
+      },
+      "mean_turns": 40.0,
+      "max_turns": 40,
+      "wall_s": 107.1119424579665,
+      "loadavg_start": [
+        123.78759765625,
+        117.240234375,
+        133.9140625
+      ],
+      "loadavg_end": [
+        199.78515625,
+        136.673828125,
+        138.97802734375
+      ],
+      "cell_seed": 500,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": 0.0,
+          "turns": 40
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -0.0,
+          "turns": 40
+        }
+      ]
+    },
+    {
+      "pairing": "random vs jev",
+      "engine0": "random",
+      "engine1": "jev",
+      "clock_ms": 10.0,
+      "n_games": 40,
+      "wins0": 0,
+      "wins1": 40,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.08762453925039232
+      ],
+      "ppg0": -2.8,
+      "ppg_ci": [
+        -2.92955586163063,
+        -2.6704441383693696
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.012494382022506306,
+      "mean_ms1": 0.1886075675674275,
+      "latency0": {
+        "n": 801,
+        "mean": 0.012494382022506306,
+        "median": 0.010999999998873022,
+        "p10": 0.009000000000369823,
+        "p90": 0.018999999999991246,
+        "p99": 0.035999999999702936,
+        "max": 0.035999999999702936
+      },
+      "latency1": {
+        "n": 925,
+        "mean": 0.1886075675674275,
+        "median": 0.13200000000068712,
+        "p10": 0.09100000000117348,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 801,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 925,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.010999999998873022,
+        "p_over_clock": 0.0
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 56.6,
+      "max_turns": 400,
+      "wall_s": 21.25420666707214,
+      "loadavg_start": [
+        243.1259765625,
+        152.04248046875,
+        144.45849609375
+      ],
+      "loadavg_end": [
+        260.095703125,
+        163.35791015625,
+        148.75830078125
+      ],
+      "cell_seed": 600,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 61
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 73
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 76
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 74
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 95
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 68
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        }
+      ]
+    },
+    {
+      "pairing": "random vs jev",
+      "engine0": "random",
+      "engine1": "jev",
+      "clock_ms": 25.0,
+      "n_games": 40,
+      "wins0": 0,
+      "wins1": 40,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.08762453925039232
+      ],
+      "ppg0": -2.8,
+      "ppg_ci": [
+        -2.92955586163063,
+        -2.6704441383693696
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.012494382022506306,
+      "mean_ms1": 0.1886075675674275,
+      "latency0": {
+        "n": 801,
+        "mean": 0.012494382022506306,
+        "median": 0.010999999998873022,
+        "p10": 0.009000000000369823,
+        "p90": 0.018999999999991246,
+        "p99": 0.035999999999702936,
+        "max": 0.035999999999702936
+      },
+      "latency1": {
+        "n": 925,
+        "mean": 0.1886075675674275,
+        "median": 0.13200000000068712,
+        "p10": 0.09100000000117348,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 801,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 925,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.010999999998873022,
+        "p_over_clock": 0.0
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 56.6,
+      "max_turns": 400,
+      "wall_s": 12.667294249986298,
+      "loadavg_start": [
+        260.095703125,
+        163.35791015625,
+        148.75830078125
+      ],
+      "loadavg_end": [
+        261.7587890625,
+        166.90087890625,
+        150.18603515625
+      ],
+      "cell_seed": 600,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 61
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 73
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 76
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 74
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 95
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 68
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        }
+      ]
+    },
+    {
+      "pairing": "random vs jev",
+      "engine0": "random",
+      "engine1": "jev",
+      "clock_ms": 100.0,
+      "n_games": 40,
+      "wins0": 0,
+      "wins1": 40,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.08762453925039232
+      ],
+      "ppg0": -2.8,
+      "ppg_ci": [
+        -2.92955586163063,
+        -2.6704441383693696
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.012494382022506306,
+      "mean_ms1": 0.1886075675674275,
+      "latency0": {
+        "n": 801,
+        "mean": 0.012494382022506306,
+        "median": 0.010999999998873022,
+        "p10": 0.009000000000369823,
+        "p90": 0.018999999999991246,
+        "p99": 0.035999999999702936,
+        "max": 0.035999999999702936
+      },
+      "latency1": {
+        "n": 925,
+        "mean": 0.1886075675674275,
+        "median": 0.13200000000068712,
+        "p10": 0.09100000000117348,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 801,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 925,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.010999999998873022,
+        "p_over_clock": 0.0
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 56.6,
+      "max_turns": 400,
+      "wall_s": 13.21468916698359,
+      "loadavg_start": [
+        261.7587890625,
+        166.90087890625,
+        150.18603515625
+      ],
+      "loadavg_end": [
+        261.748046875,
+        171.52978515625,
+        152.1279296875
+      ],
+      "cell_seed": 600,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 61
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 73
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 76
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 74
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 95
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 68
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        }
+      ]
+    },
+    {
+      "pairing": "random vs jev",
+      "engine0": "random",
+      "engine1": "jev",
+      "clock_ms": 1000.0,
+      "n_games": 40,
+      "wins0": 0,
+      "wins1": 40,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.08762453925039232
+      ],
+      "ppg0": -2.8,
+      "ppg_ci": [
+        -2.92955586163063,
+        -2.6704441383693696
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.012494382022506306,
+      "mean_ms1": 0.1886075675674275,
+      "latency0": {
+        "n": 801,
+        "mean": 0.012494382022506306,
+        "median": 0.010999999998873022,
+        "p10": 0.009000000000369823,
+        "p90": 0.018999999999991246,
+        "p99": 0.035999999999702936,
+        "max": 0.035999999999702936
+      },
+      "latency1": {
+        "n": 925,
+        "mean": 0.1886075675674275,
+        "median": 0.13200000000068712,
+        "p10": 0.09100000000117348,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 801,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 925,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.010999999998873022,
+        "p_over_clock": 0.0
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474,
+        "p_over_clock": 0.0
+      },
+      "mean_turns": 56.6,
+      "max_turns": 400,
+      "wall_s": 12.829416208085604,
+      "loadavg_start": [
+        261.748046875,
+        171.52978515625,
+        152.1279296875
+      ],
+      "loadavg_end": [
+        258.99658203125,
+        173.927734375,
+        153.2060546875
+      ],
+      "cell_seed": 600,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 61
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 73
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 76
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 74
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 95
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 68
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        }
+      ]
+    },
+    {
+      "pairing": "random vs jev",
+      "engine0": "random",
+      "engine1": "jev",
+      "clock_ms": null,
+      "n_games": 40,
+      "wins0": 0,
+      "wins1": 40,
+      "draws": 0,
+      "win_rate0": 0.0,
+      "win_ci": [
+        0.0,
+        0.08762453925039232
+      ],
+      "ppg0": -2.8,
+      "ppg_ci": [
+        -2.92955586163063,
+        -2.6704441383693696
+      ],
+      "forfeit_rate0": 0.0,
+      "forfeit_rate1": 0.0,
+      "mean_ms0": 0.012494382022506306,
+      "mean_ms1": 0.1886075675674275,
+      "latency0": {
+        "n": 801,
+        "mean": 0.012494382022506306,
+        "median": 0.010999999998873022,
+        "p10": 0.009000000000369823,
+        "p90": 0.018999999999991246,
+        "p99": 0.035999999999702936,
+        "max": 0.035999999999702936
+      },
+      "latency1": {
+        "n": 925,
+        "mean": 0.1886075675674275,
+        "median": 0.13200000000068712,
+        "p10": 0.09100000000117348,
+        "p90": 0.29500000000126647,
+        "p99": 1.5319999999974243,
+        "max": 1.5319999999974243
+      },
+      "stats0": {
+        "decisions": 801,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "stats1": {
+        "decisions": 925,
+        "skipped_rate": 0.0,
+        "no_answer_rate": 0.0,
+        "invalid_rate": 0.0,
+        "truncated_rate": null,
+        "mean_searched_frac": null,
+        "answer_changed_rate": null,
+        "answer_compared": 0,
+        "shadow_calls": 0
+      },
+      "trace0": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 124.0693359375,
+        "median_ms": 0.010999999998873022
+      },
+      "trace1": {
+        "n": 60,
+        "metric": "cpu",
+        "load_mean": 113.15087890625,
+        "median_ms": 0.13249999999942474
+      },
+      "mean_turns": 56.6,
+      "max_turns": 400,
+      "wall_s": 22.9219284580322,
+      "loadavg_start": [
+        211.97412109375,
+        140.24853515625,
+        140.22607421875
+      ],
+      "loadavg_end": [
+        243.1259765625,
+        152.04248046875,
+        144.45849609375
+      ],
+      "cell_seed": 600,
+      "games": [
+        {
+          "seed": 7500000,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 61
+        },
+        {
+          "seed": 7500000,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500001,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 73
+        },
+        {
+          "seed": 7500001,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 76
+        },
+        {
+          "seed": 7500002,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500002,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500003,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500003,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500004,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500004,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 60
+        },
+        {
+          "seed": 7500005,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500005,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500006,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500006,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500007,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500007,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500008,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 51
+        },
+        {
+          "seed": 7500008,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500009,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 55
+        },
+        {
+          "seed": 7500009,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500010,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500010,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 47
+        },
+        {
+          "seed": 7500011,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 63
+        },
+        {
+          "seed": 7500011,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 54
+        },
+        {
+          "seed": 7500012,
+          "c0": 0,
+          "pts0": -2.0,
+          "turns": 44
+        },
+        {
+          "seed": 7500012,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500013,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 65
+        },
+        {
+          "seed": 7500013,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 56
+        },
+        {
+          "seed": 7500014,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 71
+        },
+        {
+          "seed": 7500014,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500015,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 77
+        },
+        {
+          "seed": 7500015,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 74
+        },
+        {
+          "seed": 7500016,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 95
+        },
+        {
+          "seed": 7500016,
+          "c0": 1,
+          "pts0": -3.0,
+          "turns": 48
+        },
+        {
+          "seed": 7500017,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 68
+        },
+        {
+          "seed": 7500017,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 39
+        },
+        {
+          "seed": 7500018,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 53
+        },
+        {
+          "seed": 7500018,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 52
+        },
+        {
+          "seed": 7500019,
+          "c0": 0,
+          "pts0": -3.0,
+          "turns": 46
+        },
+        {
+          "seed": 7500019,
+          "c0": 1,
+          "pts0": -2.0,
+          "turns": 41
+        }
+      ]
+    }
+  ],
+  "table": [
+    "pairing                  clock    n  win0       95% CI   ppg0  forf0  forf1  chg0     ms0     ms1",
+    "jev vs heuristic            10   40  0.42  [0.29,0.58]  -0.33   0.00   0.00     -       0       0",
+    "jev vs heuristic            25   40  0.42  [0.29,0.58]  -0.33   0.00   0.00     -       0       0",
+    "jev vs heuristic           100   40  0.42  [0.29,0.58]  -0.33   0.00   0.00     -       0       0",
+    "jev vs heuristic          1000   40  0.42  [0.29,0.58]  -0.33   0.00   0.00     -       0       0",
+    "jev vs heuristic           inf   40  0.42  [0.29,0.58]  -0.33   0.00   0.00     -       0       0",
+    "jev-2ply vs jev             10    2  0.00  [0.00,0.66]  -2.00   0.56   0.00  0.03      19       0",
+    "jev-2ply vs jev             25    2  0.00  [0.00,0.66]  -2.00   0.37   0.00  0.00      22       0",
+    "jev-2ply vs jev            100    2  0.50  [0.09,0.91]  +0.00   0.00   0.00  0.00      23       0",
+    "jev-2ply vs jev           1000    2  0.50  [0.09,0.91]  +0.00   0.00   0.00  0.00      41       0",
+    "jev-2ply vs jev            inf    2  0.50  [0.09,0.91]  +0.00   0.00   0.00     -      40       0",
+    "jev-2ply vs heuristic       10    2  0.00  [0.00,0.66]  -2.00   0.71   0.00  0.00      24       0",
+    "jev-2ply vs heuristic       25    2  0.00  [0.00,0.66]  -2.00   0.44   0.00  0.00      23       0",
+    "jev-2ply vs heuristic      100    2  0.50  [0.09,0.91]  +0.00   0.00   0.00  0.00      26       0",
+    "jev-2ply vs heuristic     1000    2  0.50  [0.09,0.91]  +0.00   0.00   0.00  0.00      64       0",
+    "jev-2ply vs heuristic      inf    2  0.50  [0.09,0.91]  +0.00   0.00   0.00     -      63       0",
+    "search2 vs heuristic        10    2  0.00  [0.00,0.66]  -2.00   0.63   0.00  0.00      19       0",
+    "search2 vs heuristic        25    2  0.00  [0.00,0.66]  -1.00   0.21   0.00  0.00      18       0",
+    "search2 vs heuristic       100    2  0.50  [0.09,0.91]  +0.00   0.00   0.00  0.00      20       0",
+    "search2 vs heuristic      1000    2  0.50  [0.09,0.91]  +0.00   0.00   0.00  0.00      39       0",
+    "search2 vs heuristic       inf    2  0.50  [0.09,0.91]  +0.00   0.00   0.00     -      35       0",
+    "llm-1.5b vs jev             10    2  0.00  [0.00,0.66]  +0.00   1.00   0.00     -    1280       0",
+    "llm-1.5b vs jev             25    2  0.00  [0.00,0.66]  +0.00   1.00   0.00     -    1280       0",
+    "llm-1.5b vs jev            100    2  0.00  [0.00,0.66]  +0.00   1.00   0.00     -    1280       0",
+    "llm-1.5b vs jev           1000    2  0.00  [0.00,0.66]  +0.00   0.44   0.00     -    1258       0",
+    "llm-1.5b vs jev            inf    2  0.00  [0.00,0.66]  +0.00   0.00   0.00     -    1227       0",
+    "llm-7b vs jev               10    2  0.00  [0.00,0.66]  +0.00   1.00   0.00     -    6243       0",
+    "llm-7b vs jev               25    2  0.00  [0.00,0.66]  +0.00   1.00   0.00     -    6243       0",
+    "llm-7b vs jev              100    2  0.00  [0.00,0.66]  +0.00   1.00   0.00     -    6243       0",
+    "llm-7b vs jev             1000    2  0.00  [0.00,0.66]  +0.00   1.00   0.00     -    6243       0",
+    "llm-7b vs jev              inf    2  0.00  [0.00,0.66]  +0.00   0.00   0.00     -    6291       0",
+    "random vs jev               10   40  0.00  [0.00,0.09]  -2.80   0.00   0.00     -       0       0",
+    "random vs jev               25   40  0.00  [0.00,0.09]  -2.80   0.00   0.00     -       0       0",
+    "random vs jev              100   40  0.00  [0.00,0.09]  -2.80   0.00   0.00     -       0       0",
+    "random vs jev             1000   40  0.00  [0.00,0.09]  -2.80   0.00   0.00     -       0       0",
+    "random vs jev              inf   40  0.00  [0.00,0.09]  -2.80   0.00   0.00     -       0       0"
+  ]
+}

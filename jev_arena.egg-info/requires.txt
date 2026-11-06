@@ -1,0 +1,11 @@
+numpy==2.3.4
+torch==2.9.0
+matplotlib==3.10.7
+mlx-lm==0.28.3
+
+[dev]
+pytest==8.4.2
+
+[docs]
+python-pptx==1.0.2
+python-docx==1.2.0

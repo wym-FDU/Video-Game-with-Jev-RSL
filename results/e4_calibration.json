@@ -1,0 +1,4129 @@
+{
+  "experiment": "e4_calibration",
+  "quick": false,
+  "machine": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      36.05029296875,
+      58.28515625,
+      53.560546875
+    ],
+    "timestamp": "2026-11-06T05:44:13+08:00",
+    "unix_time": 1793915053.4317389
+  },
+  "machine_start": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpu_brand": "Apple M4",
+    "cores": 10,
+    "perf_cores": "4",
+    "eff_cores": "6",
+    "memory_gb": 24.0,
+    "python": "3.11.0",
+    "versions": {
+      "numpy": "2.3.4",
+      "torch": "2.9.0",
+      "mlx": "0.32.4",
+      "mlx-lm": "0.28.3",
+      "matplotlib": "3.10.7"
+    },
+    "loadavg": [
+      57.30908203125,
+      58.7666015625,
+      47.39208984375
+    ],
+    "timestamp": "2026-11-06T05:37:05+08:00",
+    "unix_time": 1793914625.091707
+  },
+  "config": {
+    "cfg": {
+      "garbage_n": 48,
+      "clean_n": 8,
+      "clean_pieces": 500,
+      "teacher_frac": 0.08,
+      "bg_pairs": 200,
+      "ref_frac": 0.08
+    },
+    "gens": null,
+    "bg_ref": "champion",
+    "bins": 10,
+    "seed_offset": 10000,
+    "seeds_note": "eval_seeds(game, n, offset=10_000); tetris clean offset 11_000"
+  },
+  "tetris": {
+    "run": "main-deep",
+    "run_reason": "longest promoted lineage among {'main-deep': 5, 'main-search2': 4}",
+    "champion": 7,
+    "picks": {
+      "gen0": 0,
+      "mid": 4,
+      "final": 7
+    },
+    "teacher": {
+      "engine": "deep",
+      "game": "tetris",
+      "beam1": 8,
+      "beam2": 6
+    },
+    "models": {
+      "gen0": {
+        "seeds": {
+          "garbage": [
+            7010000,
+            7010001,
+            7010002,
+            7010003,
+            7010004,
+            7010005,
+            7010006,
+            7010007,
+            7010008,
+            7010009,
+            7010010,
+            7010011,
+            7010012,
+            7010013,
+            7010014,
+            7010015,
+            7010016,
+            7010017,
+            7010018,
+            7010019,
+            7010020,
+            7010021,
+            7010022,
+            7010023,
+            7010024,
+            7010025,
+            7010026,
+            7010027,
+            7010028,
+            7010029,
+            7010030,
+            7010031,
+            7010032,
+            7010033,
+            7010034,
+            7010035,
+            7010036,
+            7010037,
+            7010038,
+            7010039,
+            7010040,
+            7010041,
+            7010042,
+            7010043,
+            7010044,
+            7010045,
+            7010046,
+            7010047
+          ],
+          "clean": [
+            7011000,
+            7011001,
+            7011002,
+            7011003,
+            7011004,
+            7011005,
+            7011006,
+            7011007
+          ]
+        },
+        "episodes": [
+          {
+            "kind": "garbage",
+            "seed": 7010000,
+            "lines": 1,
+            "pieces": 12,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010001,
+            "lines": 1,
+            "pieces": 11,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010002,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010003,
+            "lines": 0,
+            "pieces": 9,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010004,
+            "lines": 0,
+            "pieces": 12,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010005,
+            "lines": 0,
+            "pieces": 10,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010006,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010007,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010008,
+            "lines": 1,
+            "pieces": 18,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010009,
+            "lines": 1,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010010,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010011,
+            "lines": 1,
+            "pieces": 18,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010012,
+            "lines": 2,
+            "pieces": 20,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010013,
+            "lines": 0,
+            "pieces": 13,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010014,
+            "lines": 0,
+            "pieces": 12,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010015,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010016,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010017,
+            "lines": 0,
+            "pieces": 11,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010018,
+            "lines": 0,
+            "pieces": 13,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010019,
+            "lines": 0,
+            "pieces": 18,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010020,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010021,
+            "lines": 0,
+            "pieces": 13,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010022,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010023,
+            "lines": 1,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010024,
+            "lines": 0,
+            "pieces": 13,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010025,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010026,
+            "lines": 0,
+            "pieces": 14,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010027,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010028,
+            "lines": 0,
+            "pieces": 14,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010029,
+            "lines": 0,
+            "pieces": 17,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010030,
+            "lines": 1,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010031,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010032,
+            "lines": 0,
+            "pieces": 13,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010033,
+            "lines": 0,
+            "pieces": 12,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010034,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010035,
+            "lines": 0,
+            "pieces": 12,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010036,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010037,
+            "lines": 1,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010038,
+            "lines": 0,
+            "pieces": 12,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010039,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010040,
+            "lines": 0,
+            "pieces": 12,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010041,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010042,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010043,
+            "lines": 1,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010044,
+            "lines": 1,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010045,
+            "lines": 1,
+            "pieces": 12,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010046,
+            "lines": 0,
+            "pieces": 15,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010047,
+            "lines": 0,
+            "pieces": 16,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011000,
+            "lines": 0,
+            "pieces": 19,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011001,
+            "lines": 0,
+            "pieces": 20,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011002,
+            "lines": 0,
+            "pieces": 29,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011003,
+            "lines": 0,
+            "pieces": 19,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011004,
+            "lines": 0,
+            "pieces": 31,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011005,
+            "lines": 0,
+            "pieces": 26,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011006,
+            "lines": 0,
+            "pieces": 18,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011007,
+            "lines": 0,
+            "pieces": 30,
+            "topped_out": true
+          }
+        ],
+        "decisions": 884,
+        "n_episodes": 56,
+        "choice": {
+          "n_teacher": 88,
+          "n_episodes": 47,
+          "agree": 0.1590909090909091,
+          "agree_ci": [
+            0.08536585365853659,
+            0.23257751937984486
+          ],
+          "mean_maxprob": 0.05479056889547642,
+          "maxprob": {
+            "n": 88,
+            "n_clusters": 47,
+            "base_rate": 0.1590909090909091,
+            "mean_p": 0.05479056889547642,
+            "brier": 0.14450376593252895,
+            "brier_ci": [
+              0.0800595504114361,
+              0.21002341942985953
+            ],
+            "ece": 0.10430034019543265,
+            "ece_ci": [
+              0.038455830268552656,
+              0.18205670575345476
+            ],
+            "auc": 0.5482625482625483,
+            "auc_ci": [
+              0.38561258019089345,
+              0.70381005852729
+            ],
+            "bins": [
+              {
+                "lo": 0.0,
+                "hi": 0.1,
+                "n": 77,
+                "n_clusters": 44,
+                "mean_p": 0.04619754157632448,
+                "freq": 0.15584415584415584,
+                "ci": [
+                  0.07792207792207792,
+                  0.2428667953667953
+                ]
+              },
+              {
+                "lo": 0.1,
+                "hi": 0.2,
+                "n": 11,
+                "n_clusters": 11,
+                "mean_p": 0.11494176012954,
+                "freq": 0.18181818181818182,
+                "ci": [
+                  0.0,
+                  0.4444444444444444
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 47 clusters, B=2000, percentile 95 %"
+          },
+          "confidence": {
+            "n": 88,
+            "n_clusters": 47,
+            "base_rate": 0.1590909090909091,
+            "mean_p": 9.76300824207849e-06,
+            "brier": 0.1590880819637791,
+            "brier_ci": [
+              0.08536376259902381,
+              0.23257401111940135
+            ],
+            "ece": 0.15908114608266702,
+            "ece_ci": [
+              0.08535679559427833,
+              0.23257121764864822
+            ],
+            "auc": 0.5115830115830116,
+            "auc_ci": [
+              0.3519483805668016,
+              0.6550106691253951
+            ],
+            "bins": [
+              {
+                "lo": 0.0,
+                "hi": 0.1,
+                "n": 88,
+                "n_clusters": 47,
+                "mean_p": 9.76300824207849e-06,
+                "freq": 0.1590909090909091,
+                "ci": [
+                  0.08536585365853659,
+                  0.23257751937984486
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 47 clusters, B=2000, percentile 95 %"
+          }
+        },
+        "danger": {
+          "n": 884,
+          "n_clusters": 56,
+          "base_rate": 0.998868778280543,
+          "mean_p": 0.47821488301928106,
+          "brier": 0.27225651183090954,
+          "brier_ci": [
+            0.27126249091430543,
+            0.27318531961733467
+          ],
+          "ece": 0.5206538952612619,
+          "ece_ci": [
+            0.5178056915677527,
+            0.5225837556505408
+          ],
+          "auc": 0.9920724801812004,
+          "auc_ci": [
+            0.9855047380098045,
+            0.9965824543899658
+          ],
+          "bins": [
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "n": 860,
+              "n_clusters": 56,
+              "mean_p": 0.4773951546037495,
+              "freq": 0.9988372093023256,
+              "ci": [
+                0.9965116279069768,
+                1.0
+              ]
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6,
+              "n": 24,
+              "n_clusters": 7,
+              "mean_p": 0.5075884845758287,
+              "freq": 1.0,
+              "ci": [
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "ci_method": "cluster bootstrap over 56 clusters, B=2000, percentile 95 %",
+          "censored": 0
+        },
+        "health": {
+          "n": 884,
+          "spearman_level": -0.4258098164089776,
+          "spearman_lines30": -0.20254284178491228,
+          "by_level": [
+            {
+              "level": 0,
+              "n": 559,
+              "n_episodes": 56,
+              "mean_score": 1.9925228690096735,
+              "ci": [
+                1.9872679739256038,
+                1.998814925215941
+              ]
+            },
+            {
+              "level": 1,
+              "n": 324,
+              "n_episodes": 54,
+              "mean_score": 1.9723137281673104,
+              "ci": [
+                1.9690394173026224,
+                1.9759240445500303
+              ]
+            },
+            {
+              "level": 2,
+              "n": 1,
+              "n_episodes": 1,
+              "mean_score": 1.9542815265862747,
+              "ci": null
+            },
+            {
+              "level": 3,
+              "n": 0,
+              "n_episodes": 0,
+              "mean_score": null,
+              "ci": null
+            },
+            {
+              "level": 4,
+              "n": 0,
+              "n_episodes": 0,
+              "mean_score": null,
+              "ci": null
+            }
+          ]
+        },
+        "model": {
+          "engine": "jev-gen0",
+          "game": "tetris",
+          "run": "main-deep",
+          "gen": 0,
+          "sha256": "3f485ef4599175a1bb01f8ee314af5142f354208aeebfae21529fa4120ec83e2",
+          "path": "runs/tetris/main-deep/gen_000/model.pt",
+          "is_champion": false
+        },
+        "role": "gen0",
+        "eval_s": 20.95193212502636,
+        "loadavg": [
+          62.62109375,
+          59.8955078125,
+          48.06103515625
+        ]
+      },
+      "mid": {
+        "seeds": {
+          "garbage": [
+            7010000,
+            7010001,
+            7010002,
+            7010003,
+            7010004,
+            7010005,
+            7010006,
+            7010007,
+            7010008,
+            7010009,
+            7010010,
+            7010011,
+            7010012,
+            7010013,
+            7010014,
+            7010015,
+            7010016,
+            7010017,
+            7010018,
+            7010019,
+            7010020,
+            7010021,
+            7010022,
+            7010023,
+            7010024,
+            7010025,
+            7010026,
+            7010027,
+            7010028,
+            7010029,
+            7010030,
+            7010031,
+            7010032,
+            7010033,
+            7010034,
+            7010035,
+            7010036,
+            7010037,
+            7010038,
+            7010039,
+            7010040,
+            7010041,
+            7010042,
+            7010043,
+            7010044,
+            7010045,
+            7010046,
+            7010047
+          ],
+          "clean": [
+            7011000,
+            7011001,
+            7011002,
+            7011003,
+            7011004,
+            7011005,
+            7011006,
+            7011007
+          ]
+        },
+        "episodes": [
+          {
+            "kind": "garbage",
+            "seed": 7010000,
+            "lines": 36,
+            "pieces": 72,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010001,
+            "lines": 34,
+            "pieces": 67,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010002,
+            "lines": 33,
+            "pieces": 63,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010003,
+            "lines": 39,
+            "pieces": 75,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010004,
+            "lines": 48,
+            "pieces": 87,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010005,
+            "lines": 20,
+            "pieces": 46,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010006,
+            "lines": 27,
+            "pieces": 57,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010007,
+            "lines": 21,
+            "pieces": 47,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010008,
+            "lines": 27,
+            "pieces": 57,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010009,
+            "lines": 53,
+            "pieces": 94,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010010,
+            "lines": 18,
+            "pieces": 42,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010011,
+            "lines": 23,
+            "pieces": 51,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010012,
+            "lines": 48,
+            "pieces": 87,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010013,
+            "lines": 43,
+            "pieces": 78,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010014,
+            "lines": 63,
+            "pieces": 109,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010015,
+            "lines": 34,
+            "pieces": 67,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010016,
+            "lines": 24,
+            "pieces": 51,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010017,
+            "lines": 65,
+            "pieces": 111,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010018,
+            "lines": 30,
+            "pieces": 60,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010019,
+            "lines": 28,
+            "pieces": 57,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010020,
+            "lines": 53,
+            "pieces": 94,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010021,
+            "lines": 33,
+            "pieces": 67,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010022,
+            "lines": 40,
+            "pieces": 75,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010023,
+            "lines": 60,
+            "pieces": 106,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010024,
+            "lines": 15,
+            "pieces": 42,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010025,
+            "lines": 16,
+            "pieces": 42,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010026,
+            "lines": 30,
+            "pieces": 60,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010027,
+            "lines": 27,
+            "pieces": 57,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010028,
+            "lines": 28,
+            "pieces": 59,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010029,
+            "lines": 14,
+            "pieces": 39,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010030,
+            "lines": 25,
+            "pieces": 51,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010031,
+            "lines": 23,
+            "pieces": 51,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010032,
+            "lines": 44,
+            "pieces": 81,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010033,
+            "lines": 51,
+            "pieces": 91,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010034,
+            "lines": 18,
+            "pieces": 45,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010035,
+            "lines": 32,
+            "pieces": 63,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010036,
+            "lines": 53,
+            "pieces": 93,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010037,
+            "lines": 16,
+            "pieces": 41,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010038,
+            "lines": 33,
+            "pieces": 66,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010039,
+            "lines": 23,
+            "pieces": 51,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010040,
+            "lines": 16,
+            "pieces": 41,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010041,
+            "lines": 33,
+            "pieces": 65,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010042,
+            "lines": 26,
+            "pieces": 56,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010043,
+            "lines": 45,
+            "pieces": 83,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010044,
+            "lines": 39,
+            "pieces": 73,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010045,
+            "lines": 16,
+            "pieces": 39,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010046,
+            "lines": 52,
+            "pieces": 93,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010047,
+            "lines": 30,
+            "pieces": 62,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011000,
+            "lines": 197,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011001,
+            "lines": 198,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011002,
+            "lines": 199,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011003,
+            "lines": 199,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011004,
+            "lines": 198,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011005,
+            "lines": 199,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011006,
+            "lines": 197,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011007,
+            "lines": 199,
+            "pieces": 500,
+            "topped_out": false
+          }
+        ],
+        "decisions": 7164,
+        "n_episodes": 56,
+        "choice": {
+          "n_teacher": 613,
+          "n_episodes": 56,
+          "agree": 0.6769983686786297,
+          "agree_ci": [
+            0.6347171025177354,
+            0.7121979362101313
+          ],
+          "mean_maxprob": 0.6755649122897105,
+          "maxprob": {
+            "n": 613,
+            "n_clusters": 56,
+            "base_rate": 0.6769983686786297,
+            "mean_p": 0.6755649122897105,
+            "brier": 0.18610428421773736,
+            "brier_ci": [
+              0.17322713754316707,
+              0.20123260040973862
+            ],
+            "ece": 0.056551853015700496,
+            "ece_ci": [
+              0.0417255872891174,
+              0.08986953047926681
+            ],
+            "auc": 0.7396981866861385,
+            "auc_ci": [
+              0.704082941514038,
+              0.774744507007911
+            ],
+            "bins": [
+              {
+                "lo": 0.1,
+                "hi": 0.2,
+                "n": 2,
+                "n_clusters": 2,
+                "mean_p": 0.18514257707497467,
+                "freq": 0.0,
+                "ci": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "lo": 0.2,
+                "hi": 0.3,
+                "n": 19,
+                "n_clusters": 17,
+                "mean_p": 0.2593936341931905,
+                "freq": 0.2631578947368421,
+                "ci": [
+                  0.07142857142857142,
+                  0.47058823529411764
+                ]
+              },
+              {
+                "lo": 0.3,
+                "hi": 0.4,
+                "n": 46,
+                "n_clusters": 21,
+                "mean_p": 0.35220161276181366,
+                "freq": 0.5,
+                "ci": [
+                  0.4,
+                  0.5789473684210527
+                ]
+              },
+              {
+                "lo": 0.4,
+                "hi": 0.5,
+                "n": 87,
+                "n_clusters": 29,
+                "mean_p": 0.4521318218096391,
+                "freq": 0.5287356321839081,
+                "ci": [
+                  0.4166666666666667,
+                  0.6266976744186045
+                ]
+              },
+              {
+                "lo": 0.5,
+                "hi": 0.6,
+                "n": 89,
+                "n_clusters": 40,
+                "mean_p": 0.5450803655091415,
+                "freq": 0.47191011235955055,
+                "ci": [
+                  0.38654984721161195,
+                  0.5604395604395604
+                ]
+              },
+              {
+                "lo": 0.6,
+                "hi": 0.7,
+                "n": 84,
+                "n_clusters": 32,
+                "mean_p": 0.6555573866150914,
+                "freq": 0.6309523809523809,
+                "ci": [
+                  0.5185019841269841,
+                  0.7321561173974539
+                ]
+              },
+              {
+                "lo": 0.7,
+                "hi": 0.8,
+                "n": 72,
+                "n_clusters": 33,
+                "mean_p": 0.7466983462962697,
+                "freq": 0.8055555555555556,
+                "ci": [
+                  0.7096627565982405,
+                  0.892884199134199
+                ]
+              },
+              {
+                "lo": 0.8,
+                "hi": 0.9,
+                "n": 87,
+                "n_clusters": 32,
+                "mean_p": 0.8519140027529748,
+                "freq": 0.8160919540229885,
+                "ci": [
+                  0.7166604477611941,
+                  0.8850664511494253
+                ]
+              },
+              {
+                "lo": 0.9,
+                "hi": 1.0,
+                "n": 127,
+                "n_clusters": 45,
+                "mean_p": 0.9592756863501452,
+                "freq": 0.9212598425196851,
+                "ci": [
+                  0.8653846153846154,
+                  0.9636461739699149
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 56 clusters, B=2000, percentile 95 %"
+          },
+          "confidence": {
+            "n": 613,
+            "n_clusters": 56,
+            "base_rate": 0.6769983686786297,
+            "mean_p": 0.6963941894345875,
+            "brier": 0.18917122713419884,
+            "brier_ci": [
+              0.1768618306769553,
+              0.20438540205246755
+            ],
+            "ece": 0.04418158689103924,
+            "ece_ci": [
+              0.03228439002723234,
+              0.08654413715611481
+            ],
+            "auc": 0.7313009614214433,
+            "auc_ci": [
+              0.6960388545005753,
+              0.7676041331730251
+            ],
+            "bins": [
+              {
+                "lo": 0.1,
+                "hi": 0.2,
+                "n": 4,
+                "n_clusters": 4,
+                "mean_p": 0.17085357638078638,
+                "freq": 0.0,
+                "ci": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "lo": 0.2,
+                "hi": 0.3,
+                "n": 6,
+                "n_clusters": 6,
+                "mean_p": 0.2551921684682122,
+                "freq": 0.6666666666666666,
+                "ci": [
+                  0.2,
+                  1.0
+                ]
+              },
+              {
+                "lo": 0.3,
+                "hi": 0.4,
+                "n": 16,
+                "n_clusters": 13,
+                "mean_p": 0.35418772089459105,
+                "freq": 0.375,
+                "ci": [
+                  0.1111111111111111,
+                  0.5882352941176471
+                ]
+              },
+              {
+                "lo": 0.4,
+                "hi": 0.5,
+                "n": 52,
+                "n_clusters": 27,
+                "mean_p": 0.45225811940353494,
+                "freq": 0.4423076923076923,
+                "ci": [
+                  0.3235294117647059,
+                  0.5454974271012004
+                ]
+              },
+              {
+                "lo": 0.5,
+                "hi": 0.6,
+                "n": 91,
+                "n_clusters": 37,
+                "mean_p": 0.5590391234021985,
+                "freq": 0.5164835164835165,
+                "ci": [
+                  0.41174836601307185,
+                  0.6190672963400236
+                ]
+              },
+              {
+                "lo": 0.6,
+                "hi": 0.7,
+                "n": 143,
+                "n_clusters": 42,
+                "mean_p": 0.6502566037529163,
+                "freq": 0.5664335664335665,
+                "ci": [
+                  0.4875980970900757,
+                  0.6340026395173453
+                ]
+              },
+              {
+                "lo": 0.7,
+                "hi": 0.8,
+                "n": 128,
+                "n_clusters": 43,
+                "mean_p": 0.7437730713723365,
+                "freq": 0.765625,
+                "ci": [
+                  0.7051229508196721,
+                  0.8278710558787238
+                ]
+              },
+              {
+                "lo": 0.8,
+                "hi": 0.9,
+                "n": 88,
+                "n_clusters": 31,
+                "mean_p": 0.8522960568047243,
+                "freq": 0.875,
+                "ci": [
+                  0.7866666666666666,
+                  0.9375
+                ]
+              },
+              {
+                "lo": 0.9,
+                "hi": 1.0,
+                "n": 85,
+                "n_clusters": 38,
+                "mean_p": 0.957957463094477,
+                "freq": 0.9294117647058824,
+                "ci": [
+                  0.8589743589743589,
+                  0.9787290033594624
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 56 clusters, B=2000, percentile 95 %"
+          }
+        },
+        "danger": {
+          "n": 6924,
+          "n_clusters": 56,
+          "base_rate": 0.20797227036395147,
+          "mean_p": 0.26670220366302666,
+          "brier": 0.08490099316055859,
+          "brier_ci": [
+            0.05018120492176338,
+            0.13598241215547832
+          ],
+          "ece": 0.061003674527584054,
+          "ece_ci": [
+            0.0330674195428985,
+            0.10946824396300651
+          ],
+          "auc": 0.954397768255126,
+          "auc_ci": [
+            0.9140834122585166,
+            0.9774797040667204
+          ],
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "n": 4443,
+              "n_clusters": 55,
+              "mean_p": 0.005847888090046395,
+              "freq": 0.0054017555705604325,
+              "ci": [
+                0.0010446993162878543,
+                0.01479743383865913
+              ]
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "n": 224,
+              "n_clusters": 51,
+              "mean_p": 0.14607020075964675,
+              "freq": 0.16964285714285715,
+              "ci": [
+                0.0759957345971564,
+                0.27427443266050855
+              ]
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.3,
+              "n": 170,
+              "n_clusters": 49,
+              "mean_p": 0.2494622523337739,
+              "freq": 0.2647058823529412,
+              "ci": [
+                0.14582386363636365,
+                0.37571863239650877
+              ]
+            },
+            {
+              "lo": 0.3,
+              "hi": 0.4,
+              "n": 127,
+              "n_clusters": 46,
+              "mean_p": 0.34660881090199314,
+              "freq": 0.31496062992125984,
+              "ci": [
+                0.1880887387804201,
+                0.43798290902617043
+              ]
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "n": 101,
+              "n_clusters": 45,
+              "mean_p": 0.44799982141853595,
+              "freq": 0.36633663366336633,
+              "ci": [
+                0.21904017857142857,
+                0.5238240418118466
+              ]
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6,
+              "n": 126,
+              "n_clusters": 45,
+              "mean_p": 0.5469983629165445,
+              "freq": 0.373015873015873,
+              "ci": [
+                0.2566165877752624,
+                0.4965425531914889
+              ]
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.7,
+              "n": 132,
+              "n_clusters": 42,
+              "mean_p": 0.6540410643446134,
+              "freq": 0.42424242424242425,
+              "ci": [
+                0.31999180327868854,
+                0.5420511859323879
+              ]
+            },
+            {
+              "lo": 0.7,
+              "hi": 0.8,
+              "n": 149,
+              "n_clusters": 44,
+              "mean_p": 0.7541561494774895,
+              "freq": 0.4697986577181208,
+              "ci": [
+                0.33998765432098765,
+                0.6203783524904214
+              ]
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "n": 218,
+              "n_clusters": 47,
+              "mean_p": 0.8567040854017267,
+              "freq": 0.555045871559633,
+              "ci": [
+                0.4433946078431372,
+                0.6779723946970968
+              ]
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "n": 1234,
+              "n_clusters": 48,
+              "mean_p": 0.9739726997190413,
+              "freq": 0.779578606158833,
+              "ci": [
+                0.6882136185110546,
+                0.8703511827449127
+              ]
+            }
+          ],
+          "ci_method": "cluster bootstrap over 56 clusters, B=2000, percentile 95 %",
+          "censored": 240
+        },
+        "health": {
+          "n": 6924,
+          "spearman_level": 0.6477265928380888,
+          "spearman_lines30": 0.30703008915557467,
+          "by_level": [
+            {
+              "level": 0,
+              "n": 480,
+              "n_episodes": 48,
+              "mean_score": 0.41128489640807103,
+              "ci": [
+                0.3286688809474872,
+                0.5098204162278536
+              ]
+            },
+            {
+              "level": 1,
+              "n": 960,
+              "n_episodes": 48,
+              "mean_score": 1.4935255131412528,
+              "ci": [
+                1.280852802113081,
+                1.722215084504157
+              ]
+            },
+            {
+              "level": 2,
+              "n": 0,
+              "n_episodes": 0,
+              "mean_score": null,
+              "ci": null
+            },
+            {
+              "level": 3,
+              "n": 31,
+              "n_episodes": 7,
+              "mean_score": 3.7164602190325984,
+              "ci": [
+                3.646373184548519,
+                3.800953459859113
+              ]
+            },
+            {
+              "level": 4,
+              "n": 5453,
+              "n_episodes": 56,
+              "mean_score": 3.53905884295368,
+              "ci": [
+                3.271568449516229,
+                3.6858676219331916
+              ]
+            }
+          ]
+        },
+        "model": {
+          "engine": "jev-gen4",
+          "game": "tetris",
+          "run": "main-deep",
+          "gen": 4,
+          "sha256": "74c12b2583484b363034453eef41420158d3d722dfe4ffb87f02a530ca123689",
+          "path": "runs/tetris/main-deep/gen_004/model.pt",
+          "is_champion": false
+        },
+        "role": "mid",
+        "eval_s": 104.11522195802536,
+        "loadavg": [
+          73.99560546875,
+          66.62353515625,
+          52.1767578125
+        ]
+      },
+      "final": {
+        "seeds": {
+          "garbage": [
+            7010000,
+            7010001,
+            7010002,
+            7010003,
+            7010004,
+            7010005,
+            7010006,
+            7010007,
+            7010008,
+            7010009,
+            7010010,
+            7010011,
+            7010012,
+            7010013,
+            7010014,
+            7010015,
+            7010016,
+            7010017,
+            7010018,
+            7010019,
+            7010020,
+            7010021,
+            7010022,
+            7010023,
+            7010024,
+            7010025,
+            7010026,
+            7010027,
+            7010028,
+            7010029,
+            7010030,
+            7010031,
+            7010032,
+            7010033,
+            7010034,
+            7010035,
+            7010036,
+            7010037,
+            7010038,
+            7010039,
+            7010040,
+            7010041,
+            7010042,
+            7010043,
+            7010044,
+            7010045,
+            7010046,
+            7010047
+          ],
+          "clean": [
+            7011000,
+            7011001,
+            7011002,
+            7011003,
+            7011004,
+            7011005,
+            7011006,
+            7011007
+          ]
+        },
+        "episodes": [
+          {
+            "kind": "garbage",
+            "seed": 7010000,
+            "lines": 36,
+            "pieces": 69,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010001,
+            "lines": 59,
+            "pieces": 104,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010002,
+            "lines": 32,
+            "pieces": 63,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010003,
+            "lines": 26,
+            "pieces": 57,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010004,
+            "lines": 20,
+            "pieces": 45,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010005,
+            "lines": 28,
+            "pieces": 59,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010006,
+            "lines": 27,
+            "pieces": 57,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010007,
+            "lines": 26,
+            "pieces": 55,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010008,
+            "lines": 48,
+            "pieces": 86,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010009,
+            "lines": 33,
+            "pieces": 66,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010010,
+            "lines": 18,
+            "pieces": 45,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010011,
+            "lines": 63,
+            "pieces": 109,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010012,
+            "lines": 44,
+            "pieces": 81,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010013,
+            "lines": 43,
+            "pieces": 78,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010014,
+            "lines": 34,
+            "pieces": 67,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010015,
+            "lines": 33,
+            "pieces": 66,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010016,
+            "lines": 30,
+            "pieces": 63,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010017,
+            "lines": 32,
+            "pieces": 63,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010018,
+            "lines": 38,
+            "pieces": 73,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010019,
+            "lines": 34,
+            "pieces": 66,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010020,
+            "lines": 52,
+            "pieces": 93,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010021,
+            "lines": 32,
+            "pieces": 63,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010022,
+            "lines": 47,
+            "pieces": 86,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010023,
+            "lines": 70,
+            "pieces": 117,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010024,
+            "lines": 37,
+            "pieces": 70,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010025,
+            "lines": 16,
+            "pieces": 42,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010026,
+            "lines": 42,
+            "pieces": 79,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010027,
+            "lines": 28,
+            "pieces": 60,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010028,
+            "lines": 21,
+            "pieces": 48,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010029,
+            "lines": 28,
+            "pieces": 58,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010030,
+            "lines": 50,
+            "pieces": 91,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010031,
+            "lines": 14,
+            "pieces": 36,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010032,
+            "lines": 31,
+            "pieces": 62,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010033,
+            "lines": 66,
+            "pieces": 112,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010034,
+            "lines": 16,
+            "pieces": 39,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010035,
+            "lines": 35,
+            "pieces": 66,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010036,
+            "lines": 36,
+            "pieces": 70,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010037,
+            "lines": 12,
+            "pieces": 36,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010038,
+            "lines": 82,
+            "pieces": 135,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010039,
+            "lines": 18,
+            "pieces": 45,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010040,
+            "lines": 30,
+            "pieces": 61,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010041,
+            "lines": 24,
+            "pieces": 53,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010042,
+            "lines": 28,
+            "pieces": 57,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010043,
+            "lines": 47,
+            "pieces": 86,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010044,
+            "lines": 42,
+            "pieces": 79,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010045,
+            "lines": 24,
+            "pieces": 54,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010046,
+            "lines": 43,
+            "pieces": 80,
+            "topped_out": true
+          },
+          {
+            "kind": "garbage",
+            "seed": 7010047,
+            "lines": 43,
+            "pieces": 80,
+            "topped_out": true
+          },
+          {
+            "kind": "clean",
+            "seed": 7011000,
+            "lines": 197,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011001,
+            "lines": 199,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011002,
+            "lines": 199,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011003,
+            "lines": 198,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011004,
+            "lines": 199,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011005,
+            "lines": 198,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011006,
+            "lines": 196,
+            "pieces": 500,
+            "topped_out": false
+          },
+          {
+            "kind": "clean",
+            "seed": 7011007,
+            "lines": 197,
+            "pieces": 500,
+            "topped_out": false
+          }
+        ],
+        "decisions": 7330,
+        "n_episodes": 56,
+        "choice": {
+          "n_teacher": 623,
+          "n_episodes": 56,
+          "agree": 0.6629213483146067,
+          "agree_ci": [
+            0.625,
+            0.6934566624083537
+          ],
+          "mean_maxprob": 0.668936768030263,
+          "maxprob": {
+            "n": 623,
+            "n_clusters": 56,
+            "base_rate": 0.6629213483146067,
+            "mean_p": 0.668936768030263,
+            "brier": 0.1853365376718933,
+            "brier_ci": [
+              0.16976440207004267,
+              0.19958050316422865
+            ],
+            "ece": 0.04130004087453797,
+            "ece_ci": [
+              0.030591946932840855,
+              0.08338392975471229
+            ],
+            "auc": 0.7539951573849879,
+            "auc_ci": [
+              0.7151231886002127,
+              0.7966432781068453
+            ],
+            "bins": [
+              {
+                "lo": 0.1,
+                "hi": 0.2,
+                "n": 3,
+                "n_clusters": 2,
+                "mean_p": 0.16947386542242202,
+                "freq": 0.0,
+                "ci": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "lo": 0.2,
+                "hi": 0.3,
+                "n": 19,
+                "n_clusters": 14,
+                "mean_p": 0.269886311197107,
+                "freq": 0.3684210526315789,
+                "ci": [
+                  0.1,
+                  0.6666666666666666
+                ]
+              },
+              {
+                "lo": 0.3,
+                "hi": 0.4,
+                "n": 71,
+                "n_clusters": 30,
+                "mean_p": 0.35748266388378425,
+                "freq": 0.4788732394366197,
+                "ci": [
+                  0.3636034255599473,
+                  0.577472613458529
+                ]
+              },
+              {
+                "lo": 0.4,
+                "hi": 0.5,
+                "n": 77,
+                "n_clusters": 29,
+                "mean_p": 0.4480484605261642,
+                "freq": 0.45454545454545453,
+                "ci": [
+                  0.35848352576738945,
+                  0.55
+                ]
+              },
+              {
+                "lo": 0.5,
+                "hi": 0.6,
+                "n": 95,
+                "n_clusters": 40,
+                "mean_p": 0.557288393562213,
+                "freq": 0.5052631578947369,
+                "ci": [
+                  0.3942307692307692,
+                  0.6164594960257059
+                ]
+              },
+              {
+                "lo": 0.6,
+                "hi": 0.7,
+                "n": 67,
+                "n_clusters": 30,
+                "mean_p": 0.6509852886460883,
+                "freq": 0.5970149253731343,
+                "ci": [
+                  0.5,
+                  0.689675697865353
+                ]
+              },
+              {
+                "lo": 0.7,
+                "hi": 0.8,
+                "n": 79,
+                "n_clusters": 35,
+                "mean_p": 0.751182157972135,
+                "freq": 0.7215189873417721,
+                "ci": [
+                  0.5934019370460049,
+                  0.8333333333333334
+                ]
+              },
+              {
+                "lo": 0.8,
+                "hi": 0.9,
+                "n": 79,
+                "n_clusters": 27,
+                "mean_p": 0.855240929367387,
+                "freq": 0.8354430379746836,
+                "ci": [
+                  0.7538461538461538,
+                  0.9210526315789473
+                ]
+              },
+              {
+                "lo": 0.9,
+                "hi": 1.0,
+                "n": 133,
+                "n_clusters": 44,
+                "mean_p": 0.9606354041357733,
+                "freq": 0.9473684210526315,
+                "ci": [
+                  0.9126750700280112,
+                  0.9802028732284993
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 56 clusters, B=2000, percentile 95 %"
+          },
+          "confidence": {
+            "n": 623,
+            "n_clusters": 56,
+            "base_rate": 0.6629213483146067,
+            "mean_p": 0.6884737546415073,
+            "brier": 0.19334324261866012,
+            "brier_ci": [
+              0.17853335026713932,
+              0.20728126862460233
+            ],
+            "ece": 0.05561334727803577,
+            "ece_ci": [
+              0.03601274364211196,
+              0.09837973418092444
+            ],
+            "auc": 0.7284330681425112,
+            "auc_ci": [
+              0.6865682304315324,
+              0.7761743532962362
+            ],
+            "bins": [
+              {
+                "lo": 0.1,
+                "hi": 0.2,
+                "n": 5,
+                "n_clusters": 4,
+                "mean_p": 0.14790526310695787,
+                "freq": 0.0,
+                "ci": [
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "lo": 0.2,
+                "hi": 0.3,
+                "n": 5,
+                "n_clusters": 4,
+                "mean_p": 0.27522852490814376,
+                "freq": 0.4,
+                "ci": [
+                  0.0,
+                  0.8
+                ]
+              },
+              {
+                "lo": 0.3,
+                "hi": 0.4,
+                "n": 31,
+                "n_clusters": 20,
+                "mean_p": 0.3550933257564999,
+                "freq": 0.5483870967741935,
+                "ci": [
+                  0.3333333333333333,
+                  0.7222222222222222
+                ]
+              },
+              {
+                "lo": 0.4,
+                "hi": 0.5,
+                "n": 56,
+                "n_clusters": 26,
+                "mean_p": 0.46148217565310495,
+                "freq": 0.44642857142857145,
+                "ci": [
+                  0.3018867924528302,
+                  0.5945945945945946
+                ]
+              },
+              {
+                "lo": 0.5,
+                "hi": 0.6,
+                "n": 97,
+                "n_clusters": 37,
+                "mean_p": 0.5559208047404874,
+                "freq": 0.4845360824742268,
+                "ci": [
+                  0.3888725490196078,
+                  0.5773195876288659
+                ]
+              },
+              {
+                "lo": 0.6,
+                "hi": 0.7,
+                "n": 136,
+                "n_clusters": 42,
+                "mean_p": 0.6540212831804835,
+                "freq": 0.5808823529411765,
+                "ci": [
+                  0.49030941408821593,
+                  0.668922564650982
+                ]
+              },
+              {
+                "lo": 0.7,
+                "hi": 0.8,
+                "n": 113,
+                "n_clusters": 40,
+                "mean_p": 0.74450184826771,
+                "freq": 0.6902654867256637,
+                "ci": [
+                  0.6,
+                  0.772158446093409
+                ]
+              },
+              {
+                "lo": 0.8,
+                "hi": 0.9,
+                "n": 84,
+                "n_clusters": 31,
+                "mean_p": 0.8482378710801088,
+                "freq": 0.8809523809523809,
+                "ci": [
+                  0.7934688905547226,
+                  0.9570006863417982
+                ]
+              },
+              {
+                "lo": 0.9,
+                "hi": 1.0,
+                "n": 96,
+                "n_clusters": 39,
+                "mean_p": 0.9552154444708824,
+                "freq": 0.9479166666666666,
+                "ci": [
+                  0.9036047415468326,
+                  0.9868421052631579
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 56 clusters, B=2000, percentile 95 %"
+          }
+        },
+        "danger": {
+          "n": 7090,
+          "n_clusters": 56,
+          "base_rate": 0.20310296191819463,
+          "mean_p": 0.20667153546067568,
+          "brier": 0.05603977535967564,
+          "brier_ci": [
+            0.03539649754877871,
+            0.08548099207344396
+          ],
+          "ece": 0.016200020443976525,
+          "ece_ci": [
+            0.008108451747492461,
+            0.03811449556144675
+          ],
+          "auc": 0.9713351769911505,
+          "auc_ci": [
+            0.9478993681565888,
+            0.9852024620860584
+          ],
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "n": 4796,
+              "n_clusters": 55,
+              "mean_p": 0.006690367522492881,
+              "freq": 0.005421184320266889,
+              "ci": [
+                0.0017641975707455744,
+                0.012790565094206794
+              ]
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "n": 314,
+              "n_clusters": 51,
+              "mean_p": 0.14568992589943006,
+              "freq": 0.15286624203821655,
+              "ci": [
+                0.09621827914353688,
+                0.21739869860987868
+              ]
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.3,
+              "n": 214,
+              "n_clusters": 47,
+              "mean_p": 0.2465141783566121,
+              "freq": 0.2897196261682243,
+              "ci": [
+                0.2,
+                0.39226869011819004
+              ]
+            },
+            {
+              "lo": 0.3,
+              "hi": 0.4,
+              "n": 192,
+              "n_clusters": 45,
+              "mean_p": 0.34916979419953176,
+              "freq": 0.421875,
+              "ci": [
+                0.32467362480451484,
+                0.5407096443228453
+              ]
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "n": 144,
+              "n_clusters": 44,
+              "mean_p": 0.44907831334089643,
+              "freq": 0.5347222222222222,
+              "ci": [
+                0.4133030303030303,
+                0.6644757661558961
+              ]
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6,
+              "n": 143,
+              "n_clusters": 44,
+              "mean_p": 0.5455452603221208,
+              "freq": 0.5944055944055944,
+              "ci": [
+                0.4756076240832338,
+                0.7327615729806329
+              ]
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.7,
+              "n": 168,
+              "n_clusters": 43,
+              "mean_p": 0.653134137288179,
+              "freq": 0.6190476190476191,
+              "ci": [
+                0.5034448504224709,
+                0.7575906120023767
+              ]
+            },
+            {
+              "lo": 0.7,
+              "hi": 0.8,
+              "n": 176,
+              "n_clusters": 44,
+              "mean_p": 0.7573685632764211,
+              "freq": 0.6704545454545454,
+              "ci": [
+                0.5333333333333333,
+                0.8148432174505792
+              ]
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "n": 238,
+              "n_clusters": 46,
+              "mean_p": 0.8581446225373442,
+              "freq": 0.8067226890756303,
+              "ci": [
+                0.696077351645504,
+                0.9099486204954953
+              ]
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "n": 705,
+              "n_clusters": 48,
+              "mean_p": 0.9613203413888852,
+              "freq": 0.9177304964539007,
+              "ci": [
+                0.8520078842322987,
+                0.9778550237341772
+              ]
+            }
+          ],
+          "ci_method": "cluster bootstrap over 56 clusters, B=2000, percentile 95 %",
+          "censored": 240
+        },
+        "health": {
+          "n": 7090,
+          "spearman_level": 0.6568263680809034,
+          "spearman_lines30": 0.3418938142622737,
+          "by_level": [
+            {
+              "level": 0,
+              "n": 480,
+              "n_episodes": 48,
+              "mean_score": 0.4615205166040595,
+              "ci": [
+                0.38488605029314726,
+                0.5426570160201374
+              ]
+            },
+            {
+              "level": 1,
+              "n": 960,
+              "n_episodes": 48,
+              "mean_score": 1.878166227379286,
+              "ci": [
+                1.6896190904282855,
+                2.058742004634506
+              ]
+            },
+            {
+              "level": 2,
+              "n": 0,
+              "n_episodes": 0,
+              "mean_score": null,
+              "ci": null
+            },
+            {
+              "level": 3,
+              "n": 87,
+              "n_episodes": 9,
+              "mean_score": 3.7503659710505013,
+              "ci": [
+                3.691666355041158,
+                3.7954647421161347
+              ]
+            },
+            {
+              "level": 4,
+              "n": 5563,
+              "n_episodes": 56,
+              "mean_score": 3.6903822717429544,
+              "ci": [
+                3.5477775788810195,
+                3.772825038522647
+              ]
+            }
+          ]
+        },
+        "model": {
+          "engine": "jev-gen7",
+          "game": "tetris",
+          "run": "main-deep",
+          "gen": 7,
+          "sha256": "423e2805b75ac4ea168a00a553e5b86eadc6ac291f391d771980e5f80c879153",
+          "path": "runs/tetris/main-deep/gen_007/model.pt",
+          "is_champion": true
+        },
+        "role": "final",
+        "eval_s": 78.3392342919251,
+        "loadavg": [
+          76.60546875,
+          69.76416015625,
+          54.625
+        ]
+      }
+    }
+  },
+  "backgammon": {
+    "run": "main2",
+    "run_reason": "longest promoted lineage among {'main2': 5, 'main': 2}",
+    "champion": 8,
+    "picks": {
+      "gen0": 0,
+      "mid": 4,
+      "final": 8
+    },
+    "models": {
+      "gen0": {
+        "seeds": [
+          7510000,
+          7510001,
+          7510002,
+          7510003,
+          7510004,
+          7510005,
+          7510006,
+          7510007,
+          7510008,
+          7510009,
+          7510010,
+          7510011,
+          7510012,
+          7510013,
+          7510014,
+          7510015,
+          7510016,
+          7510017,
+          7510018,
+          7510019,
+          7510020,
+          7510021,
+          7510022,
+          7510023,
+          7510024,
+          7510025,
+          7510026,
+          7510027,
+          7510028,
+          7510029,
+          7510030,
+          7510031,
+          7510032,
+          7510033,
+          7510034,
+          7510035,
+          7510036,
+          7510037,
+          7510038,
+          7510039,
+          7510040,
+          7510041,
+          7510042,
+          7510043,
+          7510044,
+          7510045,
+          7510046,
+          7510047,
+          7510048,
+          7510049,
+          7510050,
+          7510051,
+          7510052,
+          7510053,
+          7510054,
+          7510055,
+          7510056,
+          7510057,
+          7510058,
+          7510059,
+          7510060,
+          7510061,
+          7510062,
+          7510063,
+          7510064,
+          7510065,
+          7510066,
+          7510067,
+          7510068,
+          7510069,
+          7510070,
+          7510071,
+          7510072,
+          7510073,
+          7510074,
+          7510075,
+          7510076,
+          7510077,
+          7510078,
+          7510079,
+          7510080,
+          7510081,
+          7510082,
+          7510083,
+          7510084,
+          7510085,
+          7510086,
+          7510087,
+          7510088,
+          7510089,
+          7510090,
+          7510091,
+          7510092,
+          7510093,
+          7510094,
+          7510095,
+          7510096,
+          7510097,
+          7510098,
+          7510099,
+          7510100,
+          7510101,
+          7510102,
+          7510103,
+          7510104,
+          7510105,
+          7510106,
+          7510107,
+          7510108,
+          7510109,
+          7510110,
+          7510111,
+          7510112,
+          7510113,
+          7510114,
+          7510115,
+          7510116,
+          7510117,
+          7510118,
+          7510119,
+          7510120,
+          7510121,
+          7510122,
+          7510123,
+          7510124,
+          7510125,
+          7510126,
+          7510127,
+          7510128,
+          7510129,
+          7510130,
+          7510131,
+          7510132,
+          7510133,
+          7510134,
+          7510135,
+          7510136,
+          7510137,
+          7510138,
+          7510139,
+          7510140,
+          7510141,
+          7510142,
+          7510143,
+          7510144,
+          7510145,
+          7510146,
+          7510147,
+          7510148,
+          7510149,
+          7510150,
+          7510151,
+          7510152,
+          7510153,
+          7510154,
+          7510155,
+          7510156,
+          7510157,
+          7510158,
+          7510159,
+          7510160,
+          7510161,
+          7510162,
+          7510163,
+          7510164,
+          7510165,
+          7510166,
+          7510167,
+          7510168,
+          7510169,
+          7510170,
+          7510171,
+          7510172,
+          7510173,
+          7510174,
+          7510175,
+          7510176,
+          7510177,
+          7510178,
+          7510179,
+          7510180,
+          7510181,
+          7510182,
+          7510183,
+          7510184,
+          7510185,
+          7510186,
+          7510187,
+          7510188,
+          7510189,
+          7510190,
+          7510191,
+          7510192,
+          7510193,
+          7510194,
+          7510195,
+          7510196,
+          7510197,
+          7510198,
+          7510199
+        ],
+        "games": 400,
+        "unfinished": 0,
+        "n_pairs": 200,
+        "jev_win_rate": 0.0,
+        "decisions": 8411,
+        "cluster": "dice-matched pair (both colours share the dice)",
+        "win": {
+          "n": 8411,
+          "n_clusters": 200,
+          "base_rate": 0.0,
+          "mean_p": 0.5334158498439958,
+          "brier": 0.28480132437802896,
+          "brier_ci": [
+            0.28389151307362,
+            0.2857675980049748
+          ],
+          "ece": 0.5334158498439958,
+          "ece_ci": [
+            0.5325678664019405,
+            0.5343150876722228
+          ],
+          "auc": null,
+          "auc_ci": null,
+          "bins": [
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "n": 92,
+              "n_clusters": 60,
+              "mean_p": 0.49700818389006285,
+              "freq": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6,
+              "n": 8319,
+              "n_clusters": 200,
+              "mean_p": 0.5338184830051644,
+              "freq": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "ci_method": "cluster bootstrap over 200 clusters, B=2000, percentile 95 %"
+        },
+        "choice": {
+          "n_ref": 673,
+          "n_pairs": 191,
+          "agree": 0.1025260029717682,
+          "agree_ci": [
+            0.08333333333333333,
+            0.12268232061122147
+          ],
+          "mean_maxprob": 0.17489840090828346,
+          "maxprob": {
+            "n": 673,
+            "n_clusters": 191,
+            "base_rate": 0.1025260029717682,
+            "mean_p": 0.17489840090828346,
+            "brier": 0.09396757976477992,
+            "brier_ci": [
+              0.08089731685972751,
+              0.10712501147252004
+            ],
+            "ece": 0.07237239793651526,
+            "ece_ci": [
+              0.053740592830678946,
+              0.09184335493080481
+            ],
+            "auc": 0.7447691717055379,
+            "auc_ci": [
+              0.6802060038163434,
+              0.8014046984578013
+            ],
+            "bins": [
+              {
+                "lo": 0.0,
+                "hi": 0.1,
+                "n": 242,
+                "n_clusters": 135,
+                "mean_p": 0.06563547187415529,
+                "freq": 0.0371900826446281,
+                "ci": [
+                  0.015148667122351333,
+                  0.06637214041787537
+                ]
+              },
+              {
+                "lo": 0.1,
+                "hi": 0.2,
+                "n": 227,
+                "n_clusters": 139,
+                "mean_p": 0.1421868497842209,
+                "freq": 0.07488986784140969,
+                "ci": [
+                  0.04296749262339056,
+                  0.11000229357798164
+                ]
+              },
+              {
+                "lo": 0.2,
+                "hi": 0.3,
+                "n": 89,
+                "n_clusters": 66,
+                "mean_p": 0.2462773286224751,
+                "freq": 0.1348314606741573,
+                "ci": [
+                  0.07142857142857142,
+                  0.20481927710843373
+                ]
+              },
+              {
+                "lo": 0.3,
+                "hi": 0.4,
+                "n": 65,
+                "n_clusters": 50,
+                "mean_p": 0.34413411846527686,
+                "freq": 0.2923076923076923,
+                "ci": [
+                  0.19642857142857142,
+                  0.3962345478204294
+                ]
+              },
+              {
+                "lo": 0.4,
+                "hi": 0.5,
+                "n": 28,
+                "n_clusters": 25,
+                "mean_p": 0.44214843958616257,
+                "freq": 0.2857142857142857,
+                "ci": [
+                  0.125,
+                  0.45004032258064497
+                ]
+              },
+              {
+                "lo": 0.5,
+                "hi": 0.6,
+                "n": 14,
+                "n_clusters": 14,
+                "mean_p": 0.5401506551674434,
+                "freq": 0.21428571428571427,
+                "ci": [
+                  0.0,
+                  0.4666666666666667
+                ]
+              },
+              {
+                "lo": 0.6,
+                "hi": 0.7,
+                "n": 7,
+                "n_clusters": 5,
+                "mean_p": 0.6453677926744733,
+                "freq": 0.14285714285714285,
+                "ci": [
+                  0.0,
+                  0.5249999999999935
+                ]
+              },
+              {
+                "lo": 0.7,
+                "hi": 0.8,
+                "n": 1,
+                "n_clusters": 1,
+                "mean_p": 0.7991847395896912,
+                "freq": 0.0,
+                "ci": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 191 clusters, B=2000, percentile 95 %"
+          }
+        },
+        "model": {
+          "engine": "jev-gen0",
+          "game": "backgammon",
+          "run": "main2",
+          "gen": 0,
+          "sha256": "bbcec2a17a9fcdf700002d37f8750bbf50cf6e1494054fafaf359d812e632d51",
+          "path": "runs/backgammon/main2/gen_000/model.pt",
+          "is_champion": false
+        },
+        "role": "gen0",
+        "eval_s": 74.61614808393642,
+        "loadavg": [
+          66.97509765625,
+          67.7080078125,
+          55.07958984375
+        ]
+      },
+      "mid": {
+        "seeds": [
+          7510000,
+          7510001,
+          7510002,
+          7510003,
+          7510004,
+          7510005,
+          7510006,
+          7510007,
+          7510008,
+          7510009,
+          7510010,
+          7510011,
+          7510012,
+          7510013,
+          7510014,
+          7510015,
+          7510016,
+          7510017,
+          7510018,
+          7510019,
+          7510020,
+          7510021,
+          7510022,
+          7510023,
+          7510024,
+          7510025,
+          7510026,
+          7510027,
+          7510028,
+          7510029,
+          7510030,
+          7510031,
+          7510032,
+          7510033,
+          7510034,
+          7510035,
+          7510036,
+          7510037,
+          7510038,
+          7510039,
+          7510040,
+          7510041,
+          7510042,
+          7510043,
+          7510044,
+          7510045,
+          7510046,
+          7510047,
+          7510048,
+          7510049,
+          7510050,
+          7510051,
+          7510052,
+          7510053,
+          7510054,
+          7510055,
+          7510056,
+          7510057,
+          7510058,
+          7510059,
+          7510060,
+          7510061,
+          7510062,
+          7510063,
+          7510064,
+          7510065,
+          7510066,
+          7510067,
+          7510068,
+          7510069,
+          7510070,
+          7510071,
+          7510072,
+          7510073,
+          7510074,
+          7510075,
+          7510076,
+          7510077,
+          7510078,
+          7510079,
+          7510080,
+          7510081,
+          7510082,
+          7510083,
+          7510084,
+          7510085,
+          7510086,
+          7510087,
+          7510088,
+          7510089,
+          7510090,
+          7510091,
+          7510092,
+          7510093,
+          7510094,
+          7510095,
+          7510096,
+          7510097,
+          7510098,
+          7510099,
+          7510100,
+          7510101,
+          7510102,
+          7510103,
+          7510104,
+          7510105,
+          7510106,
+          7510107,
+          7510108,
+          7510109,
+          7510110,
+          7510111,
+          7510112,
+          7510113,
+          7510114,
+          7510115,
+          7510116,
+          7510117,
+          7510118,
+          7510119,
+          7510120,
+          7510121,
+          7510122,
+          7510123,
+          7510124,
+          7510125,
+          7510126,
+          7510127,
+          7510128,
+          7510129,
+          7510130,
+          7510131,
+          7510132,
+          7510133,
+          7510134,
+          7510135,
+          7510136,
+          7510137,
+          7510138,
+          7510139,
+          7510140,
+          7510141,
+          7510142,
+          7510143,
+          7510144,
+          7510145,
+          7510146,
+          7510147,
+          7510148,
+          7510149,
+          7510150,
+          7510151,
+          7510152,
+          7510153,
+          7510154,
+          7510155,
+          7510156,
+          7510157,
+          7510158,
+          7510159,
+          7510160,
+          7510161,
+          7510162,
+          7510163,
+          7510164,
+          7510165,
+          7510166,
+          7510167,
+          7510168,
+          7510169,
+          7510170,
+          7510171,
+          7510172,
+          7510173,
+          7510174,
+          7510175,
+          7510176,
+          7510177,
+          7510178,
+          7510179,
+          7510180,
+          7510181,
+          7510182,
+          7510183,
+          7510184,
+          7510185,
+          7510186,
+          7510187,
+          7510188,
+          7510189,
+          7510190,
+          7510191,
+          7510192,
+          7510193,
+          7510194,
+          7510195,
+          7510196,
+          7510197,
+          7510198,
+          7510199
+        ],
+        "games": 400,
+        "unfinished": 0,
+        "n_pairs": 200,
+        "jev_win_rate": 0.485,
+        "decisions": 9117,
+        "cluster": "dice-matched pair (both colours share the dice)",
+        "win": {
+          "n": 9117,
+          "n_clusters": 200,
+          "base_rate": 0.5135461226280574,
+          "mean_p": 0.5536308311273788,
+          "brier": 0.16015295065617158,
+          "brier_ci": [
+            0.14865308871309146,
+            0.17219659573542176
+          ],
+          "ece": 0.04181355596757482,
+          "ece_ci": [
+            0.02103804245329393,
+            0.07388245307619659
+          ],
+          "auc": 0.8492148442522804,
+          "auc_ci": [
+            0.8248987156233824,
+            0.8709423403319237
+          ],
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "n": 1110,
+              "n_clusters": 151,
+              "mean_p": 0.02182610173706542,
+              "freq": 0.014414414414414415,
+              "ci": [
+                0.0035617294944098148,
+                0.031168440317418323
+              ]
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "n": 317,
+              "n_clusters": 113,
+              "mean_p": 0.14818177424328768,
+              "freq": 0.138801261829653,
+              "ci": [
+                0.06686423505572442,
+                0.2201843142450237
+              ]
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.3,
+              "n": 327,
+              "n_clusters": 122,
+              "mean_p": 0.2531082963306145,
+              "freq": 0.1834862385321101,
+              "ci": [
+                0.11210455952716014,
+                0.2651771502513541
+              ]
+            },
+            {
+              "lo": 0.3,
+              "hi": 0.4,
+              "n": 544,
+              "n_clusters": 149,
+              "mean_p": 0.35567034347965887,
+              "freq": 0.23713235294117646,
+              "ci": [
+                0.16831325085492274,
+                0.3141263940520446
+              ]
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "n": 1266,
+              "n_clusters": 198,
+              "mean_p": 0.45683278310238423,
+              "freq": 0.37282780410742494,
+              "ci": [
+                0.314841686640738,
+                0.43492752510726945
+              ]
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6,
+              "n": 1629,
+              "n_clusters": 200,
+              "mean_p": 0.5435908933459214,
+              "freq": 0.4849600982197667,
+              "ci": [
+                0.42697732826149476,
+                0.5436051389105665
+              ]
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.7,
+              "n": 969,
+              "n_clusters": 189,
+              "mean_p": 0.6467418697190837,
+              "freq": 0.6006191950464397,
+              "ci": [
+                0.5366312725748195,
+                0.6590215897241445
+              ]
+            },
+            {
+              "lo": 0.7,
+              "hi": 0.8,
+              "n": 716,
+              "n_clusters": 167,
+              "mean_p": 0.7487696212513497,
+              "freq": 0.7597765363128491,
+              "ci": [
+                0.6928082553776227,
+                0.8249710966555696
+              ]
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "n": 741,
+              "n_clusters": 154,
+              "mean_p": 0.8512256986178971,
+              "freq": 0.8380566801619433,
+              "ci": [
+                0.777348651665058,
+                0.891123767737754
+              ]
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "n": 1498,
+              "n_clusters": 151,
+              "mean_p": 0.9629977171924284,
+              "freq": 0.9506008010680908,
+              "ci": [
+                0.9213354400749064,
+                0.9746616575430901
+              ]
+            }
+          ],
+          "ci_method": "cluster bootstrap over 200 clusters, B=2000, percentile 95 %"
+        },
+        "choice": {
+          "n_ref": 730,
+          "n_pairs": 197,
+          "agree": 0.6547945205479452,
+          "agree_ci": [
+            0.621008710388516,
+            0.6871021425972302
+          ],
+          "mean_maxprob": 0.5774160155847873,
+          "maxprob": {
+            "n": 730,
+            "n_clusters": 197,
+            "base_rate": 0.6547945205479452,
+            "mean_p": 0.5774160155847873,
+            "brier": 0.19765225438748682,
+            "brier_ci": [
+              0.18396467292564506,
+              0.2111915166242502
+            ],
+            "ece": 0.08883086661871983,
+            "ece_ci": [
+              0.06898564566410645,
+              0.1222887164145638
+            ],
+            "auc": 0.7532459985388855,
+            "auc_ci": [
+              0.7203026356756681,
+              0.7856207521558917
+            ],
+            "bins": [
+              {
+                "lo": 0.0,
+                "hi": 0.1,
+                "n": 12,
+                "n_clusters": 11,
+                "mean_p": 0.06940494198352098,
+                "freq": 0.3333333333333333,
+                "ci": [
+                  0.08333333333333333,
+                  0.6
+                ]
+              },
+              {
+                "lo": 0.1,
+                "hi": 0.2,
+                "n": 30,
+                "n_clusters": 28,
+                "mean_p": 0.15478344559669494,
+                "freq": 0.5333333333333333,
+                "ci": [
+                  0.359974358974359,
+                  0.71875
+                ]
+              },
+              {
+                "lo": 0.2,
+                "hi": 0.3,
+                "n": 90,
+                "n_clusters": 74,
+                "mean_p": 0.25638333708047867,
+                "freq": 0.35555555555555557,
+                "ci": [
+                  0.26373626373626374,
+                  0.4500176056338027
+                ]
+              },
+              {
+                "lo": 0.3,
+                "hi": 0.4,
+                "n": 88,
+                "n_clusters": 71,
+                "mean_p": 0.35050551694902504,
+                "freq": 0.375,
+                "ci": [
+                  0.27630444646098007,
+                  0.4767486583184258
+                ]
+              },
+              {
+                "lo": 0.4,
+                "hi": 0.5,
+                "n": 87,
+                "n_clusters": 71,
+                "mean_p": 0.4447557905624653,
+                "freq": 0.6206896551724138,
+                "ci": [
+                  0.5262989203778677,
+                  0.7127685906888561
+                ]
+              },
+              {
+                "lo": 0.5,
+                "hi": 0.6,
+                "n": 104,
+                "n_clusters": 82,
+                "mean_p": 0.5427519828081131,
+                "freq": 0.6634615384615384,
+                "ci": [
+                  0.5729119318181818,
+                  0.7428571428571429
+                ]
+              },
+              {
+                "lo": 0.6,
+                "hi": 0.7,
+                "n": 65,
+                "n_clusters": 56,
+                "mean_p": 0.6493312909052922,
+                "freq": 0.676923076923077,
+                "ci": [
+                  0.5555555555555556,
+                  0.7857142857142857
+                ]
+              },
+              {
+                "lo": 0.7,
+                "hi": 0.8,
+                "n": 62,
+                "n_clusters": 56,
+                "mean_p": 0.7524921653732177,
+                "freq": 0.8225806451612904,
+                "ci": [
+                  0.7192845394736842,
+                  0.9152542372881356
+                ]
+              },
+              {
+                "lo": 0.8,
+                "hi": 0.9,
+                "n": 68,
+                "n_clusters": 61,
+                "mean_p": 0.8520179811645957,
+                "freq": 0.8676470588235294,
+                "ci": [
+                  0.7777777777777778,
+                  0.9423214285714285
+                ]
+              },
+              {
+                "lo": 0.9,
+                "hi": 1.0,
+                "n": 124,
+                "n_clusters": 91,
+                "mean_p": 0.9691944516474201,
+                "freq": 0.9354838709677419,
+                "ci": [
+                  0.887998275862069,
+                  0.9791772959183672
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 197 clusters, B=2000, percentile 95 %"
+          }
+        },
+        "model": {
+          "engine": "jev-gen4",
+          "game": "backgammon",
+          "run": "main2",
+          "gen": 4,
+          "sha256": "c6c49c28613b9e0a411fc6f150e62a6464aa9be4c94be67cce7a5cd7f16b2342",
+          "path": "runs/backgammon/main2/gen_004/model.pt",
+          "is_champion": false
+        },
+        "role": "mid",
+        "eval_s": 79.98382270801812,
+        "loadavg": [
+          65.1298828125,
+          67.20703125,
+          56.03173828125
+        ]
+      },
+      "final": {
+        "seeds": [
+          7510000,
+          7510001,
+          7510002,
+          7510003,
+          7510004,
+          7510005,
+          7510006,
+          7510007,
+          7510008,
+          7510009,
+          7510010,
+          7510011,
+          7510012,
+          7510013,
+          7510014,
+          7510015,
+          7510016,
+          7510017,
+          7510018,
+          7510019,
+          7510020,
+          7510021,
+          7510022,
+          7510023,
+          7510024,
+          7510025,
+          7510026,
+          7510027,
+          7510028,
+          7510029,
+          7510030,
+          7510031,
+          7510032,
+          7510033,
+          7510034,
+          7510035,
+          7510036,
+          7510037,
+          7510038,
+          7510039,
+          7510040,
+          7510041,
+          7510042,
+          7510043,
+          7510044,
+          7510045,
+          7510046,
+          7510047,
+          7510048,
+          7510049,
+          7510050,
+          7510051,
+          7510052,
+          7510053,
+          7510054,
+          7510055,
+          7510056,
+          7510057,
+          7510058,
+          7510059,
+          7510060,
+          7510061,
+          7510062,
+          7510063,
+          7510064,
+          7510065,
+          7510066,
+          7510067,
+          7510068,
+          7510069,
+          7510070,
+          7510071,
+          7510072,
+          7510073,
+          7510074,
+          7510075,
+          7510076,
+          7510077,
+          7510078,
+          7510079,
+          7510080,
+          7510081,
+          7510082,
+          7510083,
+          7510084,
+          7510085,
+          7510086,
+          7510087,
+          7510088,
+          7510089,
+          7510090,
+          7510091,
+          7510092,
+          7510093,
+          7510094,
+          7510095,
+          7510096,
+          7510097,
+          7510098,
+          7510099,
+          7510100,
+          7510101,
+          7510102,
+          7510103,
+          7510104,
+          7510105,
+          7510106,
+          7510107,
+          7510108,
+          7510109,
+          7510110,
+          7510111,
+          7510112,
+          7510113,
+          7510114,
+          7510115,
+          7510116,
+          7510117,
+          7510118,
+          7510119,
+          7510120,
+          7510121,
+          7510122,
+          7510123,
+          7510124,
+          7510125,
+          7510126,
+          7510127,
+          7510128,
+          7510129,
+          7510130,
+          7510131,
+          7510132,
+          7510133,
+          7510134,
+          7510135,
+          7510136,
+          7510137,
+          7510138,
+          7510139,
+          7510140,
+          7510141,
+          7510142,
+          7510143,
+          7510144,
+          7510145,
+          7510146,
+          7510147,
+          7510148,
+          7510149,
+          7510150,
+          7510151,
+          7510152,
+          7510153,
+          7510154,
+          7510155,
+          7510156,
+          7510157,
+          7510158,
+          7510159,
+          7510160,
+          7510161,
+          7510162,
+          7510163,
+          7510164,
+          7510165,
+          7510166,
+          7510167,
+          7510168,
+          7510169,
+          7510170,
+          7510171,
+          7510172,
+          7510173,
+          7510174,
+          7510175,
+          7510176,
+          7510177,
+          7510178,
+          7510179,
+          7510180,
+          7510181,
+          7510182,
+          7510183,
+          7510184,
+          7510185,
+          7510186,
+          7510187,
+          7510188,
+          7510189,
+          7510190,
+          7510191,
+          7510192,
+          7510193,
+          7510194,
+          7510195,
+          7510196,
+          7510197,
+          7510198,
+          7510199
+        ],
+        "games": 400,
+        "unfinished": 0,
+        "n_pairs": 200,
+        "jev_win_rate": 0.5625,
+        "decisions": 8921,
+        "cluster": "dice-matched pair (both colours share the dice)",
+        "win": {
+          "n": 8921,
+          "n_clusters": 200,
+          "base_rate": 0.594888465418675,
+          "mean_p": 0.5786576061143802,
+          "brier": 0.1569750230497933,
+          "brier_ci": [
+            0.14600884954023216,
+            0.16847751072881506
+          ],
+          "ece": 0.021068432661473357,
+          "ece_ci": [
+            0.01649516648925971,
+            0.052166765799233863
+          ],
+          "auc": 0.8373767394746202,
+          "auc_ci": [
+            0.8134301807194549,
+            0.8609699520162192
+          ],
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "n": 979,
+              "n_clusters": 140,
+              "mean_p": 0.021614775925563993,
+              "freq": 0.010214504596527068,
+              "ci": [
+                0.003791200422867075,
+                0.018359867229033638
+              ]
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "n": 231,
+              "n_clusters": 98,
+              "mean_p": 0.15186319335938775,
+              "freq": 0.19480519480519481,
+              "ci": [
+                0.12077086456771614,
+                0.27803970350349116
+              ]
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.3,
+              "n": 294,
+              "n_clusters": 109,
+              "mean_p": 0.25506200939034945,
+              "freq": 0.29591836734693877,
+              "ci": [
+                0.18899689356182153,
+                0.39623199732053144
+              ]
+            },
+            {
+              "lo": 0.3,
+              "hi": 0.4,
+              "n": 474,
+              "n_clusters": 144,
+              "mean_p": 0.3551411487493249,
+              "freq": 0.33755274261603374,
+              "ci": [
+                0.25822952508273245,
+                0.4194513342062071
+              ]
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "n": 1282,
+              "n_clusters": 200,
+              "mean_p": 0.45885828315750765,
+              "freq": 0.5202808112324493,
+              "ci": [
+                0.4588966042519125,
+                0.5835402687550056
+              ]
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6,
+              "n": 1504,
+              "n_clusters": 199,
+              "mean_p": 0.5473468496840309,
+              "freq": 0.5558510638297872,
+              "ci": [
+                0.4963792032650164,
+                0.6154948188862858
+              ]
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.7,
+              "n": 938,
+              "n_clusters": 196,
+              "mean_p": 0.6482923117975213,
+              "freq": 0.6609808102345416,
+              "ci": [
+                0.5982787202840761,
+                0.7233351063829787
+              ]
+            },
+            {
+              "lo": 0.7,
+              "hi": 0.8,
+              "n": 762,
+              "n_clusters": 179,
+              "mean_p": 0.7498792606397651,
+              "freq": 0.7913385826771654,
+              "ci": [
+                0.7329592355869489,
+                0.8488687946053737
+              ]
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "n": 817,
+              "n_clusters": 168,
+              "mean_p": 0.8513901025136186,
+              "freq": 0.8629130966952264,
+              "ci": [
+                0.8131997867539738,
+                0.907846808022547
+              ]
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "n": 1640,
+              "n_clusters": 166,
+              "mean_p": 0.9610245279398705,
+              "freq": 0.9597560975609756,
+              "ci": [
+                0.9302287230778671,
+                0.9837941646705686
+              ]
+            }
+          ],
+          "ci_method": "cluster bootstrap over 200 clusters, B=2000, percentile 95 %"
+        },
+        "choice": {
+          "n_ref": 712,
+          "n_pairs": 195,
+          "agree": 0.6685393258426966,
+          "agree_ci": [
+            0.635308193015037,
+            0.7002836577669042
+          ],
+          "mean_maxprob": 0.5467695949358468,
+          "maxprob": {
+            "n": 712,
+            "n_clusters": 195,
+            "base_rate": 0.6685393258426966,
+            "mean_p": 0.5467695949358468,
+            "brier": 0.20260176770812574,
+            "brier_ci": [
+              0.18748245905837327,
+              0.21756661376889685
+            ],
+            "ece": 0.1229010518441458,
+            "ece_ci": [
+              0.09890574031550212,
+              0.15472398805939855
+            ],
+            "auc": 0.7546912832929782,
+            "auc_ci": [
+              0.7184788970615505,
+              0.7888886187159228
+            ],
+            "bins": [
+              {
+                "lo": 0.0,
+                "hi": 0.1,
+                "n": 17,
+                "n_clusters": 15,
+                "mean_p": 0.07142072368194075,
+                "freq": 0.35294117647058826,
+                "ci": [
+                  0.125,
+                  0.6153846153846154
+                ]
+              },
+              {
+                "lo": 0.1,
+                "hi": 0.2,
+                "n": 50,
+                "n_clusters": 44,
+                "mean_p": 0.15554392606019973,
+                "freq": 0.46,
+                "ci": [
+                  0.31664473684210526,
+                  0.6086956521739131
+                ]
+              },
+              {
+                "lo": 0.2,
+                "hi": 0.3,
+                "n": 86,
+                "n_clusters": 69,
+                "mean_p": 0.25463782458804374,
+                "freq": 0.37209302325581395,
+                "ci": [
+                  0.27905504857226965,
+                  0.47191011235955055
+                ]
+              },
+              {
+                "lo": 0.3,
+                "hi": 0.4,
+                "n": 73,
+                "n_clusters": 61,
+                "mean_p": 0.35033727672002085,
+                "freq": 0.4931506849315068,
+                "ci": [
+                  0.3802683187733999,
+                  0.6000684931506846
+                ]
+              },
+              {
+                "lo": 0.4,
+                "hi": 0.5,
+                "n": 93,
+                "n_clusters": 74,
+                "mean_p": 0.4484119988897795,
+                "freq": 0.6451612903225806,
+                "ci": [
+                  0.546659793814433,
+                  0.7381087662337662
+                ]
+              },
+              {
+                "lo": 0.5,
+                "hi": 0.6,
+                "n": 104,
+                "n_clusters": 79,
+                "mean_p": 0.5465579823805735,
+                "freq": 0.5961538461538461,
+                "ci": [
+                  0.4944922547332186,
+                  0.6974899334733893
+                ]
+              },
+              {
+                "lo": 0.6,
+                "hi": 0.7,
+                "n": 81,
+                "n_clusters": 65,
+                "mean_p": 0.6459257205327352,
+                "freq": 0.8148148148148148,
+                "ci": [
+                  0.7340248226950354,
+                  0.8933484848484847
+                ]
+              },
+              {
+                "lo": 0.7,
+                "hi": 0.8,
+                "n": 58,
+                "n_clusters": 46,
+                "mean_p": 0.7480627082545181,
+                "freq": 0.8620689655172413,
+                "ci": [
+                  0.7608695652173914,
+                  0.9444444444444444
+                ]
+              },
+              {
+                "lo": 0.8,
+                "hi": 0.9,
+                "n": 54,
+                "n_clusters": 47,
+                "mean_p": 0.8551928169197507,
+                "freq": 0.9074074074074074,
+                "ci": [
+                  0.82,
+                  0.9782724329324699
+                ]
+              },
+              {
+                "lo": 0.9,
+                "hi": 1.0,
+                "n": 96,
+                "n_clusters": 72,
+                "mean_p": 0.9625286484758059,
+                "freq": 0.9583333333333334,
+                "ci": [
+                  0.9135802469135802,
+                  0.9902935959671396
+                ]
+              }
+            ],
+            "ci_method": "cluster bootstrap over 195 clusters, B=2000, percentile 95 %"
+          }
+        },
+        "model": {
+          "engine": "jev-gen8",
+          "game": "backgammon",
+          "run": "main2",
+          "gen": 8,
+          "sha256": "5d4a3c24a972b4d8a49030e31196e93ab87cf6f965c1482eb722555328586274",
+          "path": "runs/backgammon/main2/gen_008/model.pt",
+          "is_champion": true
+        },
+        "role": "final",
+        "eval_s": 67.99701983295381,
+        "loadavg": [
+          36.05029296875,
+          58.28515625,
+          53.560546875
+        ]
+      }
+    },
+    "reference": {
+      "kind": "champion",
+      "label": "Jev-2ply (champion net)",
+      "champion": {
+        "game": "backgammon",
+        "run": "main2",
+        "gen": 8,
+        "sha256": "5d4a3c24a972b4d8a49030e31196e93ab87cf6f965c1482eb722555328586274",
+        "path": "runs/backgammon/main2/gen_008/model.pt",
+        "is_champion": true
+      },
+      "budget": "unlimited (no clock)"
+    }
+  },
+  "figures": [
+    "figures/e4_reliability.png",
+    "figures/e4_reliability.pdf"
+  ],
+  "elapsed_s": 428.4582596659893
+}
