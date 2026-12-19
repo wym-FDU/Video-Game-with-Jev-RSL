@@ -30,15 +30,27 @@ from __future__ import annotations
 import json
 import math
 import os
+import ssl
 import urllib.error
 import urllib.request
-from typing import Any, Mapping
+from typing import Any, Callable, Mapping
 
 from ..jev import (Answer, Choice, ChoiceAnswer, DecisionResult, Noul, NoulAnswer, Question,
                    Score, ScoreAnswer, Timer, normalised_confidence)
 from .random_engine import neutral_answer
 
-PROB_TOL = 1e-3
+def _ssl_context() -> ssl.SSLContext | None:
+    """Return a verifying SSL context using certifi or macOS system CA bundle if available."""
+    cafile = None
+    try:
+        import certifi
+        cafile = certifi.where()
+    except ImportError:
+        for cand in ("/etc/ssl/cert.pem", "/opt/homebrew/etc/openssl@3/cert.pem"):
+            if os.path.exists(cand):
+                cafile = cand
+                break
+    return ssl.create_default_context(cafile=cafile) if cafile else None
 
 
 class AnswerError(ValueError):
@@ -109,7 +121,11 @@ def parse_answer(q: Question, a: Any) -> Answer:
         return ChoiceAnswer(c, dist, _confidence(a, dist))
     if isinstance(q, Score):
         levels = list(q.levels)
-        dist = _distribution(a.get("probabilities"), levels)
+        raw_probs = a.get("probabilities")
+        if (isinstance(raw_probs, dict) and raw_probs
+                and set(raw_probs) == {str(i) for i in range(len(levels))}):
+            raw_probs = {levels[i]: raw_probs[str(i)] for i in range(len(levels))}
+        dist = _distribution(raw_probs, levels)
         s = a.get("score")
         if isinstance(s, str) and s in levels:
             s = levels.index(s)
@@ -129,10 +145,16 @@ def _invalid(q: Question, state: Mapping) -> Answer:
     return ans
 
 
+PROB_TOL = 1e-3
+
+
 class RemoteSystemOne:
     def __init__(self, url: str | None = None, api_key_file: str | None = None,
                  model: str | None = None, timeout_s: float = 10.0, name: str = "remote-systemone",
-                 use_proxy: bool = False):
+                 use_proxy: bool = False,
+                 state_formatter: Callable[[Mapping], str] | None = None,
+                 noul_field: str = "statement",
+                 score_criteria: bool = False):
         self.url = url or os.environ.get("SYSTEMONE_URL")
         if not self.url:
             raise ValueError("RemoteSystemOne needs url= or $SYSTEMONE_URL")
@@ -142,17 +164,35 @@ class RemoteSystemOne:
             with open(os.path.expanduser(key_file)) as f:
                 self._api_key = f.read().strip() or None
         self.model, self.timeout_s, self.name = model, timeout_s, name
+        self.state_formatter = state_formatter
+        self.noul_field = noul_field
+        self.score_criteria = score_criteria
         # default opener honours $http_proxy / system proxies; ProxyHandler({}) disables them
-        self._opener = (urllib.request.build_opener() if use_proxy
-                        else urllib.request.build_opener(urllib.request.ProxyHandler({})))
+        handlers: list[Any] = []
+        if not use_proxy:
+            handlers.append(urllib.request.ProxyHandler({}))
+        ctx = _ssl_context()
+        if ctx is not None:
+            handlers.append(urllib.request.HTTPSHandler(context=ctx))
+        self._opener = urllib.request.build_opener(*handlers)
 
     def __repr__(self) -> str:
         return (f"RemoteSystemOne(url={self.url!r}, model={self.model!r}, "
                 f"auth={'yes' if self._api_key else 'no'}, timeout_s={self.timeout_s})")
 
     def payload(self, state: Mapping, questions: Mapping[str, Question]) -> dict:
-        p: dict[str, Any] = {"state": json.dumps(public_state(state), separators=(",", ":"), default=str),
-                             "questions": {k: question_payload(q) for k, q in questions.items()},
+        state_str = (self.state_formatter(state) if self.state_formatter is not None
+                     else json.dumps(public_state(state), separators=(",", ":"), default=str))
+        q_map = {}
+        for k, q in questions.items():
+            qp = question_payload(q)
+            if isinstance(q, Noul) and self.noul_field != "statement":
+                qp = {"type": "noul", self.noul_field: q.statement}
+            elif isinstance(q, Score) and self.score_criteria:
+                qp = {"type": "score", "instructions": q.instructions, "criteria": list(q.levels)}
+            q_map[k] = qp
+        p: dict[str, Any] = {"state": state_str,
+                             "questions": q_map,
                              "think_mode": "never"}
         if self.model is not None:
             p = {"model": self.model, **p}
@@ -173,6 +213,8 @@ class RemoteSystemOne:
             try:
                 resp = self._post(json.dumps(self.payload(state, questions)).encode("utf-8"))
                 raw = resp.get("answers") if isinstance(resp, dict) else None
+                if isinstance(resp, dict) and isinstance(resp.get("usage"), dict):
+                    meta["usage"] = dict(resp["usage"])
                 if not isinstance(raw, dict):
                     raise AnswerError("response has no 'answers' object")
             except urllib.error.HTTPError as e:
